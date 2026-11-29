@@ -9,6 +9,19 @@
     "geom:bbox":"30.06096,62.32484,30.06096,62.32484",
     "geom:latitude":62.32484,
     "geom:longitude":30.06096,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"124",
+    "gn:asciiname":"Kannas",
+    "gn:country_code":"FI",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13454274,
+    "gn:latitude":62.32484,
+    "gn:longitude":30.06096,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Kannas",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199417 (Tohmajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13454274: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13454274"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027442,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kannas",
     "wof:parent_id":907199417,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.77859,61.87853,29.77859,61.87853",
     "geom:latitude":61.87853,
     "geom:longitude":29.77859,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"124",
+    "gn:asciiname":"Mehonmaeki",
+    "gn:country_code":"FI",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509202,
+    "gn:latitude":61.87853,
+    "gn:longitude":29.77859,
+    "gn:modification_date":"2023-01-18",
+    "gn:name":"Mehonm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198727 (Kitee), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509202: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509202"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017788,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mehonm\u00e4ki",
     "wof:parent_id":907198727,
     "wof:placetype":"locality",

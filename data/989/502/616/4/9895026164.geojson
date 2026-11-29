@@ -9,6 +9,19 @@
     "geom:bbox":"25.58344,64.18816,25.58344,64.18816",
     "geom:latitude":64.18816,
     "geom:longitude":25.58344,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"175",
+    "gn:asciiname":"Hatupera",
+    "gn:country_code":"FI",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13226081,
+    "gn:latitude":64.18816,
+    "gn:longitude":25.58344,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Hatuper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199471 (Haapavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13226081: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13226081"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026164,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hatuper\u00e4",
     "wof:parent_id":907199471,
     "wof:placetype":"locality",

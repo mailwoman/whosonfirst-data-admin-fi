@@ -9,6 +9,19 @@
     "geom:bbox":"23.72241,60.19018,23.72241,60.19018",
     "geom:latitude":60.19018,
     "geom:longitude":23.72241,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Kattelus",
+    "gn:country_code":"FI",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12674334,
+    "gn:latitude":60.19018,
+    "gn:longitude":23.72241,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Kattelus",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198655 (Lohja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12674334: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12674334"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019445,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kattelus",
     "wof:parent_id":907198655,
     "wof:placetype":"locality",

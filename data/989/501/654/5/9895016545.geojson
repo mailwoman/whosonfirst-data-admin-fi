@@ -9,6 +9,19 @@
     "geom:bbox":"24.58899,63.90374,24.58899,63.90374",
     "geom:latitude":63.90374,
     "geom:longitude":24.58899,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Vaehaesalo",
+    "gn:country_code":"FI",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":632896,
+    "gn:latitude":63.90374,
+    "gn:longitude":24.58899,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"V\u00e4h\u00e4salo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199347 (Sievi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 632896: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/632896"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016545,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"V\u00e4h\u00e4salo",
     "wof:parent_id":907199347,
     "wof:placetype":"locality",

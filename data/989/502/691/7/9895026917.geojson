@@ -9,6 +9,19 @@
     "geom:bbox":"28.61868,64.45084,28.61868,64.45084",
     "geom:latitude":64.45084,
     "geom:longitude":28.61868,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Kytkinlehto",
+    "gn:country_code":"FI",
+    "gn:dem":216,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13329960,
+    "gn:latitude":64.45084,
+    "gn:longitude":28.61868,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Kytkinlehto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199527 (Ristijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13329960: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13329960"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026917,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kytkinlehto",
     "wof:parent_id":907199527,
     "wof:placetype":"locality",

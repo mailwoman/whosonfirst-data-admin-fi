@@ -9,6 +9,19 @@
     "geom:bbox":"29.66821,61.63406,29.66821,61.63406",
     "geom:latitude":61.63406,
     "geom:longitude":29.66821,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"093",
+    "gn:asciiname":"Kaksosenmaki",
+    "gn:country_code":"FI",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12712115,
+    "gn:latitude":61.63406,
+    "gn:longitude":29.66821,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Kaksosenm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198853 (Parikkala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12712115: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12712115"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020024,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kaksosenm\u00e4ki",
     "wof:parent_id":907198853,
     "wof:placetype":"locality",

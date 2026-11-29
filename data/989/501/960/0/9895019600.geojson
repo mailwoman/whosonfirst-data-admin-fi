@@ -9,6 +9,19 @@
     "geom:bbox":"26.89299,60.73973,26.89299,60.73973",
     "geom:latitude":60.73973,
     "geom:longitude":26.89299,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"081",
+    "gn:asciiname":"Lakiasuo",
+    "gn:country_code":"FI",
+    "gn:dem":35,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12678574,
+    "gn:latitude":60.73973,
+    "gn:longitude":26.89299,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Lakiasuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198969 (Kouvola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12678574: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12678574"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019600,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lakiasuo",
     "wof:parent_id":907198969,
     "wof:placetype":"locality",

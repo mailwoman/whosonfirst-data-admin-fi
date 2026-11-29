@@ -9,6 +9,19 @@
     "geom:bbox":"25.35381,60.73858,25.35381,60.73858",
     "geom:latitude":60.73858,
     "geom:longitude":25.35381,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Viljamaa",
+    "gn:country_code":"FI",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12676786,
+    "gn:latitude":60.73858,
+    "gn:longitude":25.35381,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Viljamaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198557 (Mantsala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12676786: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12676786"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019514,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Viljamaa",
     "wof:parent_id":907198557,
     "wof:placetype":"locality",

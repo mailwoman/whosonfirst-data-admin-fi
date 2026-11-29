@@ -9,6 +9,19 @@
     "geom:bbox":"23.1824,59.99395,23.1824,59.99395",
     "geom:latitude":59.99395,
     "geom:longitude":23.1824,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"014",
+    "gn:asciiname":"Gundby",
+    "gn:country_code":"FI",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12675685,
+    "gn:latitude":59.99395,
+    "gn:longitude":23.1824,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Gundby",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199747 (Raasepori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12675685: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12675685"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019486,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Gundby",
     "wof:parent_id":907199747,
     "wof:placetype":"locality",

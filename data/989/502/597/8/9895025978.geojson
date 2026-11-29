@@ -9,6 +9,19 @@
     "geom:bbox":"25.52287,64.55343,25.52287,64.55343",
     "geom:latitude":64.55343,
     "geom:longitude":25.52287,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"175",
+    "gn:asciiname":"Saarikyla",
+    "gn:country_code":"FI",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13218957,
+    "gn:latitude":64.55343,
+    "gn:longitude":25.52287,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Saarikyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199755 (Siikalatva), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13218957: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13218957"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025978,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Saarikyl\u00e4",
     "wof:parent_id":907199755,
     "wof:placetype":"locality",

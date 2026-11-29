@@ -9,6 +9,19 @@
     "geom:bbox":"24.26034,66.07434,24.26034,66.07434",
     "geom:latitude":66.07434,
     "geom:longitude":24.26034,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Virkkumaa",
+    "gn:country_code":"FI",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13472091,
+    "gn:latitude":66.07434,
+    "gn:longitude":24.26034,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Virkkumaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199557 (Tornio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13472091: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13472091"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027615,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Virkkumaa",
     "wof:parent_id":907199557,
     "wof:placetype":"locality",

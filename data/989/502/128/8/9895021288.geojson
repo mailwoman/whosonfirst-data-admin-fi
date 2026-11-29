@@ -9,6 +9,19 @@
     "geom:bbox":"22.86234,61.31887,22.86234,61.31887",
     "geom:latitude":61.31887,
     "geom:longitude":22.86234,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"068",
+    "gn:asciiname":"Nantola",
+    "gn:country_code":"FI",
+    "gn:dem":67,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12817421,
+    "gn:latitude":61.31887,
+    "gn:longitude":22.86234,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"N\u00e4nt\u00f6l\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199751 (Sastamala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12817421: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12817421"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021288,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"N\u00e4nt\u00f6l\u00e4",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.98873,68.54205,21.98873,68.54205",
     "geom:latitude":68.54205,
     "geom:longitude":21.98873,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"196",
+    "gn:asciiname":"Kelottijarvi",
+    "gn:country_code":"FI",
+    "gn:dem":379,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13508366,
+    "gn:latitude":68.54205,
+    "gn:longitude":21.98873,
+    "gn:modification_date":"2025-08-15",
+    "gn:name":"Kelottij\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199599 (Enontekio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13508366: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13508366"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027732,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kelottij\u00e4rvi",
     "wof:parent_id":907199599,
     "wof:placetype":"locality",

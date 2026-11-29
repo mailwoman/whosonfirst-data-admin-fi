@@ -9,6 +9,19 @@
     "geom:bbox":"24.37342,60.65385,24.37342,60.65385",
     "geom:latitude":60.65385,
     "geom:longitude":24.37342,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"052",
+    "gn:asciiname":"Saarelankulma",
+    "gn:country_code":"FI",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12666232,
+    "gn:latitude":60.65385,
+    "gn:longitude":24.37342,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Saarelankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198573 (Loppi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12666232: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12666232"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019283,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Saarelankulma",
     "wof:parent_id":907198573,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"30.67893,62.98176,30.67893,62.98176",
     "geom:latitude":62.98176,
     "geom:longitude":30.67893,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Ruotinniemi",
+    "gn:country_code":"FI",
+    "gn:dem":145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12767619,
+    "gn:latitude":62.98176,
+    "gn:longitude":30.67893,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Ruotinniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199525 (Ilomantsi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12767619: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12767619"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021021,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ruotinniemi",
     "wof:parent_id":907199525,
     "wof:placetype":"locality",

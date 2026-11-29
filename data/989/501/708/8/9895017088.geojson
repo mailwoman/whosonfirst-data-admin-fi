@@ -9,6 +9,19 @@
     "geom:bbox":"27.32312,63.4721,27.32312,63.4721",
     "geom:latitude":63.4721,
     "geom:longitude":27.32312,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Kirmanranta",
+    "gn:country_code":"FI",
+    "gn:dem":124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":652660,
+    "gn:latitude":63.4721,
+    "gn:longitude":27.32312,
+    "gn:modification_date":"2025-01-10",
+    "gn:name":"Kirmanranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199351 (Iisalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 652660: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/652660"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017088,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kirmanranta",
     "wof:parent_id":907199351,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.17744,66.03412,26.17744,66.03412",
     "geom:latitude":66.03412,
     "geom:longitude":26.17744,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"191",
+    "gn:asciiname":"Peurajarvi",
+    "gn:country_code":"FI",
+    "gn:dem":159,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13473866,
+    "gn:latitude":66.03412,
+    "gn:longitude":26.17744,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Peuraj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199493 (Ranua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13473866: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13473866"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027648,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Peuraj\u00e4rvi",
     "wof:parent_id":907199493,
     "wof:placetype":"locality",

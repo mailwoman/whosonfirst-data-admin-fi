@@ -9,6 +9,19 @@
     "geom:bbox":"29.87613,61.69682,29.87613,61.69682",
     "geom:latitude":61.69682,
     "geom:longitude":29.87613,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"093",
+    "gn:asciiname":"Myotavaara",
+    "gn:country_code":"FI",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":645237,
+    "gn:latitude":61.69682,
+    "gn:longitude":29.87613,
+    "gn:modification_date":"2024-01-09",
+    "gn:name":"My\u00f6t\u00e4vaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198853 (Parikkala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 645237: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/645237"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016864,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"My\u00f6t\u00e4vaara",
     "wof:parent_id":907198853,
     "wof:placetype":"locality",

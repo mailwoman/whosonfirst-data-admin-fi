@@ -9,6 +9,19 @@
     "geom:bbox":"27.99833,63.06843,27.99833,63.06843",
     "geom:latitude":63.06843,
     "geom:longitude":27.99833,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Saarvo",
+    "gn:country_code":"FI",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13170508,
+    "gn:latitude":63.06843,
+    "gn:longitude":27.99833,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Saarvo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199339 (Juankoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13170508: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13170508"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025159,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Saarvo",
     "wof:parent_id":907199339,
     "wof:placetype":"locality",

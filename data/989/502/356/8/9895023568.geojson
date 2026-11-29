@@ -9,6 +9,19 @@
     "geom:bbox":"29.09915,61.92926,29.09915,61.92926",
     "geom:latitude":61.92926,
     "geom:longitude":29.09915,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Palomaki",
+    "gn:country_code":"FI",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12934842,
+    "gn:latitude":61.92926,
+    "gn:longitude":29.09915,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Palom\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198867 (Savonlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12934842: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12934842"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023568,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Palom\u00e4ki",
     "wof:parent_id":907198867,
     "wof:placetype":"locality",

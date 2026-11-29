@@ -9,6 +9,19 @@
     "geom:bbox":"25.13053,64.57358,25.13053,64.57358",
     "geom:latitude":64.57358,
     "geom:longitude":25.13053,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"174",
+    "gn:asciiname":"Lemetinpera",
+    "gn:country_code":"FI",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13218235,
+    "gn:latitude":64.57358,
+    "gn:longitude":25.13053,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Lemetinper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199705 (Siikajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13218235: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13218235"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025951,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lemetinper\u00e4",
     "wof:parent_id":907199705,
     "wof:placetype":"locality",

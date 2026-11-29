@@ -9,6 +9,19 @@
     "geom:bbox":"24.98382,64.24302,24.98382,64.24302",
     "geom:latitude":64.24302,
     "geom:longitude":24.98382,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Lehtimaeki",
+    "gn:country_code":"FI",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":648556,
+    "gn:latitude":64.24302,
+    "gn:longitude":24.98382,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"Lehtim\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199517 (Oulainen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 648556: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/648556"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016976,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lehtim\u00e4ki",
     "wof:parent_id":907199517,
     "wof:placetype":"locality",

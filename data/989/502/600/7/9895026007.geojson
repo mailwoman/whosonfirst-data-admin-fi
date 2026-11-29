@@ -9,6 +9,19 @@
     "geom:bbox":"24.54396,64.35331,24.54396,64.35331",
     "geom:latitude":64.35331,
     "geom:longitude":24.54396,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Vitopera",
+    "gn:country_code":"FI",
+    "gn:dem":56,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13219692,
+    "gn:latitude":64.35331,
+    "gn:longitude":24.54396,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Vitoper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199489 (Merijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13219692: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13219692"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026007,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vitoper\u00e4",
     "wof:parent_id":907199489,
     "wof:placetype":"locality",

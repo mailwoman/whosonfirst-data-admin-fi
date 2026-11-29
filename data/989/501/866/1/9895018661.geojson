@@ -9,6 +9,18 @@
     "geom:bbox":"22.90889,60.87276,22.90889,60.87276",
     "geom:latitude":60.87276,
     "geom:longitude":22.90889,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Isoniittu",
+    "gn:country_code":"FI",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12600397,
+    "gn:latitude":60.87276,
+    "gn:longitude":22.90889,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Isoniittu",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198963 (Loimaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12600397: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12600397"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018661,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Isoniittu",
     "wof:parent_id":907198963,
     "wof:placetype":"locality",

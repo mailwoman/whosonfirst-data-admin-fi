@@ -9,6 +9,18 @@
     "geom:bbox":"24.44137,60.92394,24.44137,60.92394",
     "geom:latitude":60.92394,
     "geom:longitude":24.44137,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Katiskoski",
+    "gn:country_code":"FI",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12589473,
+    "gn:latitude":60.92394,
+    "gn:longitude":24.44137,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Katiskoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199245 (Hameenlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12589473: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12589473"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018427,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Katiskoski",
     "wof:parent_id":907199245,
     "wof:placetype":"locality",

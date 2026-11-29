@@ -9,6 +9,18 @@
     "geom:bbox":"23.19713,60.2032,23.19713,60.2032",
     "geom:latitude":60.2032,
     "geom:longitude":23.19713,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Hiettaro",
+    "gn:country_code":"FI",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12299047,
+    "gn:latitude":60.2032,
+    "gn:longitude":23.19713,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Hiettaro",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198943 (Salo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12299047: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12299047"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017513,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hiettaro",
     "wof:parent_id":907198943,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.01891,61.62445,29.01891,61.62445",
     "geom:latitude":61.62445,
     "geom:longitude":29.01891,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Uitonniemi",
+    "gn:country_code":"FI",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":633488,
+    "gn:latitude":61.62445,
+    "gn:longitude":29.01891,
+    "gn:modification_date":"2024-01-09",
+    "gn:name":"Uitonniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198867 (Savonlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 633488: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/633488"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016567,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Uitonniemi",
     "wof:parent_id":907198867,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"26.39678,60.94438,26.39678,60.94438",
     "geom:latitude":60.94438,
     "geom:longitude":26.39678,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Hiekkaranta",
+    "gn:country_code":"FI",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11830388,
+    "gn:latitude":60.94438,
+    "gn:longitude":26.39678,
+    "gn:modification_date":"2018-03-10",
+    "gn:name":"Hiekkaranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198619 (Iitti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11830388: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11830388"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017333,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hiekkaranta",
     "wof:parent_id":907198619,
     "wof:placetype":"locality",

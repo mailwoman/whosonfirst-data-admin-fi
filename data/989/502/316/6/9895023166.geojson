@@ -9,6 +9,19 @@
     "geom:bbox":"27.33243,62.13301,27.33243,62.13301",
     "geom:latitude":62.13301,
     "geom:longitude":27.33243,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Ramalanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12917209,
+    "gn:latitude":62.13301,
+    "gn:longitude":27.33243,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"R\u00e4m\u00e4l\u00e4nm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199013 (Pieksamaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12917209: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12917209"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023166,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"R\u00e4m\u00e4l\u00e4nm\u00e4ki",
     "wof:parent_id":907199013,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.19093,61.53412,23.19093,61.53412",
     "geom:latitude":61.53412,
     "geom:longitude":23.19093,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"068",
+    "gn:asciiname":"Jylhanmaa",
+    "gn:country_code":"FI",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12897263,
+    "gn:latitude":61.53412,
+    "gn:longitude":23.19093,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Jylh\u00e4nmaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199751 (Sastamala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12897263: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12897263"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022926,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jylh\u00e4nmaa",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

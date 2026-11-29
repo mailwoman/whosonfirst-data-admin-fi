@@ -9,6 +9,19 @@
     "geom:bbox":"27.92824,66.02273,27.92824,66.02273",
     "geom:latitude":66.02273,
     "geom:longitude":27.92824,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Lauhkea",
+    "gn:country_code":"FI",
+    "gn:dem":273,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13386505,
+    "gn:latitude":66.02273,
+    "gn:longitude":27.92824,
+    "gn:modification_date":"2025-06-14",
+    "gn:name":"Lauhkea",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199533 (Posio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13386505: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13386505"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027376,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lauhkea",
     "wof:parent_id":907199533,
     "wof:placetype":"locality",

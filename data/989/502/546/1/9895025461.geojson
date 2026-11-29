@@ -9,6 +9,19 @@
     "geom:bbox":"23.18085,63.79236,23.18085,63.79236",
     "geom:latitude":63.79236,
     "geom:longitude":23.18085,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"162",
+    "gn:asciiname":"Pimjalo",
+    "gn:country_code":"FI",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13184928,
+    "gn:latitude":63.79236,
+    "gn:longitude":23.18085,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Pimjalo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199049 (Kokkola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13184928: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13184928"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025461,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pimjalo",
     "wof:parent_id":907199049,
     "wof:placetype":"locality",

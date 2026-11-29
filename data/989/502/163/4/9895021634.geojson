@@ -9,6 +9,19 @@
     "geom:bbox":"24.67347,61.39294,24.67347,61.39294",
     "geom:latitude":61.39294,
     "geom:longitude":24.67347,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Niitynlahti",
+    "gn:country_code":"FI",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12826764,
+    "gn:latitude":61.39294,
+    "gn:longitude":24.67347,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Niitynlahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199187 (Palkane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12826764: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12826764"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021634,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Niitynlahti",
     "wof:parent_id":907199187,
     "wof:placetype":"locality",

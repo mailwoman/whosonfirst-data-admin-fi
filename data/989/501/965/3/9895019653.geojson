@@ -9,6 +9,19 @@
     "geom:bbox":"25.56855,60.33478,25.56855,60.33478",
     "geom:latitude":60.33478,
     "geom:longitude":25.56855,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Sillvik",
+    "gn:country_code":"FI",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12679696,
+    "gn:latitude":60.33478,
+    "gn:longitude":25.56855,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Sillvik",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198525 (Porvoo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12679696: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12679696"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019653,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sillvik",
     "wof:parent_id":907198525,
     "wof:placetype":"locality",

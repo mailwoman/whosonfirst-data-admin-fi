@@ -9,6 +9,19 @@
     "geom:bbox":"23.26767,63.31129,23.26767,63.31129",
     "geom:latitude":63.31129,
     "geom:longitude":23.26767,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Laukkonen",
+    "gn:country_code":"FI",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12938685,
+    "gn:latitude":63.31129,
+    "gn:longitude":23.26767,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Laukkonen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199237 (Kauhava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12938685: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12938685"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023660,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Laukkonen",
     "wof:parent_id":907199237,
     "wof:placetype":"locality",

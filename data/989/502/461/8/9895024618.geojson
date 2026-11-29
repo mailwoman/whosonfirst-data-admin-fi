@@ -9,6 +9,19 @@
     "geom:bbox":"25.60597,62.81016,25.60597,62.81016",
     "geom:latitude":62.81016,
     "geom:longitude":25.60597,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"138",
+    "gn:asciiname":"Suljetunmaki",
+    "gn:country_code":"FI",
+    "gn:dem":168,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13078009,
+    "gn:latitude":62.81016,
+    "gn:longitude":25.60597,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Suljetunm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199213 (Saarijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13078009: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13078009"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024618,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Suljetunm\u00e4ki",
     "wof:parent_id":907199213,
     "wof:placetype":"locality",

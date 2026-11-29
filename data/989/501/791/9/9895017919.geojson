@@ -9,6 +9,18 @@
     "geom:bbox":"22.71914,61.27877,22.71914,61.27877",
     "geom:latitude":61.27877,
     "geom:longitude":22.71914,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Aetsanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":57,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12568736,
+    "gn:latitude":61.27877,
+    "gn:longitude":22.71914,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"\u00c4ets\u00e4nm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199751 (Sastamala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12568736: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12568736"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017919,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"\u00c4ets\u00e4nm\u00e4ki",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

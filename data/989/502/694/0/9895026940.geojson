@@ -9,6 +9,19 @@
     "geom:bbox":"28.28815,64.07612,28.28815,64.07612",
     "geom:latitude":64.07612,
     "geom:longitude":28.28815,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Rekivaara",
+    "gn:country_code":"FI",
+    "gn:dem":159,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13331763,
+    "gn:latitude":64.07612,
+    "gn:longitude":28.28815,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Rekivaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199319 (Sotkamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13331763: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13331763"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026940,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rekivaara",
     "wof:parent_id":907199319,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.64766,61.34196,23.64766,61.34196",
     "geom:latitude":61.34196,
     "geom:longitude":23.64766,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Mayria",
+    "gn:country_code":"FI",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12819941,
+    "gn:latitude":61.34196,
+    "gn:longitude":23.64766,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"M\u00e4yri\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199279 (Lempaala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12819941: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12819941"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021379,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00e4yri\u00e4",
     "wof:parent_id":907199279,
     "wof:placetype":"locality",

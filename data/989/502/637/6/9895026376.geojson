@@ -9,6 +9,19 @@
     "geom:bbox":"26.50599,64.45304,26.50599,64.45304",
     "geom:latitude":64.45304,
     "geom:longitude":26.50599,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Ojanneva",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13232859,
+    "gn:latitude":64.45304,
+    "gn:longitude":26.50599,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Ojanneva",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199621 (Vaala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13232859: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13232859"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026376,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ojanneva",
     "wof:parent_id":907199621,
     "wof:placetype":"locality",

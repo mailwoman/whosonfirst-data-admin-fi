@@ -9,6 +9,19 @@
     "geom:bbox":"23.12577,63.63162,23.12577,63.63162",
     "geom:latitude":63.63162,
     "geom:longitude":23.12577,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Houtjarvbacka",
+    "gn:country_code":"FI",
+    "gn:dem":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13194915,
+    "gn:latitude":63.63162,
+    "gn:longitude":23.12577,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"H\u00f6utj\u00e4rvbacka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199161 (Pedersoren kunta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13194915: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13194915"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025589,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"H\u00f6utj\u00e4rvbacka",
     "wof:parent_id":907199161,
     "wof:placetype":"locality",

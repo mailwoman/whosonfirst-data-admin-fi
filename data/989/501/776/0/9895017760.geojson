@@ -9,6 +9,20 @@
     "geom:bbox":"23.97355,62.8293,23.97355,62.8293",
     "geom:latitude":62.8293,
     "geom:longitude":23.97355,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Livonkylae",
+    "gn:country_code":"FI",
+    "gn:dem":208,
+    "gn:elevation":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12382247,
+    "gn:latitude":62.8293,
+    "gn:longitude":23.97355,
+    "gn:modification_date":"2021-12-03",
+    "gn:name":"Livonkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199105 (Alajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12382247: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12382247"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +80,7 @@
         }
     ],
     "wof:id":9895017760,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Livonkyl\u00e4",
     "wof:parent_id":907199105,
     "wof:placetype":"locality",

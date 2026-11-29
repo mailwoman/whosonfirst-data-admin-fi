@@ -9,6 +9,19 @@
     "geom:bbox":"28.44391,63.36272,28.44391,63.36272",
     "geom:latitude":63.36272,
     "geom:longitude":28.44391,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Roinilanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13203364,
+    "gn:latitude":63.36272,
+    "gn:longitude":28.44391,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Roinilanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199323 (Rautavaara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13203364: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13203364"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025690,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Roinilanm\u00e4ki",
     "wof:parent_id":907199323,
     "wof:placetype":"locality",

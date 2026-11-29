@@ -9,6 +9,19 @@
     "geom:bbox":"26.77944,63.54327,26.77944,63.54327",
     "geom:latitude":63.54327,
     "geom:longitude":26.77944,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Perhonsiipi",
+    "gn:country_code":"FI",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13248345,
+    "gn:latitude":63.54327,
+    "gn:longitude":26.77944,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Perhonsiipi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199481 (Kiuruvesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13248345: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13248345"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026621,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Perhonsiipi",
     "wof:parent_id":907199481,
     "wof:placetype":"locality",

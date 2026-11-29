@@ -9,6 +9,18 @@
     "geom:bbox":"25.22311,60.61651,25.22311,60.61651",
     "geom:latitude":60.61651,
     "geom:longitude":25.22311,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Makipuoli",
+    "gn:country_code":"FI",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12580876,
+    "gn:latitude":60.61651,
+    "gn:longitude":25.22311,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"M\u00e4kipuoli",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198557 (Mantsala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12580876: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12580876"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018173,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00e4kipuoli",
     "wof:parent_id":907198557,
     "wof:placetype":"locality",

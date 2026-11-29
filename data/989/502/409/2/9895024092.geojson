@@ -9,6 +9,19 @@
     "geom:bbox":"22.73832,63.72164,22.73832,63.72164",
     "geom:latitude":63.72164,
     "geom:longitude":22.73832,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Riso",
+    "gn:country_code":"FI",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13038514,
+    "gn:latitude":63.72164,
+    "gn:longitude":22.73832,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Ris\u00f6",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199167 (Luoto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13038514: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13038514"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024092,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ris\u00f6",
     "wof:parent_id":907199167,
     "wof:placetype":"locality",

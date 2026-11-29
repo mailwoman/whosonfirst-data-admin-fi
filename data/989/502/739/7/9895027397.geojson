@@ -9,6 +9,19 @@
     "geom:bbox":"28.01669,65.86668,28.01669,65.86668",
     "geom:latitude":65.86668,
     "geom:longitude":28.01669,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Loytovaara",
+    "gn:country_code":"FI",
+    "gn:dem":255,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13389940,
+    "gn:latitude":65.86668,
+    "gn:longitude":28.01669,
+    "gn:modification_date":"2025-06-14",
+    "gn:name":"L\u00f6yt\u00f6vaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199533 (Posio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13389940: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13389940"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027397,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"L\u00f6yt\u00f6vaara",
     "wof:parent_id":907199533,
     "wof:placetype":"locality",

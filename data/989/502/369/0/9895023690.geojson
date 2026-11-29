@@ -9,6 +9,19 @@
     "geom:bbox":"23.55669,63.4074,23.55669,63.4074",
     "geom:latitude":63.4074,
     "geom:longitude":23.55669,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Tervaskangas",
+    "gn:country_code":"FI",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12940177,
+    "gn:latitude":63.4074,
+    "gn:longitude":23.55669,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Tervaskangas",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199283 (Evijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12940177: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12940177"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023690,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tervaskangas",
     "wof:parent_id":907199283,
     "wof:placetype":"locality",

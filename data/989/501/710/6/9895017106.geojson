@@ -9,6 +9,19 @@
     "geom:bbox":"23.73757,62.09795,23.73757,62.09795",
     "geom:latitude":62.09795,
     "geom:longitude":23.73757,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"069",
+    "gn:asciiname":"Keihaes",
+    "gn:country_code":"FI",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":653429,
+    "gn:latitude":62.09795,
+    "gn:longitude":23.73757,
+    "gn:modification_date":"2024-05-15",
+    "gn:name":"Keih\u00e4s",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199171 (Virrat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 653429: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/653429"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017106,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Keih\u00e4s",
     "wof:parent_id":907199171,
     "wof:placetype":"locality",

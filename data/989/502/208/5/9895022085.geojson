@@ -9,6 +9,19 @@
     "geom:bbox":"22.30403,61.796,22.30403,61.796",
     "geom:latitude":61.796,
     "geom:longitude":22.30403,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Alaska",
+    "gn:country_code":"FI",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12852745,
+    "gn:latitude":61.796,
+    "gn:longitude":22.30403,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Alaska",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199299 (Kankaanpaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12852745: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12852745"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022085,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Alaska",
     "wof:parent_id":907199299,
     "wof:placetype":"locality",

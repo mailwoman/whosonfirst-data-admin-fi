@@ -9,6 +9,19 @@
     "geom:bbox":"23.80259,61.36447,23.80259,61.36447",
     "geom:latitude":61.36447,
     "geom:longitude":23.80259,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Marjamaki",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12820158,
+    "gn:latitude":61.36447,
+    "gn:longitude":23.80259,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Marjam\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199279 (Lempaala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12820158: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12820158"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021386,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Marjam\u00e4ki",
     "wof:parent_id":907199279,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.85395,63.15511,22.85395,63.15511",
     "geom:latitude":63.15511,
     "geom:longitude":22.85395,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Kotoluhta",
+    "gn:country_code":"FI",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12942568,
+    "gn:latitude":63.15511,
+    "gn:longitude":22.85395,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Kotoluhta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199237 (Kauhava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12942568: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12942568"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023757,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kotoluhta",
     "wof:parent_id":907199237,
     "wof:placetype":"locality",

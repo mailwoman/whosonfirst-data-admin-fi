@@ -9,6 +9,19 @@
     "geom:bbox":"25.61277,60.68303,25.61277,60.68303",
     "geom:latitude":60.68303,
     "geom:longitude":25.61277,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Kurunkulma",
+    "gn:country_code":"FI",
+    "gn:dem":47,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12632911,
+    "gn:latitude":60.68303,
+    "gn:longitude":25.61277,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Kurunkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198577 (Orimattila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12632911: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12632911"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018963,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kurunkulma",
     "wof:parent_id":907198577,
     "wof:placetype":"locality",

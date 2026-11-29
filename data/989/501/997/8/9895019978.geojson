@@ -9,6 +9,19 @@
     "geom:bbox":"28.25035,61.54039,28.25035,61.54039",
     "geom:latitude":61.54039,
     "geom:longitude":28.25035,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Oritsalo",
+    "gn:country_code":"FI",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12707474,
+    "gn:latitude":61.54039,
+    "gn:longitude":28.25035,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Oritsalo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198757 (Puumala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12707474: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12707474"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019978,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Oritsalo",
     "wof:parent_id":907198757,
     "wof:placetype":"locality",

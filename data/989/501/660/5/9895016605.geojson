@@ -9,6 +9,19 @@
     "geom:bbox":"29.10062,64.49391,29.10062,64.49391",
     "geom:latitude":64.49391,
     "geom:longitude":29.10062,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Tapanikyla",
+    "gn:country_code":"FI",
+    "gn:dem":194,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":634931,
+    "gn:latitude":64.49391,
+    "gn:longitude":29.10062,
+    "gn:modification_date":"2025-05-15",
+    "gn:name":"Tapanikyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199531 (Hyrynsalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 634931: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/634931"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016605,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tapanikyl\u00e4",
     "wof:parent_id":907199531,
     "wof:placetype":"locality",

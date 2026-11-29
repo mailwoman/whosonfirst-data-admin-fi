@@ -9,6 +9,18 @@
     "geom:bbox":"23.9465,60.1845,23.9465,60.1845",
     "geom:latitude":60.1845,
     "geom:longitude":23.9465,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Brotorp",
+    "gn:country_code":"FI",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12590416,
+    "gn:latitude":60.1845,
+    "gn:longitude":23.9465,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Brotorp",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198655 (Lohja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12590416: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12590416"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018449,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Brotorp",
     "wof:parent_id":907198655,
     "wof:placetype":"locality",

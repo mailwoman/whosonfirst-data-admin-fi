@@ -9,6 +9,19 @@
     "geom:bbox":"27.00159,60.56248,27.00159,60.56248",
     "geom:latitude":60.56248,
     "geom:longitude":27.00159,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"082",
+    "gn:asciiname":"Rantahaka",
+    "gn:country_code":"FI",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12705289,
+    "gn:latitude":60.56248,
+    "gn:longitude":27.00159,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Rantahaka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198683 (Kotka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12705289: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12705289"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019952,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rantahaka",
     "wof:parent_id":907198683,
     "wof:placetype":"locality",

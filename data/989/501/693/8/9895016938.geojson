@@ -9,6 +9,19 @@
     "geom:bbox":"28.27953,65.01574,28.27953,65.01574",
     "geom:latitude":65.01574,
     "geom:longitude":28.27953,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Luokkala",
+    "gn:country_code":"FI",
+    "gn:dem":214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":647433,
+    "gn:latitude":65.01574,
+    "gn:longitude":28.27953,
+    "gn:modification_date":"2025-06-12",
+    "gn:name":"Luokkala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199501 (Suomussalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 647433: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/647433"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016938,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Luokkala",
     "wof:parent_id":907199501,
     "wof:placetype":"locality",

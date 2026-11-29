@@ -9,6 +9,19 @@
     "geom:bbox":"22.99844,61.6419,22.99844,61.6419",
     "geom:latitude":61.6419,
     "geom:longitude":22.99844,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Kohkoro",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12858113,
+    "gn:latitude":61.6419,
+    "gn:longitude":22.99844,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"K\u00f6hk\u00f6r\u00f6",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199131 (Hameenkyro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12858113: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12858113"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022256,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00f6hk\u00f6r\u00f6",
     "wof:parent_id":907199131,
     "wof:placetype":"locality",

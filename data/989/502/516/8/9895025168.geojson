@@ -9,6 +9,19 @@
     "geom:bbox":"28.12,63.05914,28.12,63.05914",
     "geom:latitude":63.05914,
     "geom:longitude":28.12,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Honkanen",
+    "gn:country_code":"FI",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13170822,
+    "gn:latitude":63.05914,
+    "gn:longitude":28.12,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Honkanen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199339 (Juankoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13170822: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13170822"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025168,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Honkanen",
     "wof:parent_id":907199339,
     "wof:placetype":"locality",

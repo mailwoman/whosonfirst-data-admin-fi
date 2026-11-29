@@ -9,6 +9,19 @@
     "geom:bbox":"25.73455,60.31442,25.73455,60.31442",
     "geom:latitude":60.31442,
     "geom:longitude":25.73455,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Hommanas",
+    "gn:country_code":"FI",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12679372,
+    "gn:latitude":60.31442,
+    "gn:longitude":25.73455,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Homman\u00e4s",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198525 (Porvoo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12679372: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12679372"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019644,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Homman\u00e4s",
     "wof:parent_id":907198525,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.06845,60.75293,25.06845,60.75293",
     "geom:latitude":60.75293,
     "geom:longitude":25.06845,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"052",
+    "gn:asciiname":"Oitin Metsakulma",
+    "gn:country_code":"FI",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12665717,
+    "gn:latitude":60.75293,
+    "gn:longitude":25.06845,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Oitin Mets\u00e4kulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198561 (Hausjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12665717: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12665717"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019265,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Oitin Mets\u00e4kulma",
     "wof:parent_id":907198561,
     "wof:placetype":"locality",

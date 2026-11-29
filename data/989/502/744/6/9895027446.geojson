@@ -9,6 +9,19 @@
     "geom:bbox":"23.59578,62.3973,23.59578,62.3973",
     "geom:latitude":62.3973,
     "geom:longitude":23.59578,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"069",
+    "gn:asciiname":"Sulkava",
+    "gn:country_code":"FI",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13455041,
+    "gn:latitude":62.3973,
+    "gn:longitude":23.59578,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Sulkava",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199171 (Virrat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13455041: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13455041"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027446,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sulkava",
     "wof:parent_id":907199171,
     "wof:placetype":"locality",

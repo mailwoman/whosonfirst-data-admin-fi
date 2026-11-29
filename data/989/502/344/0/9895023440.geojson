@@ -9,6 +9,19 @@
     "geom:bbox":"28.10137,61.9832,28.10137,61.9832",
     "geom:latitude":61.9832,
     "geom:longitude":28.10137,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Ronostenkyla",
+    "gn:country_code":"FI",
+    "gn:dem":112,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12927541,
+    "gn:latitude":61.9832,
+    "gn:longitude":28.10137,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"R\u00f6n\u00f6stenkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198885 (Rantasalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12927541: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12927541"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023440,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"R\u00f6n\u00f6stenkyl\u00e4",
     "wof:parent_id":907198885,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.67778,65.73716,26.67778,65.73716",
     "geom:latitude":65.73716,
     "geom:longitude":26.67778,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"191",
+    "gn:asciiname":"Telkkala",
+    "gn:country_code":"FI",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13339635,
+    "gn:latitude":65.73716,
+    "gn:longitude":26.67778,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Telkk\u00e4l\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199493 (Ranua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13339635: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13339635"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027047,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Telkk\u00e4l\u00e4",
     "wof:parent_id":907199493,
     "wof:placetype":"locality",

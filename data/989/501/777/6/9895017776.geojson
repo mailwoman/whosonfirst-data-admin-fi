@@ -9,6 +9,19 @@
     "geom:bbox":"23.82994,63.01435,23.82994,63.01435",
     "geom:latitude":63.01435,
     "geom:longitude":23.82994,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Pekkola",
+    "gn:country_code":"FI",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440298,
+    "gn:latitude":63.01435,
+    "gn:longitude":23.82994,
+    "gn:modification_date":"2022-02-23",
+    "gn:name":"Pekkola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199105 (Alajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440298: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440298"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017776,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pekkola",
     "wof:parent_id":907199105,
     "wof:placetype":"locality",

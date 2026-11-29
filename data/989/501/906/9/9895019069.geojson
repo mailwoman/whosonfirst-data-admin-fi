@@ -9,6 +9,19 @@
     "geom:bbox":"25.78937,60.29924,25.78937,60.29924",
     "geom:latitude":60.29924,
     "geom:longitude":25.78937,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Barnens By",
+    "gn:country_code":"FI",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12638508,
+    "gn:latitude":60.29924,
+    "gn:longitude":25.78937,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Barnens By",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198525 (Porvoo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12638508: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12638508"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019069,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Barnens By",
     "wof:parent_id":907198525,
     "wof:placetype":"locality",

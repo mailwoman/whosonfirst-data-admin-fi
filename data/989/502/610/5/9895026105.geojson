@@ -9,6 +9,19 @@
     "geom:bbox":"24.78725,64.06554,24.78725,64.06554",
     "geom:latitude":64.06554,
     "geom:longitude":24.78725,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Saarenpera",
+    "gn:country_code":"FI",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13224420,
+    "gn:latitude":64.06554,
+    "gn:longitude":24.78725,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Saarenper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199437 (Ylivieska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13224420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13224420"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026105,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Saarenper\u00e4",
     "wof:parent_id":907199437,
     "wof:placetype":"locality",

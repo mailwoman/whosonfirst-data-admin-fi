@@ -9,6 +9,19 @@
     "geom:bbox":"24.37749,62.60821,24.37749,62.60821",
     "geom:latitude":62.60821,
     "geom:longitude":24.37749,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"144",
+    "gn:asciiname":"Kortteispera",
+    "gn:country_code":"FI",
+    "gn:dem":204,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13078756,
+    "gn:latitude":62.60821,
+    "gn:longitude":24.37749,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Kortteisper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199089 (Ahtari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13078756: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13078756"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024632,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kortteisper\u00e4",
     "wof:parent_id":907199089,
     "wof:placetype":"locality",

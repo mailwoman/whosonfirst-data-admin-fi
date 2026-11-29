@@ -9,6 +9,19 @@
     "geom:bbox":"27.95522,65.93182,27.95522,65.93182",
     "geom:latitude":65.93182,
     "geom:longitude":27.95522,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Suojarvi",
+    "gn:country_code":"FI",
+    "gn:dem":259,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13389705,
+    "gn:latitude":65.93182,
+    "gn:longitude":27.95522,
+    "gn:modification_date":"2025-06-14",
+    "gn:name":"Suoj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199533 (Posio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13389705: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13389705"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027395,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Suoj\u00e4rvi",
     "wof:parent_id":907199533,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.49592,63.8667,25.49592,63.8667",
     "geom:latitude":63.8667,
     "geom:longitude":25.49592,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Jokela",
+    "gn:country_code":"FI",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13607673,
+    "gn:latitude":63.8667,
+    "gn:longitude":25.49592,
+    "gn:modification_date":"2026-03-18",
+    "gn:name":"Jokela",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199639 (Haapajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13607673: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13607673"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027751,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jokela",
     "wof:parent_id":907199639,
     "wof:placetype":"locality",

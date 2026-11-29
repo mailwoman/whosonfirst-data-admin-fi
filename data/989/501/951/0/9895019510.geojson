@@ -9,6 +9,19 @@
     "geom:bbox":"25.26804,60.72521,25.26804,60.72521",
     "geom:latitude":60.72521,
     "geom:longitude":25.26804,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Suojarvi",
+    "gn:country_code":"FI",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12676678,
+    "gn:latitude":60.72521,
+    "gn:longitude":25.26804,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Suoj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198557 (Mantsala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12676678: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12676678"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019510,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Suoj\u00e4rvi",
     "wof:parent_id":907198557,
     "wof:placetype":"locality",

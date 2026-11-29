@@ -9,6 +9,18 @@
     "geom:bbox":"24.51003,60.21448,24.51003,60.21448",
     "geom:latitude":60.21448,
     "geom:longitude":24.51003,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Loojarvi",
+    "gn:country_code":"FI",
+    "gn:dem":35,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12201702,
+    "gn:latitude":60.21448,
+    "gn:longitude":24.51003,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Looj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198517 (Espoo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12201702: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12201702"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017406,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Looj\u00e4rvi",
     "wof:parent_id":907198517,
     "wof:placetype":"locality",

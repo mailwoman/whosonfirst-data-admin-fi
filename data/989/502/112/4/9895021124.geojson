@@ -9,6 +9,19 @@
     "geom:bbox":"29.39691,63.85172,29.39691,63.85172",
     "geom:latitude":63.85172,
     "geom:longitude":29.39691,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Kujanki",
+    "gn:country_code":"FI",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12783311,
+    "gn:latitude":63.85172,
+    "gn:longitude":29.39691,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Kujanki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199409 (Nurmes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12783311: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12783311"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021124,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kujanki",
     "wof:parent_id":907199409,
     "wof:placetype":"locality",

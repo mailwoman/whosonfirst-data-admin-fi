@@ -9,6 +9,19 @@
     "geom:bbox":"30.17833,63.20405,30.17833,63.20405",
     "geom:latitude":63.20405,
     "geom:longitude":30.17833,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Matovaara",
+    "gn:country_code":"FI",
+    "gn:dem":180,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":646386,
+    "gn:latitude":63.20405,
+    "gn:longitude":30.17833,
+    "gn:modification_date":"2024-04-20",
+    "gn:name":"Matovaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199605 (Lieksa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 646386: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/646386"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016906,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Matovaara",
     "wof:parent_id":907199605,
     "wof:placetype":"locality",

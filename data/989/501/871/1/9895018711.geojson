@@ -9,6 +9,18 @@
     "geom:bbox":"23.09036,60.74237,23.09036,60.74237",
     "geom:latitude":60.74237,
     "geom:longitude":23.09036,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Penninkulma",
+    "gn:country_code":"FI",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12602112,
+    "gn:latitude":60.74237,
+    "gn:longitude":23.09036,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Penninkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198963 (Loimaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12602112: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12602112"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018711,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Penninkulma",
     "wof:parent_id":907198963,
     "wof:placetype":"locality",

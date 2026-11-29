@@ -9,6 +9,19 @@
     "geom:bbox":"23.33897,62.55789,23.33897,62.55789",
     "geom:latitude":62.55789,
     "geom:longitude":23.33897,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"144",
+    "gn:asciiname":"Vallinmaki",
+    "gn:country_code":"FI",
+    "gn:dem":128,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12950597,
+    "gn:latitude":62.55789,
+    "gn:longitude":23.33897,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Vallinm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199157 (Alavus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12950597: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12950597"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024006,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vallinm\u00e4ki",
     "wof:parent_id":907199157,
     "wof:placetype":"locality",

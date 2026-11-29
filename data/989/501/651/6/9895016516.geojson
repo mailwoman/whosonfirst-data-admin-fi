@@ -9,6 +9,19 @@
     "geom:bbox":"21.18013,62.56881,21.18013,62.56881",
     "geom:latitude":62.56881,
     "geom:longitude":21.18013,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"153",
+    "gn:asciiname":"Verkan",
+    "gn:country_code":"FI",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":631928,
+    "gn:latitude":62.56881,
+    "gn:longitude":21.18013,
+    "gn:modification_date":"2024-08-12",
+    "gn:name":"Verkan",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199661 (Narpio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 631928: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/631928"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016516,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Verkan",
     "wof:parent_id":907199661,
     "wof:placetype":"locality",

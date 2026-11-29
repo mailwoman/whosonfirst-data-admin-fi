@@ -9,6 +9,19 @@
     "geom:bbox":"27.7915,61.07988,27.7915,61.07988",
     "geom:latitude":61.07988,
     "geom:longitude":27.7915,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Toukkala",
+    "gn:country_code":"FI",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12697749,
+    "gn:latitude":61.07988,
+    "gn:longitude":27.7915,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Toukkala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198959 (Lemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12697749: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12697749"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019747,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Toukkala",
     "wof:parent_id":907198959,
     "wof:placetype":"locality",

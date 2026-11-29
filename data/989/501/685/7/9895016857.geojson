@@ -9,6 +9,19 @@
     "geom:bbox":"23.53778,61.17159,23.53778,61.17159",
     "geom:latitude":61.17159,
     "geom:longitude":23.53778,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"063",
+    "gn:asciiname":"Niitunkulma",
+    "gn:country_code":"FI",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":644695,
+    "gn:latitude":61.17159,
+    "gn:longitude":23.53778,
+    "gn:modification_date":"2024-05-15",
+    "gn:name":"Niitunkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199731 (Akaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 644695: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/644695"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016857,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Niitunkulma",
     "wof:parent_id":907199731,
     "wof:placetype":"locality",

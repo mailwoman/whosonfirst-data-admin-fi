@@ -9,6 +9,19 @@
     "geom:bbox":"26.53715,60.35407,26.53715,60.35407",
     "geom:latitude":60.35407,
     "geom:longitude":26.53715,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"016",
+    "gn:asciiname":"Kungshamn",
+    "gn:country_code":"FI",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12639139,
+    "gn:latitude":60.35407,
+    "gn:longitude":26.53715,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Kungshamn",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198469 (Loviisa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12639139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12639139"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019076,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kungshamn",
     "wof:parent_id":907198469,
     "wof:placetype":"locality",

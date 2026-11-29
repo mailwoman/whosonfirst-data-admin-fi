@@ -9,6 +9,19 @@
     "geom:bbox":"23.69553,61.24504,23.69553,61.24504",
     "geom:latitude":61.24504,
     "geom:longitude":23.69553,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Lohnattila",
+    "gn:country_code":"FI",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12822476,
+    "gn:latitude":61.24504,
+    "gn:longitude":23.69553,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Lohnattila",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198735 (Vesilahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12822476: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12822476"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021510,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lohnattila",
     "wof:parent_id":907198735,
     "wof:placetype":"locality",

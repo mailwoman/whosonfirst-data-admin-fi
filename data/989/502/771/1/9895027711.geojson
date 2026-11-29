@@ -9,6 +9,19 @@
     "geom:bbox":"26.69972,67.32965,26.69972,67.32965",
     "geom:latitude":67.32965,
     "geom:longitude":26.69972,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Valisuvanto",
+    "gn:country_code":"FI",
+    "gn:dem":188,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13484822,
+    "gn:latitude":67.32965,
+    "gn:longitude":26.69972,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"V\u00e4lisuvanto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199561 (Sodankyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13484822: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13484822"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027711,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"V\u00e4lisuvanto",
     "wof:parent_id":907199561,
     "wof:placetype":"locality",

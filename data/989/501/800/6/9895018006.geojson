@@ -9,6 +9,18 @@
     "geom:bbox":"23.5196,60.83147,23.5196,60.83147",
     "geom:latitude":60.83147,
     "geom:longitude":23.5196,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Lamminkyla",
+    "gn:country_code":"FI",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12569861,
+    "gn:latitude":60.83147,
+    "gn:longitude":23.5196,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Lamminkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198951 (Jokioinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12569861: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12569861"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018006,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lamminkyl\u00e4",
     "wof:parent_id":907198951,
     "wof:placetype":"locality",

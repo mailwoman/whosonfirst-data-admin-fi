@@ -9,6 +9,19 @@
     "geom:bbox":"23.47831,60.1033,23.47831,60.1033",
     "geom:latitude":60.1033,
     "geom:longitude":23.47831,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"014",
+    "gn:asciiname":"Broedtorp",
+    "gn:country_code":"FI",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":660470,
+    "gn:latitude":60.1033,
+    "gn:longitude":23.47831,
+    "gn:modification_date":"2023-10-06",
+    "gn:name":"Br\u00f6dtorp",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199747 (Raasepori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 660470: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/660470"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017279,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Br\u00f6dtorp",
     "wof:parent_id":907199747,
     "wof:placetype":"locality",

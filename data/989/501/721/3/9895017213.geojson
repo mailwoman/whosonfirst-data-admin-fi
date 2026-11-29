@@ -9,6 +9,19 @@
     "geom:bbox":"23.84038,63.94664,23.84038,63.94664",
     "geom:latitude":63.94664,
     "geom:longitude":23.84038,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"162",
+    "gn:asciiname":"Hollanti",
+    "gn:country_code":"FI",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":657535,
+    "gn:latitude":63.94664,
+    "gn:longitude":23.84038,
+    "gn:modification_date":"2025-01-10",
+    "gn:name":"Hollanti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198997 (Kannus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 657535: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/657535"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017213,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hollanti",
     "wof:parent_id":907198997,
     "wof:placetype":"locality",

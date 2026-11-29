@@ -9,6 +9,19 @@
     "geom:bbox":"29.18773,62.89965,29.18773,62.89965",
     "geom:latitude":62.89965,
     "geom:longitude":29.18773,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Rapa-Ryysa",
+    "gn:country_code":"FI",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13211744,
+    "gn:latitude":62.89965,
+    "gn:longitude":29.18773,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Rapa-Ryys\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199399 (Polvijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13211744: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13211744"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025856,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rapa-Ryys\u00e4",
     "wof:parent_id":907199399,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.32834,63.35686,28.32834,63.35686",
     "geom:latitude":63.35686,
     "geom:longitude":28.32834,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Riitamaki",
+    "gn:country_code":"FI",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13203492,
+    "gn:latitude":63.35686,
+    "gn:longitude":28.32834,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Riitam\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199323 (Rautavaara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13203492: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13203492"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025695,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Riitam\u00e4ki",
     "wof:parent_id":907199323,
     "wof:placetype":"locality",

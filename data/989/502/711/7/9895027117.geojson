@@ -9,6 +9,19 @@
     "geom:bbox":"25.36934,65.46175,25.36934,65.46175",
     "geom:latitude":65.46175,
     "geom:longitude":25.36934,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Itaranpera",
+    "gn:country_code":"FI",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13344854,
+    "gn:latitude":65.46175,
+    "gn:longitude":25.36934,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Itaranper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199699 (Ii), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13344854: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13344854"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027117,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Itaranper\u00e4",
     "wof:parent_id":907199699,
     "wof:placetype":"locality",

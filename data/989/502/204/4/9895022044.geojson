@@ -9,6 +9,19 @@
     "geom:bbox":"21.69651,61.8993,21.69651,61.8993",
     "geom:latitude":61.8993,
     "geom:longitude":21.69651,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Rannankulma",
+    "gn:country_code":"FI",
+    "gn:dem":46,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12850883,
+    "gn:latitude":61.8993,
+    "gn:longitude":21.69651,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Rannankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198797 (Merikarvia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12850883: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12850883"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022044,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rannankulma",
     "wof:parent_id":907198797,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.8858,60.76182,22.8858,60.76182",
     "geom:latitude":60.76182,
     "geom:longitude":22.8858,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"025",
+    "gn:asciiname":"Huovintie",
+    "gn:country_code":"FI",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":657069,
+    "gn:latitude":60.76182,
+    "gn:longitude":22.8858,
+    "gn:modification_date":"2023-10-06",
+    "gn:name":"Huovintie",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198963 (Loimaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 657069: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/657069"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017198,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Huovintie",
     "wof:parent_id":907198963,
     "wof:placetype":"locality",

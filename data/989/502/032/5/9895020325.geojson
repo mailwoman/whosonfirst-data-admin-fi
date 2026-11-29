@@ -9,6 +9,19 @@
     "geom:bbox":"30.20931,62.73693,30.20931,62.73693",
     "geom:latitude":62.73693,
     "geom:longitude":30.20931,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Jakojarvi",
+    "gn:country_code":"FI",
+    "gn:dem":128,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12730805,
+    "gn:latitude":62.73693,
+    "gn:longitude":30.20931,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Jakoj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199609 (Joensuu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12730805: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12730805"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020325,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jakoj\u00e4rvi",
     "wof:parent_id":907199609,
     "wof:placetype":"locality",

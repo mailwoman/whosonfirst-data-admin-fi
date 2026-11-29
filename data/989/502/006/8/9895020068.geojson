@@ -9,6 +9,19 @@
     "geom:bbox":"28.32145,61.34846,28.32145,61.34846",
     "geom:latitude":61.34846,
     "geom:longitude":28.32145,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"093",
+    "gn:asciiname":"Ruuska",
+    "gn:country_code":"FI",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12713954,
+    "gn:latitude":61.34846,
+    "gn:longitude":28.32145,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Ruuska",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198791 (Ruokolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12713954: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12713954"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020068,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ruuska",
     "wof:parent_id":907198791,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.33378,63.77444,24.33378,63.77444",
     "geom:latitude":63.77444,
     "geom:longitude":24.33378,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Parhiala",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13187903,
+    "gn:latitude":63.77444,
+    "gn:longitude":24.33378,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Parhiala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199309 (Toholampi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13187903: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13187903"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025502,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Parhiala",
     "wof:parent_id":907199309,
     "wof:placetype":"locality",

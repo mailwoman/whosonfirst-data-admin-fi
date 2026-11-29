@@ -9,6 +9,19 @@
     "geom:bbox":"29.18274,64.25387,29.18274,64.25387",
     "geom:latitude":64.25387,
     "geom:longitude":29.18274,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Juonto",
+    "gn:country_code":"FI",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13330988,
+    "gn:latitude":64.25387,
+    "gn:longitude":29.18274,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Juonto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199507 (Kuhmo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13330988: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13330988"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026919,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Juonto",
     "wof:parent_id":907199507,
     "wof:placetype":"locality",

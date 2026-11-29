@@ -9,6 +9,19 @@
     "geom:bbox":"30.20224,62.78922,30.20224,62.78922",
     "geom:latitude":62.78922,
     "geom:longitude":30.20224,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Haihanvaara",
+    "gn:country_code":"FI",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":659453,
+    "gn:latitude":62.78922,
+    "gn:longitude":30.20224,
+    "gn:modification_date":"2024-04-20",
+    "gn:name":"H\u00e4ih\u00e4nvaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199609 (Joensuu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 659453: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/659453"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017262,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"H\u00e4ih\u00e4nvaara",
     "wof:parent_id":907199609,
     "wof:placetype":"locality",

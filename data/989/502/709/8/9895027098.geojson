@@ -9,6 +9,19 @@
     "geom:bbox":"25.2201,65.64476,25.2201,65.64476",
     "geom:latitude":65.64476,
     "geom:longitude":25.2201,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Viinamaki",
+    "gn:country_code":"FI",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13343043,
+    "gn:latitude":65.64476,
+    "gn:longitude":25.2201,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Viinam\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199699 (Ii), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13343043: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13343043"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027098,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Viinam\u00e4ki",
     "wof:parent_id":907199699,
     "wof:placetype":"locality",

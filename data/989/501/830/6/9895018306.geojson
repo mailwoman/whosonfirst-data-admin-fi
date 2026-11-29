@@ -9,6 +9,18 @@
     "geom:bbox":"22.22405,60.58086,22.22405,60.58086",
     "geom:latitude":60.58086,
     "geom:longitude":22.22405,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Laiskanen",
+    "gn:country_code":"FI",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12583678,
+    "gn:latitude":60.58086,
+    "gn:longitude":22.22405,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Laiskanen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198981 (Rusko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12583678: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12583678"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018306,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Laiskanen",
     "wof:parent_id":907198981,
     "wof:placetype":"locality",

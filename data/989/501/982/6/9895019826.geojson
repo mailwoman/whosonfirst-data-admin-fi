@@ -9,6 +9,19 @@
     "geom:bbox":"27.11038,60.80383,27.11038,60.80383",
     "geom:latitude":60.80383,
     "geom:longitude":27.11038,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"081",
+    "gn:asciiname":"Mikkolankulma",
+    "gn:country_code":"FI",
+    "gn:dem":61,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12699639,
+    "gn:latitude":60.80383,
+    "gn:longitude":27.11038,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Mikkolankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198969 (Kouvola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12699639: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12699639"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019826,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mikkolankulma",
     "wof:parent_id":907198969,
     "wof:placetype":"locality",

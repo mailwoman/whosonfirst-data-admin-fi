@@ -9,6 +9,19 @@
     "geom:bbox":"21.20625,62.55893,21.20625,62.55893",
     "geom:latitude":62.55893,
     "geom:longitude":21.20625,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"153",
+    "gn:asciiname":"Finnsatret",
+    "gn:country_code":"FI",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13054676,
+    "gn:latitude":62.55893,
+    "gn:longitude":21.20625,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Finns\u00e4tret",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199661 (Narpio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13054676: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13054676"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024302,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Finns\u00e4tret",
     "wof:parent_id":907199661,
     "wof:placetype":"locality",

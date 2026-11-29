@@ -9,6 +9,19 @@
     "geom:bbox":"24.23726,60.78763,24.23726,60.78763",
     "geom:latitude":60.78763,
     "geom:longitude":24.23726,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"052",
+    "gn:asciiname":"Kaustankulma",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12664211,
+    "gn:latitude":60.78763,
+    "gn:longitude":24.23726,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Kaustankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198573 (Loppi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12664211: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12664211"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019205,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kaustankulma",
     "wof:parent_id":907198573,
     "wof:placetype":"locality",

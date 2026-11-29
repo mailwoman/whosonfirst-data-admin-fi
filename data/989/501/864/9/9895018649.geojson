@@ -9,6 +9,18 @@
     "geom:bbox":"22.78241,60.97429,22.78241,60.97429",
     "geom:latitude":60.97429,
     "geom:longitude":22.78241,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Jarvensuo",
+    "gn:country_code":"FI",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12600285,
+    "gn:latitude":60.97429,
+    "gn:longitude":22.78241,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"J\u00e4rvensuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198963 (Loimaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12600285: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12600285"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018649,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"J\u00e4rvensuo",
     "wof:parent_id":907198963,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"24.71435,60.67782,24.71435,60.67782",
     "geom:latitude":60.67782,
     "geom:longitude":24.71435,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Retkioja",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12579644,
+    "gn:latitude":60.67782,
+    "gn:longitude":24.71435,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Retkioja",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199603 (Riihimaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12579644: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12579644"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018127,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Retkioja",
     "wof:parent_id":907199603,
     "wof:placetype":"locality",

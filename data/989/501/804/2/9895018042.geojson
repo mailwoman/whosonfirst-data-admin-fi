@@ -9,6 +9,18 @@
     "geom:bbox":"22.75991,60.57216,22.75991,60.57216",
     "geom:latitude":60.57216,
     "geom:longitude":22.75991,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Juva",
+    "gn:country_code":"FI",
+    "gn:dem":60,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12571058,
+    "gn:latitude":60.57216,
+    "gn:longitude":22.75991,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Juva",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199011 (Lieto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12571058: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12571058"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018042,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Juva",
     "wof:parent_id":907199011,
     "wof:placetype":"locality",

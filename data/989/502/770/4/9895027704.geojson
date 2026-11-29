@@ -9,6 +9,19 @@
     "geom:bbox":"25.93691,67.3525,25.93691,67.3525",
     "geom:latitude":67.3525,
     "geom:longitude":25.93691,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Kaarto",
+    "gn:country_code":"FI",
+    "gn:dem":223,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13481931,
+    "gn:latitude":67.3525,
+    "gn:longitude":25.93691,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Kaarto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199561 (Sodankyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13481931: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13481931"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027704,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kaarto",
     "wof:parent_id":907199561,
     "wof:placetype":"locality",

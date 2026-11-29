@@ -9,6 +9,19 @@
     "geom:bbox":"24.07798,61.45326,24.07798,61.45326",
     "geom:latitude":61.45326,
     "geom:longitude":24.07798,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Herttuala",
+    "gn:country_code":"FI",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12825773,
+    "gn:latitude":61.45326,
+    "gn:longitude":24.07798,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Herttuala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199185 (Kangasala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12825773: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12825773"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021614,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Herttuala",
     "wof:parent_id":907199185,
     "wof:placetype":"locality",

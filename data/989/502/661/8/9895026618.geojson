@@ -9,6 +9,19 @@
     "geom:bbox":"26.71071,63.6102,26.71071,63.6102",
     "geom:latitude":63.6102,
     "geom:longitude":26.71071,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Karsikkoniemi",
+    "gn:country_code":"FI",
+    "gn:dem":112,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13248288,
+    "gn:latitude":63.6102,
+    "gn:longitude":26.71071,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Karsikkoniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199481 (Kiuruvesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13248288: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13248288"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026618,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Karsikkoniemi",
     "wof:parent_id":907199481,
     "wof:placetype":"locality",

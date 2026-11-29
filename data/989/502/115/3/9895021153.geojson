@@ -9,6 +9,19 @@
     "geom:bbox":"28.27635,66.28381,28.27635,66.28381",
     "geom:latitude":66.28381,
     "geom:longitude":28.27635,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Niirokumpu",
+    "gn:country_code":"FI",
+    "gn:dem":260,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12795010,
+    "gn:latitude":66.28381,
+    "gn:longitude":28.27635,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Niirokumpu",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199533 (Posio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12795010: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12795010"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021153,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Niirokumpu",
     "wof:parent_id":907199533,
     "wof:placetype":"locality",

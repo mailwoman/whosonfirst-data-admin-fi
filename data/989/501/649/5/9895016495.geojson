@@ -9,6 +9,19 @@
     "geom:bbox":"28.4226,68.8975,28.4226,68.8975",
     "geom:latitude":68.8975,
     "geom:longitude":28.4226,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Virtaniemi",
+    "gn:country_code":"FI",
+    "gn:dem":157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":631360,
+    "gn:latitude":68.8975,
+    "gn:longitude":28.4226,
+    "gn:modification_date":"2024-05-15",
+    "gn:name":"Virtaniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199567 (Inari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 631360: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/631360"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016495,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Virtaniemi",
     "wof:parent_id":907199567,
     "wof:placetype":"locality",

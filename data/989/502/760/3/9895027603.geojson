@@ -9,6 +9,19 @@
     "geom:bbox":"24.41705,66.38385,24.41705,66.38385",
     "geom:latitude":66.38385,
     "geom:longitude":24.41705,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"193",
+    "gn:asciiname":"Kuijasjoki",
+    "gn:country_code":"FI",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13471662,
+    "gn:latitude":66.38385,
+    "gn:longitude":24.41705,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Kuijasjoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199549 (Ylitornio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13471662: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13471662"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027603,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kuijasjoki",
     "wof:parent_id":907199549,
     "wof:placetype":"locality",

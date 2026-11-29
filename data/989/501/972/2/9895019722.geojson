@@ -9,6 +9,19 @@
     "geom:bbox":"27.68344,61.15629,27.68344,61.15629",
     "geom:latitude":61.15629,
     "geom:longitude":27.68344,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Torkkeli",
+    "gn:country_code":"FI",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12697287,
+    "gn:latitude":61.15629,
+    "gn:longitude":27.68344,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Torkkeli",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198759 (Savitaipale), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12697287: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12697287"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019722,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Torkkeli",
     "wof:parent_id":907198759,
     "wof:placetype":"locality",

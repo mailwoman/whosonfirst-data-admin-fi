@@ -9,6 +9,19 @@
     "geom:bbox":"22.81285,63.30564,22.81285,63.30564",
     "geom:latitude":63.30564,
     "geom:longitude":22.81285,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Tyni",
+    "gn:country_code":"FI",
+    "gn:dem":41,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12937136,
+    "gn:latitude":63.30564,
+    "gn:longitude":22.81285,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Tyni",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199237 (Kauhava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12937136: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12937136"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023612,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tyni",
     "wof:parent_id":907199237,
     "wof:placetype":"locality",

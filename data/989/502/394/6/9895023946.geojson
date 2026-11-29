@@ -9,6 +9,19 @@
     "geom:bbox":"22.76757,62.61051,22.76757,62.61051",
     "geom:latitude":62.61051,
     "geom:longitude":22.76757,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Rannanmaenloukko",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12948909,
+    "gn:latitude":62.61051,
+    "gn:longitude":22.76757,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Rannanm\u00e4enloukko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199007 (Kurikka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12948909: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12948909"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023946,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rannanm\u00e4enloukko",
     "wof:parent_id":907199007,
     "wof:placetype":"locality",

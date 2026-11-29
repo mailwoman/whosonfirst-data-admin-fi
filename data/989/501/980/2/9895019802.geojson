@@ -9,6 +9,19 @@
     "geom:bbox":"28.02702,61.02866,28.02702,61.02866",
     "geom:latitude":61.02866,
     "geom:longitude":28.02702,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Ranninkorpi",
+    "gn:country_code":"FI",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12699102,
+    "gn:latitude":61.02866,
+    "gn:longitude":28.02702,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"R\u00e4nninkorpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198887 (Lappeenranta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12699102: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12699102"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019802,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"R\u00e4nninkorpi",
     "wof:parent_id":907198887,
     "wof:placetype":"locality",

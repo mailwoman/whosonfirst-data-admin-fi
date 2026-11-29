@@ -9,6 +9,19 @@
     "geom:bbox":"23.80084,66.99524,23.80084,66.99524",
     "geom:latitude":66.99524,
     "geom:longitude":23.80084,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"193",
+    "gn:asciiname":"Tervaoja",
+    "gn:country_code":"FI",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13465694,
+    "gn:latitude":66.99524,
+    "gn:longitude":23.80084,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Tervaoja",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199553 (Pello), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13465694: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13465694"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027516,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tervaoja",
     "wof:parent_id":907199553,
     "wof:placetype":"locality",

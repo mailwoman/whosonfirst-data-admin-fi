@@ -9,6 +9,19 @@
     "geom:bbox":"22.95573,61.18231,22.95573,61.18231",
     "geom:latitude":61.18231,
     "geom:longitude":22.95573,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"068",
+    "gn:asciiname":"Kenninkulma",
+    "gn:country_code":"FI",
+    "gn:dem":104,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12820782,
+    "gn:latitude":61.18231,
+    "gn:longitude":22.95573,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Kenninkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198835 (Punkalaidun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12820782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12820782"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021415,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kenninkulma",
     "wof:parent_id":907198835,
     "wof:placetype":"locality",

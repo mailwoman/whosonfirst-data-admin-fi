@@ -9,6 +9,18 @@
     "geom:bbox":"23.19172,60.73426,23.19172,60.73426",
     "geom:latitude":60.73426,
     "geom:longitude":23.19172,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Palojoki",
+    "gn:country_code":"FI",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12602155,
+    "gn:latitude":60.73426,
+    "gn:longitude":23.19172,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Palojoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198549 (Somero), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12602155: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12602155"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018714,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Palojoki",
     "wof:parent_id":907198549,
     "wof:placetype":"locality",

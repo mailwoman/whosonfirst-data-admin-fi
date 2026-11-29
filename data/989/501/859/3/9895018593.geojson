@@ -9,6 +9,18 @@
     "geom:bbox":"22.60425,60.4492,22.60425,60.4492",
     "geom:latitude":60.4492,
     "geom:longitude":22.60425,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kampparla",
+    "gn:country_code":"FI",
+    "gn:dem":35,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12596591,
+    "gn:latitude":60.4492,
+    "gn:longitude":22.60425,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Kampparla",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199209 (Paimio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12596591: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12596591"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018593,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kampparla",
     "wof:parent_id":907199209,
     "wof:placetype":"locality",

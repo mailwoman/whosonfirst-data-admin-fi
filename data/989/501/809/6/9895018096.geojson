@@ -9,6 +9,18 @@
     "geom:bbox":"23.39314,60.6843,23.39314,60.6843",
     "geom:latitude":60.6843,
     "geom:longitude":23.39314,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Hongonkulma",
+    "gn:country_code":"FI",
+    "gn:dem":113,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12571942,
+    "gn:latitude":60.6843,
+    "gn:longitude":23.39314,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Hongonkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198549 (Somero), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12571942: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12571942"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018096,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hongonkulma",
     "wof:parent_id":907198549,
     "wof:placetype":"locality",

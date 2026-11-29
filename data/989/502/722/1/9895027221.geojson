@@ -9,6 +9,19 @@
     "geom:bbox":"27.91969,65.29993,27.91969,65.29993",
     "geom:latitude":65.29993,
     "geom:longitude":27.91969,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Materonniemi",
+    "gn:country_code":"FI",
+    "gn:dem":196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13358912,
+    "gn:latitude":65.29993,
+    "gn:longitude":27.91969,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Materonniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199499 (Pudasjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13358912: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13358912"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027221,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Materonniemi",
     "wof:parent_id":907199499,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.28737,64.0243,28.28737,64.0243",
     "geom:latitude":64.0243,
     "geom:longitude":28.28737,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Juurikkavaara",
+    "gn:country_code":"FI",
+    "gn:dem":191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13331919,
+    "gn:latitude":64.0243,
+    "gn:longitude":28.28737,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Juurikkavaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199319 (Sotkamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13331919: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13331919"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026946,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Juurikkavaara",
     "wof:parent_id":907199319,
     "wof:placetype":"locality",

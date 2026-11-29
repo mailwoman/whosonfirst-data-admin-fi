@@ -9,6 +9,19 @@
     "geom:bbox":"29.34627,63.11654,29.34627,63.11654",
     "geom:latitude":63.11654,
     "geom:longitude":29.34627,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Levavaara",
+    "gn:country_code":"FI",
+    "gn:dem":187,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12757152,
+    "gn:latitude":63.11654,
+    "gn:longitude":29.34627,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Lev\u00e4vaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199389 (Juuka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12757152: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12757152"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020884,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lev\u00e4vaara",
     "wof:parent_id":907199389,
     "wof:placetype":"locality",

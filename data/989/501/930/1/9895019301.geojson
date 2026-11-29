@@ -9,6 +9,19 @@
     "geom:bbox":"26.08568,60.91492,26.08568,60.91492",
     "geom:latitude":60.91492,
     "geom:longitude":26.08568,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Arola",
+    "gn:country_code":"FI",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12666855,
+    "gn:latitude":60.91492,
+    "gn:longitude":26.08568,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Arola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198647 (Lahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12666855: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12666855"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019301,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Arola",
     "wof:parent_id":907198647,
     "wof:placetype":"locality",

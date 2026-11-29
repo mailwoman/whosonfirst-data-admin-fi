@@ -9,6 +9,19 @@
     "geom:bbox":"25.64484,63.35172,25.64484,63.35172",
     "geom:latitude":63.35172,
     "geom:longitude":25.64484,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"138",
+    "gn:asciiname":"Luomalanranta",
+    "gn:country_code":"FI",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13069187,
+    "gn:latitude":63.35172,
+    "gn:longitude":25.64484,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Luomalanranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199135 (Pihtipudas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13069187: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13069187"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024465,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Luomalanranta",
     "wof:parent_id":907199135,
     "wof:placetype":"locality",

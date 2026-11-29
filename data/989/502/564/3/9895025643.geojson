@@ -9,6 +9,19 @@
     "geom:bbox":"28.86571,63.64605,28.86571,63.64605",
     "geom:latitude":63.64605,
     "geom:longitude":28.86571,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Myllykyla",
+    "gn:country_code":"FI",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13201967,
+    "gn:latitude":63.64605,
+    "gn:longitude":28.86571,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Myllykyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199405 (Valtimo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13201967: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13201967"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025643,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Myllykyl\u00e4",
     "wof:parent_id":907199405,
     "wof:placetype":"locality",

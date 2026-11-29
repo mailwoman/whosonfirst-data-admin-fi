@@ -9,6 +9,19 @@
     "geom:bbox":"28.63008,65.73707,28.63008,65.73707",
     "geom:latitude":65.73707,
     "geom:longitude":28.63008,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"178",
+    "gn:asciiname":"Harjulehto",
+    "gn:country_code":"FI",
+    "gn:dem":237,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13391769,
+    "gn:latitude":65.73707,
+    "gn:longitude":28.63008,
+    "gn:modification_date":"2025-06-14",
+    "gn:name":"Harjulehto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199503 (Taivalkoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13391769: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13391769"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027405,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Harjulehto",
     "wof:parent_id":907199503,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.06928,63.79272,28.06928,63.79272",
     "geom:latitude":63.79272,
     "geom:longitude":28.06928,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Laakajarvi",
+    "gn:country_code":"FI",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13350884,
+    "gn:latitude":63.79272,
+    "gn:longitude":28.06928,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Laakaj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199319 (Sotkamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13350884: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13350884"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027204,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Laakaj\u00e4rvi",
     "wof:parent_id":907199319,
     "wof:placetype":"locality",

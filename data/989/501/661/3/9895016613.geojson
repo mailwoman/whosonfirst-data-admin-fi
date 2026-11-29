@@ -9,6 +9,19 @@
     "geom:bbox":"29.88412,65.9874,29.88412,65.9874",
     "geom:latitude":65.9874,
     "geom:longitude":29.88412,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"178",
+    "gn:asciiname":"Taipale",
+    "gn:country_code":"FI",
+    "gn:dem":276,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":635179,
+    "gn:latitude":65.9874,
+    "gn:longitude":29.88412,
+    "gn:modification_date":"2024-04-20",
+    "gn:name":"Taipale",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199519 (Kuusamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 635179: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/635179"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016613,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Taipale",
     "wof:parent_id":907199519,
     "wof:placetype":"locality",

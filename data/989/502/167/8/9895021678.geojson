@@ -9,6 +9,19 @@
     "geom:bbox":"25.16655,61.00547,25.16655,61.00547",
     "geom:latitude":61.00547,
     "geom:longitude":25.16655,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Leinela",
+    "gn:country_code":"FI",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12829244,
+    "gn:latitude":61.00547,
+    "gn:longitude":25.16655,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Leinel\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198585 (Hollola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12829244: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12829244"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021678,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Leinel\u00e4",
     "wof:parent_id":907198585,
     "wof:placetype":"locality",

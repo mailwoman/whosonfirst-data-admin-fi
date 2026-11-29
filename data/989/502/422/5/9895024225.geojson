@@ -9,6 +9,19 @@
     "geom:bbox":"22.60213,63.11992,22.60213,63.11992",
     "geom:latitude":63.11992,
     "geom:longitude":22.60213,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"152",
+    "gn:asciiname":"Bradoden",
+    "gn:country_code":"FI",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13049875,
+    "gn:latitude":63.11992,
+    "gn:longitude":22.60213,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Br\u00e5d\u00f6den",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199763 (Voyri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13049875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13049875"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024225,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Br\u00e5d\u00f6den",
     "wof:parent_id":907199763,
     "wof:placetype":"locality",

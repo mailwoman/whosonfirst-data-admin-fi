@@ -9,6 +9,19 @@
     "geom:bbox":"28.18597,61.63351,28.18597,61.63351",
     "geom:latitude":61.63351,
     "geom:longitude":28.18597,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Torikonsalo",
+    "gn:country_code":"FI",
+    "gn:dem":94,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":634151,
+    "gn:latitude":61.63351,
+    "gn:longitude":28.18597,
+    "gn:modification_date":"2024-07-10",
+    "gn:name":"Torikonsalo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198757 (Puumala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 634151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/634151"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016584,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Torikonsalo",
     "wof:parent_id":907198757,
     "wof:placetype":"locality",

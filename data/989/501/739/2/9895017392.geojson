@@ -9,6 +9,19 @@
     "geom:bbox":"28.05249,66.3119,28.05249,66.3119",
     "geom:latitude":66.3119,
     "geom:longitude":28.05249,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Ristilae",
+    "gn:country_code":"FI",
+    "gn:dem":242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12165999,
+    "gn:latitude":66.3119,
+    "gn:longitude":28.05249,
+    "gn:modification_date":"2020-05-18",
+    "gn:name":"Ristil\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199533 (Posio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12165999: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12165999"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017392,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ristil\u00e4",
     "wof:parent_id":907199533,
     "wof:placetype":"locality",

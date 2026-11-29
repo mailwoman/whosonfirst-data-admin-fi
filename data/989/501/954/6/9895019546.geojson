@@ -9,6 +9,19 @@
     "geom:bbox":"25.95152,60.6937,25.95152,60.6937",
     "geom:latitude":60.6937,
     "geom:longitude":25.95152,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"016",
+    "gn:asciiname":"Metsakulma",
+    "gn:country_code":"FI",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12677528,
+    "gn:latitude":60.6937,
+    "gn:longitude":25.95152,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Mets\u00e4kulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198607 (Lapinjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12677528: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12677528"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019546,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mets\u00e4kulma",
     "wof:parent_id":907198607,
     "wof:placetype":"locality",

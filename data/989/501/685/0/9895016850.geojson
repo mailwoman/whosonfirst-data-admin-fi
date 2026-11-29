@@ -9,6 +9,19 @@
     "geom:bbox":"26.95248,65.33163,26.95248,65.33163",
     "geom:latitude":65.33163,
     "geom:longitude":26.95248,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Niva",
+    "gn:country_code":"FI",
+    "gn:dem":128,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":644517,
+    "gn:latitude":65.33163,
+    "gn:longitude":26.95248,
+    "gn:modification_date":"2025-05-15",
+    "gn:name":"Niva",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199499 (Pudasjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 644517: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/644517"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016850,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Niva",
     "wof:parent_id":907199499,
     "wof:placetype":"locality",

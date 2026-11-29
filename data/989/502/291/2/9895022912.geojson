@@ -9,6 +9,19 @@
     "geom:bbox":"23.1009,61.53021,23.1009,61.53021",
     "geom:latitude":61.53021,
     "geom:longitude":23.1009,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"068",
+    "gn:asciiname":"Viitaankulma",
+    "gn:country_code":"FI",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12897069,
+    "gn:latitude":61.53021,
+    "gn:longitude":23.1009,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Viitaankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199751 (Sastamala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12897069: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12897069"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022912,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Viitaankulma",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

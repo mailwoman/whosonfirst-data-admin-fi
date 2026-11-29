@@ -9,6 +9,19 @@
     "geom:bbox":"23.59309,63.10522,23.59309,63.10522",
     "geom:latitude":63.10522,
     "geom:longitude":23.59309,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Lehtiniemi",
+    "gn:country_code":"FI",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12944000,
+    "gn:latitude":63.10522,
+    "gn:longitude":23.59309,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Lehtiniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199255 (Lappajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12944000: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12944000"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023804,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lehtiniemi",
     "wof:parent_id":907199255,
     "wof:placetype":"locality",

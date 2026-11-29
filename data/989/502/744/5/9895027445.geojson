@@ -9,6 +9,19 @@
     "geom:bbox":"25.13658,61.00405,25.13658,61.00405",
     "geom:latitude":61.00405,
     "geom:longitude":25.13658,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Patila",
+    "gn:country_code":"FI",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13454847,
+    "gn:latitude":61.00405,
+    "gn:longitude":25.13658,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"P\u00e4til\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198585 (Hollola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13454847: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13454847"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027445,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"P\u00e4til\u00e4",
     "wof:parent_id":907198585,
     "wof:placetype":"locality",

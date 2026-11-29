@@ -9,6 +9,19 @@
     "geom:bbox":"25.05701,61.41472,25.05701,61.41472",
     "geom:latitude":61.41472,
     "geom:longitude":25.05701,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Niinimaenkulma",
+    "gn:country_code":"FI",
+    "gn:dem":148,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12815502,
+    "gn:latitude":61.41472,
+    "gn:longitude":25.05701,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Niinim\u00e4enkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198715 (Padasjoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12815502: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12815502"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021252,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Niinim\u00e4enkulma",
     "wof:parent_id":907198715,
     "wof:placetype":"locality",

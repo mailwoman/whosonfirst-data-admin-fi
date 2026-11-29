@@ -9,6 +9,18 @@
     "geom:bbox":"21.61673,61.37198,21.61673,61.37198",
     "geom:latitude":61.37198,
     "geom:longitude":21.61673,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Tiilmusa",
+    "gn:country_code":"FI",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12576488,
+    "gn:latitude":61.37198,
+    "gn:longitude":21.61673,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Tiilmusa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199643 (Luvia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12576488: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12576488"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018109,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tiilmusa",
     "wof:parent_id":907199643,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.94771,60.52193,25.94771,60.52193",
     "geom:latitude":60.52193,
     "geom:longitude":25.94771,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"016",
+    "gn:asciiname":"Osterby",
+    "gn:country_code":"FI",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12677337,
+    "gn:latitude":60.52193,
+    "gn:longitude":25.94771,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"\u00d6sterby",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198469 (Loviisa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12677337: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12677337"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019535,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"\u00d6sterby",
     "wof:parent_id":907198469,
     "wof:placetype":"locality",

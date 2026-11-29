@@ -9,6 +9,19 @@
     "geom:bbox":"25.51392,60.77104,25.51392,60.77104",
     "geom:latitude":60.77104,
     "geom:longitude":25.51392,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Levijarvi",
+    "gn:country_code":"FI",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12652028,
+    "gn:latitude":60.77104,
+    "gn:longitude":25.51392,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Levij\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198577 (Orimattila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12652028: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12652028"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019107,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Levij\u00e4rvi",
     "wof:parent_id":907198577,
     "wof:placetype":"locality",

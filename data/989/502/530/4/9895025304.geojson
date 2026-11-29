@@ -9,6 +9,19 @@
     "geom:bbox":"27.65334,62.71562,27.65334,62.71562",
     "geom:latitude":62.71562,
     "geom:longitude":27.65334,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Kotkatlahti",
+    "gn:country_code":"FI",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13176150,
+    "gn:latitude":62.71562,
+    "gn:longitude":27.65334,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Kotkatlahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13176150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13176150"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025304,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kotkatlahti",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

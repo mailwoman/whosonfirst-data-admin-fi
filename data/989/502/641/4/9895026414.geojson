@@ -9,6 +9,19 @@
     "geom:bbox":"27.3985,64.3299,27.3985,64.3299",
     "geom:latitude":64.3299,
     "geom:longitude":27.3985,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Karppinen",
+    "gn:country_code":"FI",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13235568,
+    "gn:latitude":64.3299,
+    "gn:longitude":27.3985,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Karppinen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199475 (Paltamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13235568: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13235568"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026414,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Karppinen",
     "wof:parent_id":907199475,
     "wof:placetype":"locality",

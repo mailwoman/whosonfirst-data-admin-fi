@@ -9,6 +9,19 @@
     "geom:bbox":"29.03335,63.61491,29.03335,63.61491",
     "geom:latitude":63.61491,
     "geom:longitude":29.03335,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Uuro",
+    "gn:country_code":"FI",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13202560,
+    "gn:latitude":63.61491,
+    "gn:longitude":29.03335,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Uuro",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199409 (Nurmes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13202560: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13202560"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025672,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Uuro",
     "wof:parent_id":907199409,
     "wof:placetype":"locality",

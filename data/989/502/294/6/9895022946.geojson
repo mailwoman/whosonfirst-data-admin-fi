@@ -9,6 +9,19 @@
     "geom:bbox":"23.32124,61.72424,23.32124,61.72424",
     "geom:latitude":61.72424,
     "geom:longitude":23.32124,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Hameentaival",
+    "gn:country_code":"FI",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12897812,
+    "gn:latitude":61.72424,
+    "gn:longitude":23.32124,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"H\u00e4meentaival",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199275 (Ylojarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12897812: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12897812"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022946,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"H\u00e4meentaival",
     "wof:parent_id":907199275,
     "wof:placetype":"locality",

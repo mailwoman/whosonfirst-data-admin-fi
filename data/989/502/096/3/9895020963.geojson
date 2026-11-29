@@ -9,6 +9,19 @@
     "geom:bbox":"29.3756,62.76653,29.3756,62.76653",
     "geom:latitude":62.76653,
     "geom:longitude":29.3756,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Rukkosalo",
+    "gn:country_code":"FI",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12764875,
+    "gn:latitude":62.76653,
+    "gn:longitude":29.3756,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Rukkosalo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199399 (Polvijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12764875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12764875"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020963,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rukkosalo",
     "wof:parent_id":907199399,
     "wof:placetype":"locality",

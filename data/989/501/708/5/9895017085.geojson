@@ -9,6 +9,19 @@
     "geom:bbox":"24.6872,63.14476,24.6872,63.14476",
     "geom:latitude":63.14476,
     "geom:longitude":24.6872,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Kirvesmaeki",
+    "gn:country_code":"FI",
+    "gn:dem":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":652638,
+    "gn:latitude":63.14476,
+    "gn:longitude":24.6872,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Kirvesm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199111 (Perho), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 652638: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/652638"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017085,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kirvesm\u00e4ki",
     "wof:parent_id":907199111,
     "wof:placetype":"locality",

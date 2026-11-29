@@ -9,6 +9,19 @@
     "geom:bbox":"29.89843,62.75137,29.89843,62.75137",
     "geom:latitude":62.75137,
     "geom:longitude":29.89843,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Pyytivaara",
+    "gn:country_code":"FI",
+    "gn:dem":167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":640285,
+    "gn:latitude":62.75137,
+    "gn:longitude":29.89843,
+    "gn:modification_date":"2024-04-20",
+    "gn:name":"Pyytivaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199445 (Kontiolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 640285: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/640285"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016752,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pyytivaara",
     "wof:parent_id":907199445,
     "wof:placetype":"locality",

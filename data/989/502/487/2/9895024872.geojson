@@ -9,6 +9,19 @@
     "geom:bbox":"26.72819,63.40113,26.72819,63.40113",
     "geom:latitude":63.40113,
     "geom:longitude":26.72819,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Pirttikyla",
+    "gn:country_code":"FI",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13091085,
+    "gn:latitude":63.40113,
+    "gn:longitude":26.72819,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Pirttikyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199287 (Pielavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13091085: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13091085"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024872,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pirttikyl\u00e4",
     "wof:parent_id":907199287,
     "wof:placetype":"locality",

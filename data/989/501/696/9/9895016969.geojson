@@ -9,6 +9,19 @@
     "geom:bbox":"24.16779,63.89828,24.16779,63.89828",
     "geom:latitude":63.89828,
     "geom:longitude":24.16779,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"162",
+    "gn:asciiname":"Leppilampi",
+    "gn:country_code":"FI",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":648260,
+    "gn:latitude":63.89828,
+    "gn:longitude":24.16779,
+    "gn:modification_date":"2025-01-10",
+    "gn:name":"Leppilampi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198997 (Kannus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 648260: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/648260"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016969,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Leppilampi",
     "wof:parent_id":907198997,
     "wof:placetype":"locality",

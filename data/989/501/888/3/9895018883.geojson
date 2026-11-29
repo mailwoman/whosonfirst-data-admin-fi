@@ -9,6 +9,19 @@
     "geom:bbox":"22.26029,61.29921,22.26029,61.29921",
     "geom:latitude":61.29921,
     "geom:longitude":22.26029,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Triponmaki",
+    "gn:country_code":"FI",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12631450,
+    "gn:latitude":61.29921,
+    "gn:longitude":22.26029,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Triponm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198937 (Kokemaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12631450: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12631450"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018883,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Triponm\u00e4ki",
     "wof:parent_id":907198937,
     "wof:placetype":"locality",

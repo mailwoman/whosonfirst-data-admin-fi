@@ -9,6 +9,19 @@
     "geom:bbox":"22.75856,61.84586,22.75856,61.84586",
     "geom:latitude":61.84586,
     "geom:longitude":22.75856,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Lauttalamminkulma",
+    "gn:country_code":"FI",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12853464,
+    "gn:latitude":61.84586,
+    "gn:longitude":22.75856,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Lauttalamminkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199625 (Jamijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12853464: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12853464"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022132,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lauttalamminkulma",
     "wof:parent_id":907199625,
     "wof:placetype":"locality",

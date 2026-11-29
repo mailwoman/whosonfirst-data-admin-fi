@@ -9,6 +9,19 @@
     "geom:bbox":"25.96271,64.79677,25.96271,64.79677",
     "geom:latitude":64.79677,
     "geom:longitude":25.96271,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Kurkipera",
+    "gn:country_code":"FI",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13328193,
+    "gn:latitude":64.79677,
+    "gn:longitude":25.96271,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Kurkiper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199477 (Muhos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13328193: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13328193"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026889,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kurkiper\u00e4",
     "wof:parent_id":907199477,
     "wof:placetype":"locality",

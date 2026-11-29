@@ -9,6 +9,19 @@
     "geom:bbox":"26.61529,67.36506,26.61529,67.36506",
     "geom:latitude":67.36506,
     "geom:longitude":26.61529,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Petaejaemaa",
+    "gn:country_code":"FI",
+    "gn:dem":188,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":641995,
+    "gn:latitude":67.36506,
+    "gn:longitude":26.61529,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Pet\u00e4j\u00e4maa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199561 (Sodankyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 641995: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/641995"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016798,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pet\u00e4j\u00e4maa",
     "wof:parent_id":907199561,
     "wof:placetype":"locality",

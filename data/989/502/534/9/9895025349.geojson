@@ -9,6 +9,19 @@
     "geom:bbox":"28.1312,62.59215,28.1312,62.59215",
     "geom:latitude":62.59215,
     "geom:longitude":28.1312,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"114",
+    "gn:asciiname":"Humalajoki",
+    "gn:country_code":"FI",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13177755,
+    "gn:latitude":62.59215,
+    "gn:longitude":28.1312,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Humalajoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198899 (Leppavirta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13177755: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13177755"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025349,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Humalajoki",
     "wof:parent_id":907198899,
     "wof:placetype":"locality",

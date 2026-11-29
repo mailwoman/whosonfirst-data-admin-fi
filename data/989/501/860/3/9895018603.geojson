@@ -9,6 +9,18 @@
     "geom:bbox":"22.51337,60.41966,22.51337,60.41966",
     "geom:latitude":60.41966,
     "geom:longitude":22.51337,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Puosta",
+    "gn:country_code":"FI",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12596724,
+    "gn:latitude":60.41966,
+    "gn:longitude":22.51337,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Puosta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198993 (Kaarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12596724: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12596724"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018603,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Puosta",
     "wof:parent_id":907198993,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.55094,63.51706,23.55094,63.51706",
     "geom:latitude":63.51706,
     "geom:longitude":23.55094,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Hackas",
+    "gn:country_code":"FI",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13195893,
+    "gn:latitude":63.51706,
+    "gn:longitude":23.55094,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Hackas",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199669 (Kruunupyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13195893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13195893"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025608,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hackas",
     "wof:parent_id":907199669,
     "wof:placetype":"locality",

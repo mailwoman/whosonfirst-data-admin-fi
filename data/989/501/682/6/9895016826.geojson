@@ -9,6 +9,19 @@
     "geom:bbox":"26.82015,61.31469,26.82015,61.31469",
     "geom:latitude":61.31469,
     "geom:longitude":26.82015,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Outinen",
+    "gn:country_code":"FI",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":643458,
+    "gn:latitude":61.31469,
+    "gn:longitude":26.82015,
+    "gn:modification_date":"2024-05-15",
+    "gn:name":"Outinen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198721 (Mantyharju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 643458: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/643458"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016826,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Outinen",
     "wof:parent_id":907198721,
     "wof:placetype":"locality",

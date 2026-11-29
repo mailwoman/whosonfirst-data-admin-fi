@@ -9,6 +9,19 @@
     "geom:bbox":"28.15311,63.78684,28.15311,63.78684",
     "geom:latitude":63.78684,
     "geom:longitude":28.15311,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Liuha",
+    "gn:country_code":"FI",
+    "gn:dem":205,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13350814,
+    "gn:latitude":63.78684,
+    "gn:longitude":28.15311,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Liuha",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199319 (Sotkamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13350814: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13350814"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027202,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Liuha",
     "wof:parent_id":907199319,
     "wof:placetype":"locality",

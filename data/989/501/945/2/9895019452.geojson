@@ -9,6 +9,19 @@
     "geom:bbox":"23.69673,60.12514,23.69673,60.12514",
     "geom:latitude":60.12514,
     "geom:longitude":23.69673,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"014",
+    "gn:asciiname":"Kasaby",
+    "gn:country_code":"FI",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12674448,
+    "gn:latitude":60.12514,
+    "gn:longitude":23.69673,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Kasaby",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199747 (Raasepori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12674448: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12674448"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019452,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kasaby",
     "wof:parent_id":907199747,
     "wof:placetype":"locality",

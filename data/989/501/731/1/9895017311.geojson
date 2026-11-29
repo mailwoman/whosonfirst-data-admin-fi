@@ -9,6 +9,19 @@
     "geom:bbox":"24.95416,60.27503,24.95416,60.27503",
     "geom:latitude":60.27503,
     "geom:longitude":24.95416,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Haltiala",
+    "gn:country_code":"FI",
+    "gn:dem":27,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":847442,
+    "gn:latitude":60.27503,
+    "gn:longitude":24.95416,
+    "gn:modification_date":"2014-09-25",
+    "gn:name":"Haltiala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1159321633 (Helsinki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 847442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/847442"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895017311,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Haltiala",
     "wof:parent_id":1159321633,
     "wof:placetype":"locality",

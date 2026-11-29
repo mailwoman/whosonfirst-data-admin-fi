@@ -9,6 +9,19 @@
     "geom:bbox":"28.03565,60.88318,28.03565,60.88318",
     "geom:latitude":60.88318,
     "geom:longitude":28.03565,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Vihtonen",
+    "gn:country_code":"FI",
+    "gn:dem":45,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12703910,
+    "gn:latitude":60.88318,
+    "gn:longitude":28.03565,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Vihtonen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198887 (Lappeenranta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12703910: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12703910"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019913,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vihtonen",
     "wof:parent_id":907198887,
     "wof:placetype":"locality",

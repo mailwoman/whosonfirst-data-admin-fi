@@ -9,6 +9,18 @@
     "geom:bbox":"22.53366,60.95343,22.53366,60.95343",
     "geom:latitude":60.95343,
     "geom:longitude":22.53366,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Takasuo",
+    "gn:country_code":"FI",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12582253,
+    "gn:latitude":60.95343,
+    "gn:longitude":22.53366,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Takasuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198925 (Sakyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12582253: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12582253"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018217,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Takasuo",
     "wof:parent_id":907198925,
     "wof:placetype":"locality",

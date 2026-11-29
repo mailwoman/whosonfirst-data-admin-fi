@@ -9,6 +9,19 @@
     "geom:bbox":"23.88149,62.70165,23.88149,62.70165",
     "geom:latitude":62.70165,
     "geom:longitude":23.88149,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"144",
+    "gn:asciiname":"Ritola",
+    "gn:country_code":"FI",
+    "gn:dem":175,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12951237,
+    "gn:latitude":62.70165,
+    "gn:longitude":23.88149,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Ritola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199157 (Alavus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12951237: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12951237"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024032,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ritola",
     "wof:parent_id":907199157,
     "wof:placetype":"locality",

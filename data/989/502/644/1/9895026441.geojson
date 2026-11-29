@@ -9,6 +9,19 @@
     "geom:bbox":"26.97442,64.15517,26.97442,64.15517",
     "geom:latitude":64.15517,
     "geom:longitude":26.97442,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Vaivassuo",
+    "gn:country_code":"FI",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13240909,
+    "gn:latitude":64.15517,
+    "gn:longitude":26.97442,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Vaivassuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199455 (Kajaani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13240909: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13240909"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026441,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vaivassuo",
     "wof:parent_id":907199455,
     "wof:placetype":"locality",

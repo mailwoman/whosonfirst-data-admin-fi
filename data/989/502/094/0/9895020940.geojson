@@ -9,6 +9,19 @@
     "geom:bbox":"31.04705,63.14216,31.04705,63.14216",
     "geom:latitude":63.14216,
     "geom:longitude":31.04705,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Potsonvaara",
+    "gn:country_code":"FI",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12764364,
+    "gn:latitude":63.14216,
+    "gn:longitude":31.04705,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"P\u00f6ts\u00f6nvaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199525 (Ilomantsi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12764364: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12764364"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020940,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"P\u00f6ts\u00f6nvaara",
     "wof:parent_id":907199525,
     "wof:placetype":"locality",

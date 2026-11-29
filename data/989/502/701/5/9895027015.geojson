@@ -9,6 +9,19 @@
     "geom:bbox":"25.53148,65.22982,25.53148,65.22982",
     "geom:latitude":65.22982,
     "geom:longitude":25.53148,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Harakkapera",
+    "gn:country_code":"FI",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13336368,
+    "gn:latitude":65.22982,
+    "gn:longitude":25.53148,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Harakkaper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199459 (Oulu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13336368: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13336368"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027015,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Harakkaper\u00e4",
     "wof:parent_id":907199459,
     "wof:placetype":"locality",

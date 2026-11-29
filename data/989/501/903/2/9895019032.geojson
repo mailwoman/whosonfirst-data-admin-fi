@@ -9,6 +9,19 @@
     "geom:bbox":"26.59878,60.57356,26.59878,60.57356",
     "geom:latitude":60.57356,
     "geom:longitude":26.59878,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"082",
+    "gn:asciiname":"Risusaari",
+    "gn:country_code":"FI",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12634338,
+    "gn:latitude":60.57356,
+    "gn:longitude":26.59878,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Risusaari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198651 (Pyhtaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12634338: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12634338"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019032,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Risusaari",
     "wof:parent_id":907198651,
     "wof:placetype":"locality",

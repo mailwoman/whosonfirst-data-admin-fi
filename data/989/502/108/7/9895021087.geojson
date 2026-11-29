@@ -9,6 +9,19 @@
     "geom:bbox":"29.94857,64.61184,29.94857,64.61184",
     "geom:latitude":64.61184,
     "geom:longitude":29.94857,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Veihtivaara",
+    "gn:country_code":"FI",
+    "gn:dem":264,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12776760,
+    "gn:latitude":64.61184,
+    "gn:longitude":29.94857,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Veihtivaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199501 (Suomussalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12776760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12776760"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021087,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Veihtivaara",
     "wof:parent_id":907199501,
     "wof:placetype":"locality",

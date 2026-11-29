@@ -9,6 +9,19 @@
     "geom:bbox":"28.66306,61.48597,28.66306,61.48597",
     "geom:latitude":61.48597,
     "geom:longitude":28.66306,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Pimialahti",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12714320,
+    "gn:latitude":61.48597,
+    "gn:longitude":28.66306,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Pimi\u00e4lahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198757 (Puumala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12714320: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12714320"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020070,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pimi\u00e4lahti",
     "wof:parent_id":907198757,
     "wof:placetype":"locality",

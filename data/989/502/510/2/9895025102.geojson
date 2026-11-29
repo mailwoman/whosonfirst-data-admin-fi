@@ -9,6 +9,19 @@
     "geom:bbox":"27.3803,63.16887,27.3803,63.16887",
     "geom:latitude":63.16887,
     "geom:longitude":27.3803,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Metsaharju",
+    "gn:country_code":"FI",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13169056,
+    "gn:latitude":63.16887,
+    "gn:longitude":27.3803,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Mets\u00e4harju",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13169056: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13169056"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025102,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mets\u00e4harju",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

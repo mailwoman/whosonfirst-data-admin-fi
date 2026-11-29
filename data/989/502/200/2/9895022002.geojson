@@ -9,6 +9,19 @@
     "geom:bbox":"22.41704,62.10078,22.41704,62.10078",
     "geom:latitude":62.10078,
     "geom:longitude":22.41704,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Auneskyla",
+    "gn:country_code":"FI",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12848348,
+    "gn:latitude":62.10078,
+    "gn:longitude":22.41704,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Auneskyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198873 (Honkajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12848348: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12848348"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022002,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Auneskyl\u00e4",
     "wof:parent_id":907198873,
     "wof:placetype":"locality",

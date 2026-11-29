@@ -9,6 +9,19 @@
     "geom:bbox":"23.79106,60.4606,23.79106,60.4606",
     "geom:latitude":60.4606,
     "geom:longitude":23.79106,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Tervalankulma",
+    "gn:country_code":"FI",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12672977,
+    "gn:latitude":60.4606,
+    "gn:longitude":23.79106,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Tervalankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198655 (Lohja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12672977: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12672977"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019404,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tervalankulma",
     "wof:parent_id":907198655,
     "wof:placetype":"locality",

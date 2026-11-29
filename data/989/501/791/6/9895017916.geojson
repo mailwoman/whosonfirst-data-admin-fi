@@ -9,6 +9,18 @@
     "geom:bbox":"22.73639,61.46618,22.73639,61.46618",
     "geom:latitude":61.46618,
     "geom:longitude":22.73639,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Leppakoski",
+    "gn:country_code":"FI",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12568656,
+    "gn:latitude":61.46618,
+    "gn:longitude":22.73639,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Lepp\u00e4koski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199751 (Sastamala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12568656: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12568656"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017916,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lepp\u00e4koski",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

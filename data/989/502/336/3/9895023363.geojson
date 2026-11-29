@@ -9,6 +9,19 @@
     "geom:bbox":"29.14896,62.0431,29.14896,62.0431",
     "geom:latitude":62.0431,
     "geom:longitude":29.14896,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Hevossalo",
+    "gn:country_code":"FI",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12925321,
+    "gn:latitude":62.0431,
+    "gn:longitude":29.14896,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Hevossalo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198867 (Savonlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12925321: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12925321"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023363,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hevossalo",
     "wof:parent_id":907198867,
     "wof:placetype":"locality",

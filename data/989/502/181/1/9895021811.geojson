@@ -9,6 +9,19 @@
     "geom:bbox":"25.63508,61.02982,25.63508,61.02982",
     "geom:latitude":61.02982,
     "geom:longitude":25.63508,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Karjusaari",
+    "gn:country_code":"FI",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12838931,
+    "gn:latitude":61.02982,
+    "gn:longitude":25.63508,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Karjusaari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198647 (Lahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12838931: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12838931"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021811,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Karjusaari",
     "wof:parent_id":907198647,
     "wof:placetype":"locality",

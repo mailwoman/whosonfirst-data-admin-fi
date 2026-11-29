@@ -9,6 +9,19 @@
     "geom:bbox":"25.58391,65.54745,25.58391,65.54745",
     "geom:latitude":65.54745,
     "geom:longitude":25.58391,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Yli-Olhava",
+    "gn:country_code":"FI",
+    "gn:dem":62,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13345838,
+    "gn:latitude":65.54745,
+    "gn:longitude":25.58391,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Yli-Olhava",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199699 (Ii), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13345838: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13345838"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027150,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Yli-Olhava",
     "wof:parent_id":907199699,
     "wof:placetype":"locality",

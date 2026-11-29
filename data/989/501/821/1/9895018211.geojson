@@ -9,6 +9,18 @@
     "geom:bbox":"22.74111,60.91019,22.74111,60.91019",
     "geom:latitude":60.91019,
     "geom:longitude":22.74111,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Polvari",
+    "gn:country_code":"FI",
+    "gn:dem":83,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12582079,
+    "gn:latitude":60.91019,
+    "gn:longitude":22.74111,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Polvari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198923 (Oripaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12582079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12582079"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018211,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Polvari",
     "wof:parent_id":907198923,
     "wof:placetype":"locality",

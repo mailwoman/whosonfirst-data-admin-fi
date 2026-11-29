@@ -9,6 +9,19 @@
     "geom:bbox":"23.32512,61.66702,23.32512,61.66702",
     "geom:latitude":61.66702,
     "geom:longitude":23.32512,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Korpelankulma",
+    "gn:country_code":"FI",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12897764,
+    "gn:latitude":61.66702,
+    "gn:longitude":23.32512,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Korpelankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199275 (Ylojarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12897764: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12897764"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022944,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Korpelankulma",
     "wof:parent_id":907199275,
     "wof:placetype":"locality",

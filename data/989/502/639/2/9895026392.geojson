@@ -9,6 +9,19 @@
     "geom:bbox":"27.01516,64.3668,27.01516,64.3668",
     "geom:latitude":64.3668,
     "geom:longitude":27.01516,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Puronranta",
+    "gn:country_code":"FI",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13233388,
+    "gn:latitude":64.3668,
+    "gn:longitude":27.01516,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Puronranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199621 (Vaala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13233388: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13233388"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026392,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Puronranta",
     "wof:parent_id":907199621,
     "wof:placetype":"locality",

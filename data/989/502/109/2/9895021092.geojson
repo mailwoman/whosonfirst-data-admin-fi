@@ -9,6 +9,19 @@
     "geom:bbox":"30.07045,64.29355,30.07045,64.29355",
     "geom:latitude":64.29355,
     "geom:longitude":30.07045,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Kalliojoki",
+    "gn:country_code":"FI",
+    "gn:dem":189,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12779538,
+    "gn:latitude":64.29355,
+    "gn:longitude":30.07045,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Kalliojoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199507 (Kuhmo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12779538: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12779538"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021092,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kalliojoki",
     "wof:parent_id":907199507,
     "wof:placetype":"locality",

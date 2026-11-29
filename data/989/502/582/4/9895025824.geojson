@@ -9,6 +9,19 @@
     "geom:bbox":"28.63761,62.84211,28.63761,62.84211",
     "geom:latitude":62.84211,
     "geom:longitude":28.63761,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Kuivinjarvensalo",
+    "gn:country_code":"FI",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13209935,
+    "gn:latitude":62.84211,
+    "gn:longitude":28.63761,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Kuivinj\u00e4rvensalo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199053 (Tuusniemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13209935: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13209935"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025824,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kuivinj\u00e4rvensalo",
     "wof:parent_id":907199053,
     "wof:placetype":"locality",

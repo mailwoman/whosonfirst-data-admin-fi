@@ -9,6 +9,19 @@
     "geom:bbox":"25.12076,64.62333,25.12076,64.62333",
     "geom:latitude":64.62333,
     "geom:longitude":25.12076,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"174",
+    "gn:asciiname":"Heilalansaari",
+    "gn:country_code":"FI",
+    "gn:dem":58,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13218264,
+    "gn:latitude":64.62333,
+    "gn:longitude":25.12076,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Heilalansaari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199705 (Siikajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13218264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13218264"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025953,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Heilalansaari",
     "wof:parent_id":907199705,
     "wof:placetype":"locality",

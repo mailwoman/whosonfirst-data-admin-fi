@@ -9,6 +9,19 @@
     "geom:bbox":"28.50879,63.00806,28.50879,63.00806",
     "geom:latitude":63.00806,
     "geom:longitude":28.50879,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Multimaki",
+    "gn:country_code":"FI",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13207174,
+    "gn:latitude":63.00806,
+    "gn:longitude":28.50879,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Multim\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199313 (Kaavi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13207174: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13207174"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025769,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Multim\u00e4ki",
     "wof:parent_id":907199313,
     "wof:placetype":"locality",

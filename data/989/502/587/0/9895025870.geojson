@@ -9,6 +9,19 @@
     "geom:bbox":"28.46913,62.66825,28.46913,62.66825",
     "geom:latitude":62.66825,
     "geom:longitude":28.46913,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Kolmikanta",
+    "gn:country_code":"FI",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13212636,
+    "gn:latitude":62.66825,
+    "gn:longitude":28.46913,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Kolmikanta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199053 (Tuusniemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13212636: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13212636"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025870,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kolmikanta",
     "wof:parent_id":907199053,
     "wof:placetype":"locality",

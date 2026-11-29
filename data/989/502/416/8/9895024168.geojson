@@ -9,6 +9,19 @@
     "geom:bbox":"22.55888,63.44539,22.55888,63.44539",
     "geom:latitude":63.44539,
     "geom:longitude":22.55888,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Backfolk",
+    "gn:country_code":"FI",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13042323,
+    "gn:latitude":63.44539,
+    "gn:longitude":22.55888,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Backfolk",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199045 (Uusikaarlepyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13042323: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13042323"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024168,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Backfolk",
     "wof:parent_id":907199045,
     "wof:placetype":"locality",

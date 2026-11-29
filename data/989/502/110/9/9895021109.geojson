@@ -9,6 +9,19 @@
     "geom:bbox":"29.69936,64.11846,29.69936,64.11846",
     "geom:latitude":64.11846,
     "geom:longitude":29.69936,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Kamarankyla",
+    "gn:country_code":"FI",
+    "gn:dem":168,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12781228,
+    "gn:latitude":64.11846,
+    "gn:longitude":29.69936,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"K\u00e4m\u00e4r\u00e4nkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199507 (Kuhmo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12781228: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12781228"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021109,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00e4m\u00e4r\u00e4nkyl\u00e4",
     "wof:parent_id":907199507,
     "wof:placetype":"locality",

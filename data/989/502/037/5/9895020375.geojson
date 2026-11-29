@@ -9,6 +9,19 @@
     "geom:bbox":"30.63314,62.55316,30.63314,62.55316",
     "geom:latitude":62.55316,
     "geom:longitude":30.63314,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Korvavaara",
+    "gn:country_code":"FI",
+    "gn:dem":179,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12732447,
+    "gn:latitude":62.55316,
+    "gn:longitude":30.63314,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Korvavaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199609 (Joensuu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12732447: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12732447"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020375,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Korvavaara",
     "wof:parent_id":907199609,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.72357,62.40257,28.72357,62.40257",
     "geom:latitude":62.40257,
     "geom:longitude":28.72357,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Savikkosilta",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12917623,
+    "gn:latitude":62.40257,
+    "gn:longitude":28.72357,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Savikkosilta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199027 (Heinavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12917623: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12917623"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023184,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Savikkosilta",
     "wof:parent_id":907199027,
     "wof:placetype":"locality",

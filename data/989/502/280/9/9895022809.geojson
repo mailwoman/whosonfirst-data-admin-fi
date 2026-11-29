@@ -9,6 +9,19 @@
     "geom:bbox":"26.18847,61.50542,26.18847,61.50542",
     "geom:latitude":61.50542,
     "geom:longitude":26.18847,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Tenninkyla",
+    "gn:country_code":"FI",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12891149,
+    "gn:latitude":61.50542,
+    "gn:longitude":26.18847,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Tenninkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198739 (Hartola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12891149: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12891149"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022809,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tenninkyl\u00e4",
     "wof:parent_id":907198739,
     "wof:placetype":"locality",

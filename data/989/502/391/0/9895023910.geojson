@@ -9,6 +9,19 @@
     "geom:bbox":"23.98368,62.92156,23.98368,62.92156",
     "geom:latitude":62.92156,
     "geom:longitude":23.98368,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Latojoki",
+    "gn:country_code":"FI",
+    "gn:dem":157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12947381,
+    "gn:latitude":62.92156,
+    "gn:longitude":23.98368,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Latojoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199105 (Alajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12947381: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12947381"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023910,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Latojoki",
     "wof:parent_id":907199105,
     "wof:placetype":"locality",

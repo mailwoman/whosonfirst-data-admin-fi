@@ -9,6 +9,18 @@
     "geom:bbox":"23.6969,60.61368,23.6969,60.61368",
     "geom:latitude":60.61368,
     "geom:longitude":23.6969,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Myllyla",
+    "gn:country_code":"FI",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12602669,
+    "gn:latitude":60.61368,
+    "gn:longitude":23.6969,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Myllyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198549 (Somero), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12602669: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12602669"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018745,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Myllyl\u00e4",
     "wof:parent_id":907198549,
     "wof:placetype":"locality",

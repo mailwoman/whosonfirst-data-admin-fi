@@ -9,6 +9,19 @@
     "geom:bbox":"30.10201,62.24578,30.10201,62.24578",
     "geom:latitude":62.24578,
     "geom:longitude":30.10201,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"124",
+    "gn:asciiname":"Vinska",
+    "gn:country_code":"FI",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":631433,
+    "gn:latitude":62.24578,
+    "gn:longitude":30.10201,
+    "gn:modification_date":"2024-02-08",
+    "gn:name":"Vinska",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199417 (Tohmajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 631433: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/631433"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016496,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vinska",
     "wof:parent_id":907199417,
     "wof:placetype":"locality",

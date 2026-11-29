@@ -9,6 +9,19 @@
     "geom:bbox":"25.20262,66.15775,25.20262,66.15775",
     "geom:latitude":66.15775,
     "geom:longitude":25.20262,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Aulanpera",
+    "gn:country_code":"FI",
+    "gn:dem":52,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13469005,
+    "gn:latitude":66.15775,
+    "gn:longitude":25.20262,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Aulanper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199545 (Tervola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13469005: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13469005"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027567,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Aulanper\u00e4",
     "wof:parent_id":907199545,
     "wof:placetype":"locality",

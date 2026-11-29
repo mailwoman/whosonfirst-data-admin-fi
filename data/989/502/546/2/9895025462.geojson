@@ -9,6 +9,19 @@
     "geom:bbox":"23.19497,63.76365,23.19497,63.76365",
     "geom:latitude":63.76365,
     "geom:longitude":23.19497,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"162",
+    "gn:asciiname":"Hallis",
+    "gn:country_code":"FI",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13184939,
+    "gn:latitude":63.76365,
+    "gn:longitude":23.19497,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"H\u00e4llis",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199049 (Kokkola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13184939: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13184939"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025462,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"H\u00e4llis",
     "wof:parent_id":907199049,
     "wof:placetype":"locality",

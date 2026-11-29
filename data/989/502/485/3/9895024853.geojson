@@ -9,6 +9,19 @@
     "geom:bbox":"26.84611,62.99244,26.84611,62.99244",
     "geom:latitude":62.99244,
     "geom:longitude":26.84611,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"115",
+    "gn:asciiname":"Sikaskyla",
+    "gn:country_code":"FI",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13090318,
+    "gn:latitude":62.99244,
+    "gn:longitude":26.84611,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Sikaskyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199369 (Tervo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13090318: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13090318"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024853,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sikaskyl\u00e4",
     "wof:parent_id":907199369,
     "wof:placetype":"locality",

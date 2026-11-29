@@ -9,6 +9,19 @@
     "geom:bbox":"23.29677,61.40567,23.29677,61.40567",
     "geom:latitude":61.40567,
     "geom:longitude":23.29677,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Tolppa",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12818479,
+    "gn:latitude":61.40567,
+    "gn:longitude":23.29677,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Tolppa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198999 (Nokia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12818479: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12818479"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021335,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tolppa",
     "wof:parent_id":907198999,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.18252,65.59928,25.18252,65.59928",
     "geom:latitude":65.59928,
     "geom:longitude":25.18252,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Kauppi",
+    "gn:country_code":"FI",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13342894,
+    "gn:latitude":65.59928,
+    "gn:longitude":25.18252,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Kauppi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199699 (Ii), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13342894: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13342894"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027093,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kauppi",
     "wof:parent_id":907199699,
     "wof:placetype":"locality",

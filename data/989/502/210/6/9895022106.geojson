@@ -9,6 +9,19 @@
     "geom:bbox":"22.61121,61.86781,22.61121,61.86781",
     "geom:latitude":61.86781,
     "geom:longitude":22.61121,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Palojoki",
+    "gn:country_code":"FI",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12853100,
+    "gn:latitude":61.86781,
+    "gn:longitude":22.61121,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Palojoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199625 (Jamijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12853100: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12853100"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022106,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Palojoki",
     "wof:parent_id":907199625,
     "wof:placetype":"locality",

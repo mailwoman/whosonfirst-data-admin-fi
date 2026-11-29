@@ -9,6 +9,19 @@
     "geom:bbox":"24.54651,60.96766,24.54651,60.96766",
     "geom:latitude":60.96766,
     "geom:longitude":24.54651,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"051",
+    "gn:asciiname":"Kaikala",
+    "gn:country_code":"FI",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12664973,
+    "gn:latitude":60.96766,
+    "gn:longitude":24.54651,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"K\u00e4ik\u00e4l\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199245 (Hameenlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12664973: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12664973"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019227,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00e4ik\u00e4l\u00e4",
     "wof:parent_id":907199245,
     "wof:placetype":"locality",

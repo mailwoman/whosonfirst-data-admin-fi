@@ -9,6 +9,19 @@
     "geom:bbox":"27.78488,61.23853,27.78488,61.23853",
     "geom:latitude":61.23853,
     "geom:longitude":27.78488,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Jarvia",
+    "gn:country_code":"FI",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12698666,
+    "gn:latitude":61.23853,
+    "gn:longitude":27.78488,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"J\u00e4rvi\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198759 (Savitaipale), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12698666: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12698666"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019784,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"J\u00e4rvi\u00e4",
     "wof:parent_id":907198759,
     "wof:placetype":"locality",

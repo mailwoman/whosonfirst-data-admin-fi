@@ -9,6 +9,19 @@
     "geom:bbox":"22.71411,63.81087,22.71411,63.81087",
     "geom:latitude":63.81087,
     "geom:longitude":22.71411,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Vasterbyn",
+    "gn:country_code":"FI",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12933795,
+    "gn:latitude":63.81087,
+    "gn:longitude":22.71411,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"V\u00e4sterbyn",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199167 (Luoto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12933795: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12933795"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023556,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"V\u00e4sterbyn",
     "wof:parent_id":907199167,
     "wof:placetype":"locality",

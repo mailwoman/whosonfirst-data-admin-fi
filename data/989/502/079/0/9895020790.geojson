@@ -9,6 +9,19 @@
     "geom:bbox":"24.94383,60.24261,24.94383,60.24261",
     "geom:latitude":60.24261,
     "geom:longitude":24.94383,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"North Helsinki",
+    "gn:country_code":"FI",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750226,
+    "gn:latitude":60.24261,
+    "gn:longitude":24.94383,
+    "gn:modification_date":"2024-04-03",
+    "gn:name":"North Helsinki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1159321633 (Helsinki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750226: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750226"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895020790,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"North Helsinki",
     "wof:parent_id":1159321633,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.4426,64.53113,26.4426,64.53113",
     "geom:latitude":64.53113,
     "geom:longitude":26.4426,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Vesala",
+    "gn:country_code":"FI",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13345219,
+    "gn:latitude":64.53113,
+    "gn:longitude":26.4426,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Vesala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199621 (Vaala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13345219: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13345219"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027127,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vesala",
     "wof:parent_id":907199621,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.2766,60.53992,24.2766,60.53992",
     "geom:latitude":60.53992,
     "geom:longitude":24.2766,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Poytakivenkulma",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12666306,
+    "gn:latitude":60.53992,
+    "gn:longitude":24.2766,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"P\u00f6yt\u00e4kivenkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198539 (Karkkila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12666306: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12666306"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019286,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"P\u00f6yt\u00e4kivenkulma",
     "wof:parent_id":907198539,
     "wof:placetype":"locality",

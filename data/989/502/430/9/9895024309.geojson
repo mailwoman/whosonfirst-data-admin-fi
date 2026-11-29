@@ -9,6 +9,19 @@
     "geom:bbox":"21.43482,62.51136,21.43482,62.51136",
     "geom:latitude":62.51136,
     "geom:longitude":21.43482,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"153",
+    "gn:asciiname":"Gardsbacken",
+    "gn:country_code":"FI",
+    "gn:dem":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13055163,
+    "gn:latitude":62.51136,
+    "gn:longitude":21.43482,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"G\u00e4rdsbacken",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199661 (Narpio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13055163: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13055163"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024309,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"G\u00e4rdsbacken",
     "wof:parent_id":907199661,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.16067,65.70869,25.16067,65.70869",
     "geom:latitude":65.70869,
     "geom:longitude":25.16067,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Vilminpera",
+    "gn:country_code":"FI",
+    "gn:dem":35,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13343066,
+    "gn:latitude":65.70869,
+    "gn:longitude":25.16067,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Vilminper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199485 (Simo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13343066: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13343066"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027099,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vilminper\u00e4",
     "wof:parent_id":907199485,
     "wof:placetype":"locality",

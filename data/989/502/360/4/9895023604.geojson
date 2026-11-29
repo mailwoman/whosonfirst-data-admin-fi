@@ -9,6 +9,19 @@
     "geom:bbox":"28.20976,61.71695,28.20976,61.71695",
     "geom:latitude":61.71695,
     "geom:longitude":28.20976,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Siikakoski",
+    "gn:country_code":"FI",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12936140,
+    "gn:latitude":61.71695,
+    "gn:longitude":28.20976,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Siikakoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198787 (Sulkava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12936140: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12936140"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023604,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Siikakoski",
     "wof:parent_id":907198787,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.77953,61.64829,24.77953,61.64829",
     "geom:latitude":61.64829,
     "geom:longitude":24.77953,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Pikku-Vinkia",
+    "gn:country_code":"FI",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12877751,
+    "gn:latitude":61.64829,
+    "gn:longitude":24.77953,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Pikku-Vinki\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199393 (Orivesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12877751: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12877751"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022552,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pikku-Vinki\u00e4",
     "wof:parent_id":907199393,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.37685,62.05537,26.37685,62.05537",
     "geom:latitude":62.05537,
     "geom:longitude":26.37685,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Hiiteri",
+    "gn:country_code":"FI",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12885414,
+    "gn:latitude":62.05537,
+    "gn:longitude":26.37685,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Hiiteri",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198773 (Kangasniemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12885414: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12885414"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022696,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hiiteri",
     "wof:parent_id":907198773,
     "wof:placetype":"locality",

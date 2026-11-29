@@ -9,6 +9,19 @@
     "geom:bbox":"25.81793,64.78492,25.81793,64.78492",
     "geom:latitude":64.78492,
     "geom:longitude":25.81793,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Rauhionoja",
+    "gn:country_code":"FI",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13328320,
+    "gn:latitude":64.78492,
+    "gn:longitude":25.81793,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Rauhionoja",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199615 (Tyrnava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13328320: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13328320"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026896,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rauhionoja",
     "wof:parent_id":907199615,
     "wof:placetype":"locality",

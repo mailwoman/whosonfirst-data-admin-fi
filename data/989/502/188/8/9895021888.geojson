@@ -9,6 +9,19 @@
     "geom:bbox":"21.60714,62.44158,21.60714,62.44158",
     "geom:latitude":62.44158,
     "geom:longitude":21.60714,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"141",
+    "gn:asciiname":"Ojanperanloukko",
+    "gn:country_code":"FI",
+    "gn:dem":47,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12844413,
+    "gn:latitude":62.44158,
+    "gn:longitude":21.60714,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Ojanper\u00e4nloukko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199665 (Teuva), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12844413: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12844413"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021888,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ojanper\u00e4nloukko",
     "wof:parent_id":907199665,
     "wof:placetype":"locality",

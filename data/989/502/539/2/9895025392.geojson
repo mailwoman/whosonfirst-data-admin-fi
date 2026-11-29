@@ -9,6 +9,19 @@
     "geom:bbox":"24.45594,64.28574,24.45594,64.28574",
     "geom:latitude":64.28574,
     "geom:longitude":24.45594,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Harjamaa",
+    "gn:country_code":"FI",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13181306,
+    "gn:latitude":64.28574,
+    "gn:longitude":24.45594,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Harjamaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199489 (Merijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13181306: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13181306"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025392,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Harjamaa",
     "wof:parent_id":907199489,
     "wof:placetype":"locality",

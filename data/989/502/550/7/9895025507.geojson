@@ -9,6 +9,19 @@
     "geom:bbox":"24.44722,63.92547,24.44722,63.92547",
     "geom:latitude":63.92547,
     "geom:longitude":24.44722,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Kankaanpaanpuhto",
+    "gn:country_code":"FI",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13188299,
+    "gn:latitude":63.92547,
+    "gn:longitude":24.44722,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Kankaanp\u00e4\u00e4npuhto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199347 (Sievi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13188299: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13188299"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025507,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kankaanp\u00e4\u00e4npuhto",
     "wof:parent_id":907199347,
     "wof:placetype":"locality",

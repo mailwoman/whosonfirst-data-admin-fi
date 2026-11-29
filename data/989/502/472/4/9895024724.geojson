@@ -9,6 +9,19 @@
     "geom:bbox":"26.95989,63.44016,26.95989,63.44016",
     "geom:latitude":63.44016,
     "geom:longitude":26.95989,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Multamaki",
+    "gn:country_code":"FI",
+    "gn:dem":176,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13084134,
+    "gn:latitude":63.44016,
+    "gn:longitude":26.95989,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Multam\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199351 (Iisalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13084134: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13084134"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024724,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Multam\u00e4ki",
     "wof:parent_id":907199351,
     "wof:placetype":"locality",

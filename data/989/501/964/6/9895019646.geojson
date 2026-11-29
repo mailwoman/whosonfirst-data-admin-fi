@@ -9,6 +9,19 @@
     "geom:bbox":"25.71677,60.42691,25.71677,60.42691",
     "geom:latitude":60.42691,
     "geom:longitude":25.71677,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Uusikrouvi",
+    "gn:country_code":"FI",
+    "gn:dem":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12679392,
+    "gn:latitude":60.42691,
+    "gn:longitude":25.71677,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Uusikrouvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198525 (Porvoo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12679392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12679392"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019646,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Uusikrouvi",
     "wof:parent_id":907198525,
     "wof:placetype":"locality",

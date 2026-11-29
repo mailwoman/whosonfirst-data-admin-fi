@@ -9,6 +9,19 @@
     "geom:bbox":"30.05479,62.94916,30.05479,62.94916",
     "geom:latitude":62.94916,
     "geom:longitude":30.05479,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Koussa",
+    "gn:country_code":"FI",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12766847,
+    "gn:latitude":62.94916,
+    "gn:longitude":30.05479,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Koussa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199609 (Joensuu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12766847: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12766847"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021004,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Koussa",
     "wof:parent_id":907199609,
     "wof:placetype":"locality",

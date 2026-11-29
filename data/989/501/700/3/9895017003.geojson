@@ -9,6 +9,19 @@
     "geom:bbox":"24.66624,64.18887,24.66624,64.18887",
     "geom:latitude":64.18887,
     "geom:longitude":24.66624,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Kytoekorpi",
+    "gn:country_code":"FI",
+    "gn:dem":83,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":649602,
+    "gn:latitude":64.18887,
+    "gn:longitude":24.66624,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"Kyt\u00f6korpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199517 (Oulainen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 649602: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/649602"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017003,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kyt\u00f6korpi",
     "wof:parent_id":907199517,
     "wof:placetype":"locality",

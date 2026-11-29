@@ -9,6 +9,19 @@
     "geom:bbox":"27.58364,60.91186,27.58364,60.91186",
     "geom:latitude":60.91186,
     "geom:longitude":27.58364,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Lintunen",
+    "gn:country_code":"FI",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12701842,
+    "gn:latitude":60.91186,
+    "gn:longitude":27.58364,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Lintunen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198953 (Luumaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12701842: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12701842"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019866,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lintunen",
     "wof:parent_id":907198953,
     "wof:placetype":"locality",

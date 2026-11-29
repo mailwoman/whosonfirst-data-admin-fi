@@ -9,6 +9,19 @@
     "geom:bbox":"23.49033,63.62629,23.49033,63.62629",
     "geom:latitude":63.62629,
     "geom:longitude":23.49033,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Honka",
+    "gn:country_code":"FI",
+    "gn:dem":37,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13191751,
+    "gn:latitude":63.62629,
+    "gn:longitude":23.49033,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Honka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199305 (Kaustinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13191751: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13191751"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025581,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Honka",
     "wof:parent_id":907199305,
     "wof:placetype":"locality",

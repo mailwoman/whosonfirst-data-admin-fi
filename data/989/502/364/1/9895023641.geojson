@@ -9,6 +9,19 @@
     "geom:bbox":"23.24875,63.35654,23.24875,63.35654",
     "geom:latitude":63.35654,
     "geom:longitude":23.24875,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Kessunmaa",
+    "gn:country_code":"FI",
+    "gn:dem":67,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12937993,
+    "gn:latitude":63.35654,
+    "gn:longitude":23.24875,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Kessunmaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199237 (Kauhava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12937993: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12937993"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023641,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kessunmaa",
     "wof:parent_id":907199237,
     "wof:placetype":"locality",

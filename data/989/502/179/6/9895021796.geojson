@@ -9,6 +9,19 @@
     "geom:bbox":"28.2123,61.41915,28.2123,61.41915",
     "geom:latitude":61.41915,
     "geom:longitude":28.2123,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Salmentausta",
+    "gn:country_code":"FI",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12838315,
+    "gn:latitude":61.41915,
+    "gn:longitude":28.2123,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Salmentausta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198757 (Puumala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12838315: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12838315"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021796,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Salmentausta",
     "wof:parent_id":907198757,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.50309,62.2256,22.50309,62.2256",
     "geom:latitude":62.2256,
     "geom:longitude":22.50309,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"141",
+    "gn:asciiname":"Nahkakorpi",
+    "gn:country_code":"FI",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":645164,
+    "gn:latitude":62.2256,
+    "gn:longitude":22.50309,
+    "gn:modification_date":"2024-05-15",
+    "gn:name":"Nahkakorpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199121 (Kauhajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 645164: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/645164"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016863,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Nahkakorpi",
     "wof:parent_id":907199121,
     "wof:placetype":"locality",

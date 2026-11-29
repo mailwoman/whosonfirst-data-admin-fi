@@ -9,6 +9,19 @@
     "geom:bbox":"27.09023,63.36386,27.09023,63.36386",
     "geom:latitude":63.36386,
     "geom:longitude":27.09023,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Punahovi",
+    "gn:country_code":"FI",
+    "gn:dem":194,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13165525,
+    "gn:latitude":63.36386,
+    "gn:longitude":27.09023,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Punahovi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199351 (Iisalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13165525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13165525"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024971,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Punahovi",
     "wof:parent_id":907199351,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"27.98948,62.46693,27.98948,62.46693",
     "geom:latitude":62.46693,
     "geom:longitude":27.98948,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"114",
+    "gn:asciiname":"Soijinmaki",
+    "gn:country_code":"FI",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12915327,
+    "gn:latitude":62.46693,
+    "gn:longitude":27.98948,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Soijinm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198899 (Leppavirta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12915327: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12915327"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023099,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Soijinm\u00e4ki",
     "wof:parent_id":907198899,
     "wof:placetype":"locality",

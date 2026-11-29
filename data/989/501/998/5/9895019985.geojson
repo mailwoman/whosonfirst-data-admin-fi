@@ -9,6 +9,19 @@
     "geom:bbox":"28.63835,61.64577,28.63835,61.64577",
     "geom:latitude":61.64577,
     "geom:longitude":28.63835,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Kokkoniemi",
+    "gn:country_code":"FI",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12708383,
+    "gn:latitude":61.64577,
+    "gn:longitude":28.63835,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Kokkoniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198867 (Savonlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12708383: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12708383"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019985,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kokkoniemi",
     "wof:parent_id":907198867,
     "wof:placetype":"locality",

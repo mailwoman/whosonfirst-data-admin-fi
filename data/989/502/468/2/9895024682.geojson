@@ -9,6 +9,19 @@
     "geom:bbox":"25.59683,62.60807,25.59683,62.60807",
     "geom:latitude":62.60807,
     "geom:longitude":25.59683,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"135",
+    "gn:asciiname":"Kinnari",
+    "gn:country_code":"FI",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13081242,
+    "gn:latitude":62.60807,
+    "gn:longitude":25.59683,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Kinnari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199205 (Aanekoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13081242: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13081242"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024682,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kinnari",
     "wof:parent_id":907199205,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.76997,61.69561,22.76997,61.69561",
     "geom:latitude":61.69561,
     "geom:longitude":22.76997,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"061",
+    "gn:asciiname":"Jauhokuononmaa",
+    "gn:country_code":"FI",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12857610,
+    "gn:latitude":61.69561,
+    "gn:longitude":22.76997,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Jauhokuononmaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199297 (Ikaalinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12857610: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12857610"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022233,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jauhokuononmaa",
     "wof:parent_id":907199297,
     "wof:placetype":"locality",

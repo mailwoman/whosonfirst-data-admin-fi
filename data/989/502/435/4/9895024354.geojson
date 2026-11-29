@@ -9,6 +9,19 @@
     "geom:bbox":"22.03444,62.5292,22.03444,62.5292",
     "geom:latitude":62.5292,
     "geom:longitude":22.03444,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"141",
+    "gn:asciiname":"Ontonpaa",
+    "gn:country_code":"FI",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13056387,
+    "gn:latitude":62.5292,
+    "gn:longitude":22.03444,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Ontonp\u00e4\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199121 (Kauhajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13056387: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13056387"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024354,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ontonp\u00e4\u00e4",
     "wof:parent_id":907199121,
     "wof:placetype":"locality",

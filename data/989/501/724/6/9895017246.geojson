@@ -9,6 +9,19 @@
     "geom:bbox":"28.16488,63.43502,28.16488,63.43502",
     "geom:latitude":63.43502,
     "geom:longitude":28.16488,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Harsumaeki",
+    "gn:country_code":"FI",
+    "gn:dem":173,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":658766,
+    "gn:latitude":63.43502,
+    "gn:longitude":28.16488,
+    "gn:modification_date":"2025-01-10",
+    "gn:name":"Harsum\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199323 (Rautavaara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 658766: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/658766"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017246,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Harsum\u00e4ki",
     "wof:parent_id":907199323,
     "wof:placetype":"locality",

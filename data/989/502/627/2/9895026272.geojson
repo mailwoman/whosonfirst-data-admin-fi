@@ -9,6 +9,19 @@
     "geom:bbox":"25.24726,63.97596,25.24726,63.97596",
     "geom:latitude":63.97596,
     "geom:longitude":25.24726,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Pakopuhto",
+    "gn:country_code":"FI",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13229250,
+    "gn:latitude":63.97596,
+    "gn:longitude":25.24726,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Pakopuhto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199629 (Nivala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13229250: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13229250"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026272,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pakopuhto",
     "wof:parent_id":907199629,
     "wof:placetype":"locality",

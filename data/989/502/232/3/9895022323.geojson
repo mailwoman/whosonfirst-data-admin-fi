@@ -9,6 +9,19 @@
     "geom:bbox":"23.77086,62.49642,23.77086,62.49642",
     "geom:latitude":62.49642,
     "geom:longitude":23.77086,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"144",
+    "gn:asciiname":"Juurakko",
+    "gn:country_code":"FI",
+    "gn:dem":163,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12860136,
+    "gn:latitude":62.49642,
+    "gn:longitude":23.77086,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Juurakko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199157 (Alavus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12860136: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12860136"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022323,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Juurakko",
     "wof:parent_id":907199157,
     "wof:placetype":"locality",

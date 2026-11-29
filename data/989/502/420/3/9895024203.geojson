@@ -9,6 +9,19 @@
     "geom:bbox":"22.01884,63.18595,22.01884,63.18595",
     "geom:latitude":63.18595,
     "geom:longitude":22.01884,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"152",
+    "gn:asciiname":"Bjynis",
+    "gn:country_code":"FI",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13048298,
+    "gn:latitude":63.18595,
+    "gn:longitude":22.01884,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Bjynis",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198985 (Mustasaari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13048298: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13048298"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024203,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Bjynis",
     "wof:parent_id":907198985,
     "wof:placetype":"locality",

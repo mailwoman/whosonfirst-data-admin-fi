@@ -9,6 +9,19 @@
     "geom:bbox":"26.0739,67.36409,26.0739,67.36409",
     "geom:latitude":67.36409,
     "geom:longitude":26.0739,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Koivulehto",
+    "gn:country_code":"FI",
+    "gn:dem":241,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13482225,
+    "gn:latitude":67.36409,
+    "gn:longitude":26.0739,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Koivulehto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199561 (Sodankyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13482225: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13482225"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027710,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Koivulehto",
     "wof:parent_id":907199561,
     "wof:placetype":"locality",

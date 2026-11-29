@@ -9,6 +9,19 @@
     "geom:bbox":"25.15639,60.49084,25.15639,60.49084",
     "geom:latitude":60.49084,
     "geom:longitude":25.15639,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Haarajoen Siirtolapuutarha",
+    "gn:country_code":"FI",
+    "gn:dem":60,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12669162,
+    "gn:latitude":60.49084,
+    "gn:longitude":25.15639,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Haarajoen Siirtolapuutarha",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198639 (Jarvenpaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12669162: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12669162"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019372,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Haarajoen Siirtolapuutarha",
     "wof:parent_id":907198639,
     "wof:placetype":"locality",

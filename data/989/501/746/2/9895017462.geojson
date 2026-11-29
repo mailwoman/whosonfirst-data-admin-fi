@@ -9,6 +9,19 @@
     "geom:bbox":"21.57732,61.86223,21.57732,61.86223",
     "geom:latitude":61.86223,
     "geom:longitude":21.57732,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Puukoski",
+    "gn:country_code":"FI",
+    "gn:dem":19,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12237902,
+    "gn:latitude":61.86223,
+    "gn:longitude":21.57732,
+    "gn:modification_date":"2022-07-27",
+    "gn:name":"Puukoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198797 (Merikarvia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12237902: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12237902"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017462,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Puukoski",
     "wof:parent_id":907198797,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.85361,63.34138,26.85361,63.34138",
     "geom:latitude":63.34138,
     "geom:longitude":26.85361,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Eskelinkoski",
+    "gn:country_code":"FI",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":660149,
+    "gn:latitude":63.34138,
+    "gn:longitude":26.85361,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Eskelinkoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199287 (Pielavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 660149: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/660149"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017272,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Eskelinkoski",
     "wof:parent_id":907199287,
     "wof:placetype":"locality",

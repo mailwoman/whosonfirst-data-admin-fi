@@ -9,6 +9,19 @@
     "geom:bbox":"21.75087,61.48814,21.75087,61.48814",
     "geom:latitude":61.48814,
     "geom:longitude":21.75087,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Tikkula",
+    "gn:country_code":"FI",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11669731,
+    "gn:latitude":61.48814,
+    "gn:longitude":21.75087,
+    "gn:modification_date":"2017-08-23",
+    "gn:name":"Tikkula",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199653 (Pori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669731: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669731"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017323,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tikkula",
     "wof:parent_id":907199653,
     "wof:placetype":"locality",

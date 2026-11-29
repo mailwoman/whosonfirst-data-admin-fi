@@ -9,6 +9,19 @@
     "geom:bbox":"24.10473,66.43134,24.10473,66.43134",
     "geom:latitude":66.43134,
     "geom:longitude":24.10473,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"193",
+    "gn:asciiname":"Iivarinpaa",
+    "gn:country_code":"FI",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13470828,
+    "gn:latitude":66.43134,
+    "gn:longitude":24.10473,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Iivarinp\u00e4\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199549 (Ylitornio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13470828: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13470828"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027593,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Iivarinp\u00e4\u00e4",
     "wof:parent_id":907199549,
     "wof:placetype":"locality",

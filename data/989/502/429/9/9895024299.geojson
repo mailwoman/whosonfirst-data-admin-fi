@@ -9,6 +9,19 @@
     "geom:bbox":"21.23043,62.53637,21.23043,62.53637",
     "geom:latitude":62.53637,
     "geom:longitude":21.23043,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"153",
+    "gn:asciiname":"Mjodtrask",
+    "gn:country_code":"FI",
+    "gn:dem":37,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13054585,
+    "gn:latitude":62.53637,
+    "gn:longitude":21.23043,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Mj\u00f6dtr\u00e4sk",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199661 (Narpio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13054585: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13054585"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024299,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mj\u00f6dtr\u00e4sk",
     "wof:parent_id":907199661,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.76642,60.57097,25.76642,60.57097",
     "geom:latitude":60.57097,
     "geom:longitude":25.76642,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Fativiiki",
+    "gn:country_code":"FI",
+    "gn:dem":37,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12677382,
+    "gn:latitude":60.57097,
+    "gn:longitude":25.76642,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Fativiiki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198543 (Askola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12677382: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12677382"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019537,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Fativiiki",
     "wof:parent_id":907198543,
     "wof:placetype":"locality",

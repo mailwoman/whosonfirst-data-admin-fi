@@ -9,6 +9,19 @@
     "geom:bbox":"25.36143,64.59933,25.36143,64.59933",
     "geom:latitude":64.59933,
     "geom:longitude":25.36143,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"174",
+    "gn:asciiname":"Vaisaspera",
+    "gn:country_code":"FI",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13218707,
+    "gn:latitude":64.59933,
+    "gn:longitude":25.36143,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"V\u00e4is\u00e4sper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199705 (Siikajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13218707: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13218707"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025971,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"V\u00e4is\u00e4sper\u00e4",
     "wof:parent_id":907199705,
     "wof:placetype":"locality",

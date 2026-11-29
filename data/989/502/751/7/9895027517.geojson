@@ -9,6 +9,19 @@
     "geom:bbox":"23.9764,66.84313,23.9764,66.84313",
     "geom:latitude":66.84313,
     "geom:longitude":23.9764,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"193",
+    "gn:asciiname":"Lempea",
+    "gn:country_code":"FI",
+    "gn:dem":73,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13465723,
+    "gn:latitude":66.84313,
+    "gn:longitude":23.9764,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Lempe\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199553 (Pello), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13465723: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13465723"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027517,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lempe\u00e4",
     "wof:parent_id":907199553,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.41537,67.91075,25.41537,67.91075",
     "geom:latitude":67.91075,
     "geom:longitude":25.41537,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"196",
+    "gn:asciiname":"Rouravaara",
+    "gn:country_code":"FI",
+    "gn:dem":214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":638957,
+    "gn:latitude":67.91075,
+    "gn:longitude":25.41537,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Rouravaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199565 (Kittila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 638957: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/638957"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016711,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rouravaara",
     "wof:parent_id":907199565,
     "wof:placetype":"locality",

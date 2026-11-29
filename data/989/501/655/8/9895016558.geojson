@@ -9,6 +9,19 @@
     "geom:bbox":"23.95299,63.11156,23.95299,63.11156",
     "geom:latitude":63.11156,
     "geom:longitude":23.95299,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Pollari",
+    "gn:country_code":"FI",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":633196,
+    "gn:latitude":63.11156,
+    "gn:longitude":23.95299,
+    "gn:modification_date":"2024-07-10",
+    "gn:name":"Pollari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199105 (Alajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 633196: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/633196"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016558,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pollari",
     "wof:parent_id":907199105,
     "wof:placetype":"locality",

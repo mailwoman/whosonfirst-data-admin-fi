@@ -9,6 +9,19 @@
     "geom:bbox":"21.73047,69.01592,21.73047,69.01592",
     "geom:latitude":69.01592,
     "geom:longitude":21.73047,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"196",
+    "gn:asciiname":"Raittijarvi",
+    "gn:country_code":"FI",
+    "gn:dem":550,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13507686,
+    "gn:latitude":69.01592,
+    "gn:longitude":21.73047,
+    "gn:modification_date":"2025-08-15",
+    "gn:name":"Raittij\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199599 (Enontekio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13507686: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13507686"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027727,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Raittij\u00e4rvi",
     "wof:parent_id":907199599,
     "wof:placetype":"locality",

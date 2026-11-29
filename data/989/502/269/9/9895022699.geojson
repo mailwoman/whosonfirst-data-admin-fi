@@ -9,6 +9,19 @@
     "geom:bbox":"26.30628,62.06372,26.30628,62.06372",
     "geom:latitude":62.06372,
     "geom:longitude":26.30628,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Sarkimaki",
+    "gn:country_code":"FI",
+    "gn:dem":169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12885609,
+    "gn:latitude":62.06372,
+    "gn:longitude":26.30628,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"S\u00e4rkim\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198773 (Kangasniemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12885609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12885609"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022699,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"S\u00e4rkim\u00e4ki",
     "wof:parent_id":907198773,
     "wof:placetype":"locality",

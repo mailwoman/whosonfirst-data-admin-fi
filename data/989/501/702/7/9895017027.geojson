@@ -9,6 +9,19 @@
     "geom:bbox":"29.66898,65.32773,29.66898,65.32773",
     "geom:latitude":65.32773,
     "geom:longitude":29.66898,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Kovavaara",
+    "gn:country_code":"FI",
+    "gn:dem":223,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":650839,
+    "gn:latitude":65.32773,
+    "gn:longitude":29.66898,
+    "gn:modification_date":"2024-04-20",
+    "gn:name":"Kovavaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199501 (Suomussalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 650839: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/650839"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017027,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kovavaara",
     "wof:parent_id":907199501,
     "wof:placetype":"locality",

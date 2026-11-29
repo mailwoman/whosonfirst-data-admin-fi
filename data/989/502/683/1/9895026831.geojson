@@ -9,6 +9,19 @@
     "geom:bbox":"26.72282,65.26398,26.72282,65.26398",
     "geom:latitude":65.26398,
     "geom:longitude":26.72282,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Karjenpera",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13324034,
+    "gn:latitude":65.26398,
+    "gn:longitude":26.72282,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"K\u00e4rjenper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199499 (Pudasjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13324034: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13324034"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026831,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00e4rjenper\u00e4",
     "wof:parent_id":907199499,
     "wof:placetype":"locality",

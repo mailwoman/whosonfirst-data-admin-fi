@@ -9,6 +9,19 @@
     "geom:bbox":"26.50832,63.2475,26.50832,63.2475",
     "geom:latitude":63.2475,
     "geom:longitude":26.50832,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Suomaki",
+    "gn:country_code":"FI",
+    "gn:dem":131,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13086347,
+    "gn:latitude":63.2475,
+    "gn:longitude":26.50832,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Suom\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199287 (Pielavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13086347: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13086347"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024764,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Suom\u00e4ki",
     "wof:parent_id":907199287,
     "wof:placetype":"locality",

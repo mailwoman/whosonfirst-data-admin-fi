@@ -9,6 +9,18 @@
     "geom:bbox":"23.83157,60.75848,23.83157,60.75848",
     "geom:latitude":60.75848,
     "geom:longitude":23.83157,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Miekko",
+    "gn:country_code":"FI",
+    "gn:dem":137,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12601476,
+    "gn:latitude":60.75848,
+    "gn:longitude":23.83157,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Miekko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198581 (Tammela), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12601476: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12601476"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018692,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Miekko",
     "wof:parent_id":907198581,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.10843,64.93677,26.10843,64.93677",
     "geom:latitude":64.93677,
     "geom:longitude":26.10843,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Tuppela",
+    "gn:country_code":"FI",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13329550,
+    "gn:latitude":64.93677,
+    "gn:longitude":26.10843,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Tuppela",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199477 (Muhos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13329550: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13329550"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026911,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tuppela",
     "wof:parent_id":907199477,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.31068,62.62315,22.31068,62.62315",
     "geom:latitude":62.62315,
     "geom:longitude":22.31068,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Kuusistonloukko",
+    "gn:country_code":"FI",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13056737,
+    "gn:latitude":62.62315,
+    "gn:longitude":22.31068,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Kuusistonloukko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199007 (Kurikka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13056737: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13056737"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024372,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kuusistonloukko",
     "wof:parent_id":907199007,
     "wof:placetype":"locality",

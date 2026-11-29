@@ -9,6 +9,19 @@
     "geom:bbox":"25.76098,64.73939,25.76098,64.73939",
     "geom:latitude":64.73939,
     "geom:longitude":25.76098,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Isosuo",
+    "gn:country_code":"FI",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13219378,
+    "gn:latitude":64.73939,
+    "gn:longitude":25.76098,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Isosuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199615 (Tyrnava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13219378: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13219378"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025997,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Isosuo",
     "wof:parent_id":907199615,
     "wof:placetype":"locality",

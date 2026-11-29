@@ -9,6 +9,19 @@
     "geom:bbox":"22.93916,62.98643,22.93916,62.98643",
     "geom:latitude":62.98643,
     "geom:longitude":22.93916,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Kiviniemi",
+    "gn:country_code":"FI",
+    "gn:dem":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12945279,
+    "gn:latitude":62.98643,
+    "gn:longitude":22.93916,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Kiviniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199241 (Lapua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12945279: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12945279"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023846,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kiviniemi",
     "wof:parent_id":907199241,
     "wof:placetype":"locality",

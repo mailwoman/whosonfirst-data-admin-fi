@@ -9,6 +9,19 @@
     "geom:bbox":"24.35073,63.72942,24.35073,63.72942",
     "geom:latitude":63.72942,
     "geom:longitude":24.35073,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Karjenpuro",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13200197,
+    "gn:latitude":63.72942,
+    "gn:longitude":24.35073,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"K\u00e4rjenpuro",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199309 (Toholampi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13200197: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13200197"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025618,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00e4rjenpuro",
     "wof:parent_id":907199309,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.96365,62.1222,26.96365,62.1222",
     "geom:latitude":62.1222,
     "geom:longitude":26.96365,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Takkilankyla",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12916000,
+    "gn:latitude":62.1222,
+    "gn:longitude":26.96365,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Takkilankyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198765 (Mikkeli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12916000: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12916000"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023112,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Takkilankyl\u00e4",
     "wof:parent_id":907198765,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.01327,61.62983,26.01327,61.62983",
     "geom:latitude":61.62983,
     "geom:longitude":26.01327,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Lesti",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12890909,
+    "gn:latitude":61.62983,
+    "gn:longitude":26.01327,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Lesti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198739 (Hartola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12890909: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12890909"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022801,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lesti",
     "wof:parent_id":907198739,
     "wof:placetype":"locality",

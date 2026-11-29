@@ -9,6 +9,19 @@
     "geom:bbox":"21.51572,61.77819,21.51572,61.77819",
     "geom:latitude":61.77819,
     "geom:longitude":21.51572,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"AEngsvik",
+    "gn:country_code":"FI",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12237960,
+    "gn:latitude":61.77819,
+    "gn:longitude":21.51572,
+    "gn:modification_date":"2021-05-23",
+    "gn:name":"\u00c4ngsvik",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198797 (Merikarvia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12237960: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12237960"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017464,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"\u00c4ngsvik",
     "wof:parent_id":907198797,
     "wof:placetype":"locality",

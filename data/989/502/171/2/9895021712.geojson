@@ -9,6 +9,19 @@
     "geom:bbox":"25.84982,61.46612,25.84982,61.46612",
     "geom:latitude":61.46612,
     "geom:longitude":25.84982,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Mayra",
+    "gn:country_code":"FI",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12830608,
+    "gn:latitude":61.46612,
+    "gn:longitude":25.84982,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"M\u00e4yr\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198701 (Sysma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12830608: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12830608"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021712,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00e4yr\u00e4",
     "wof:parent_id":907198701,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.40827,61.68716,22.40827,61.68716",
     "geom:latitude":61.68716,
     "geom:longitude":22.40827,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Mansikkakorpi",
+    "gn:country_code":"FI",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12856592,
+    "gn:latitude":61.68716,
+    "gn:longitude":22.40827,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Mansikkakorpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199653 (Pori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12856592: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12856592"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022190,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mansikkakorpi",
     "wof:parent_id":907199653,
     "wof:placetype":"locality",

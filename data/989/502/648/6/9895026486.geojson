@@ -9,6 +9,19 @@
     "geom:bbox":"26.1327,63.77728,26.1327,63.77728",
     "geom:latitude":63.77728,
     "geom:longitude":26.1327,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Lamminpera",
+    "gn:country_code":"FI",
+    "gn:dem":174,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13243586,
+    "gn:latitude":63.77728,
+    "gn:longitude":26.1327,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Lamminper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199151 (Pyhajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13243586: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13243586"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026486,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lamminper\u00e4",
     "wof:parent_id":907199151,
     "wof:placetype":"locality",

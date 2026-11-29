@@ -9,6 +9,19 @@
     "geom:bbox":"23.78176,63.24804,23.78176,63.24804",
     "geom:latitude":63.24804,
     "geom:longitude":23.78176,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Lamminkoski",
+    "gn:country_code":"FI",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":649211,
+    "gn:latitude":63.24804,
+    "gn:longitude":23.78176,
+    "gn:modification_date":"2024-07-10",
+    "gn:name":"Lamminkoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199255 (Lappajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 649211: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/649211"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016989,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lamminkoski",
     "wof:parent_id":907199255,
     "wof:placetype":"locality",

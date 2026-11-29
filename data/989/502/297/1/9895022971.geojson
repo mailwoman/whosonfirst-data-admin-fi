@@ -9,6 +9,19 @@
     "geom:bbox":"23.84045,61.56269,23.84045,61.56269",
     "geom:latitude":61.56269,
     "geom:longitude":23.84045,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Savisuo",
+    "gn:country_code":"FI",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12898802,
+    "gn:latitude":61.56269,
+    "gn:longitude":23.84045,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Savisuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199231 (Tampere), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12898802: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12898802"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022971,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Savisuo",
     "wof:parent_id":907199231,
     "wof:placetype":"locality",

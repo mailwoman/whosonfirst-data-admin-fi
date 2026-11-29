@@ -9,6 +9,18 @@
     "geom:bbox":"25.12624,62.73518,25.12624,62.73518",
     "geom:latitude":62.73518,
     "geom:longitude":25.12624,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Lintupohja",
+    "gn:country_code":"FI",
+    "gn:dem":168,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12563979,
+    "gn:latitude":62.73518,
+    "gn:longitude":25.12624,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Lintupohja",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199213 (Saarijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12563979: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12563979"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017837,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lintupohja",
     "wof:parent_id":907199213,
     "wof:placetype":"locality",

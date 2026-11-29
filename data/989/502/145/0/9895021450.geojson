@@ -9,6 +9,19 @@
     "geom:bbox":"23.08315,61.03052,23.08315,61.03052",
     "geom:latitude":61.03052,
     "geom:longitude":23.08315,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"025",
+    "gn:asciiname":"Saarenmaa",
+    "gn:country_code":"FI",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12821354,
+    "gn:latitude":61.03052,
+    "gn:longitude":23.08315,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Saarenmaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198963 (Loimaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12821354: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12821354"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021450,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Saarenmaa",
     "wof:parent_id":907198963,
     "wof:placetype":"locality",

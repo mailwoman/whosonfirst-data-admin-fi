@@ -9,6 +9,19 @@
     "geom:bbox":"22.97636,61.73244,22.97636,61.73244",
     "geom:latitude":61.73244,
     "geom:longitude":22.97636,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"061",
+    "gn:asciiname":"Tollinpaa",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12858124,
+    "gn:latitude":61.73244,
+    "gn:longitude":22.97636,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"T\u00f6llinp\u00e4\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199297 (Ikaalinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12858124: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12858124"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022257,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"T\u00f6llinp\u00e4\u00e4",
     "wof:parent_id":907199297,
     "wof:placetype":"locality",

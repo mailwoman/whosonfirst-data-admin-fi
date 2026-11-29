@@ -9,6 +9,19 @@
     "geom:bbox":"22.52659,61.89579,22.52659,61.89579",
     "geom:latitude":61.89579,
     "geom:longitude":22.52659,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Sorrinpera",
+    "gn:country_code":"FI",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12852814,
+    "gn:latitude":61.89579,
+    "gn:longitude":22.52659,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Sorrinper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199625 (Jamijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12852814: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12852814"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022092,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sorrinper\u00e4",
     "wof:parent_id":907199625,
     "wof:placetype":"locality",

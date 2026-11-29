@@ -9,6 +9,19 @@
     "geom:bbox":"27.06392,62.68061,27.06392,62.68061",
     "geom:latitude":62.68061,
     "geom:longitude":27.06392,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"115",
+    "gn:asciiname":"Karsikonmaki",
+    "gn:country_code":"FI",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13174877,
+    "gn:latitude":62.68061,
+    "gn:longitude":27.06392,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Karsikonm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198847 (Suonenjoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13174877: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13174877"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025269,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Karsikonm\u00e4ki",
     "wof:parent_id":907198847,
     "wof:placetype":"locality",

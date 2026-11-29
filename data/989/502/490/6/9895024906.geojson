@@ -9,6 +9,19 @@
     "geom:bbox":"26.22245,62.6214,26.22245,62.6214",
     "geom:latitude":62.6214,
     "geom:longitude":26.22245,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"135",
+    "gn:asciiname":"Pukaranranta",
+    "gn:country_code":"FI",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13092643,
+    "gn:latitude":62.6214,
+    "gn:longitude":26.22245,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Pukaranranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199269 (Konnevesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13092643: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13092643"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024906,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pukaranranta",
     "wof:parent_id":907199269,
     "wof:placetype":"locality",

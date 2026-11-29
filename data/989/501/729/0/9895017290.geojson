@@ -9,6 +9,19 @@
     "geom:bbox":"24.37099,63.67651,24.37099,63.67651",
     "geom:latitude":63.67651,
     "geom:longitude":24.37099,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Asiala",
+    "gn:country_code":"FI",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":660952,
+    "gn:latitude":63.67651,
+    "gn:longitude":24.37099,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"Asiala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199309 (Toholampi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 660952: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/660952"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017290,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Asiala",
     "wof:parent_id":907199309,
     "wof:placetype":"locality",

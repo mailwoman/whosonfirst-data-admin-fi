@@ -9,6 +9,18 @@
     "geom:bbox":"21.58186,61.28856,21.58186,61.28856",
     "geom:latitude":61.28856,
     "geom:longitude":21.58186,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Pohirannankulma",
+    "gn:country_code":"FI",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12576389,
+    "gn:latitude":61.28856,
+    "gn:longitude":21.58186,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Pohirannankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198669 (Eurajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12576389: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12576389"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018106,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pohirannankulma",
     "wof:parent_id":907198669,
     "wof:placetype":"locality",

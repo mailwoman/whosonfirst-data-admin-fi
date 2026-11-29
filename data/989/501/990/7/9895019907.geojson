@@ -9,6 +9,19 @@
     "geom:bbox":"28.08365,60.96191,28.08365,60.96191",
     "geom:latitude":60.96191,
     "geom:longitude":28.08365,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Pieni-Kuukka",
+    "gn:country_code":"FI",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12703731,
+    "gn:latitude":60.96191,
+    "gn:longitude":28.08365,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Pieni-Kuukka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198887 (Lappeenranta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12703731: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12703731"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019907,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pieni-Kuukka",
     "wof:parent_id":907198887,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"27.03008,63.75911,27.03008,63.75911",
     "geom:latitude":63.75911,
     "geom:longitude":27.03008,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Honkajarvi",
+    "gn:country_code":"FI",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13244355,
+    "gn:latitude":63.75911,
+    "gn:longitude":27.03008,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Honkaj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199359 (Vierema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13244355: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13244355"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026514,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Honkaj\u00e4rvi",
     "wof:parent_id":907199359,
     "wof:placetype":"locality",

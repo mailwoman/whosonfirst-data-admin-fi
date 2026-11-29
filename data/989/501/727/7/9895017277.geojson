@@ -9,6 +9,19 @@
     "geom:bbox":"23.41703,63.62883,23.41703,63.62883",
     "geom:latitude":63.62883,
     "geom:longitude":23.41703,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Emet",
+    "gn:country_code":"FI",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":660265,
+    "gn:latitude":63.62883,
+    "gn:longitude":23.41703,
+    "gn:modification_date":"2025-01-10",
+    "gn:name":"Emet",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199669 (Kruunupyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 660265: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/660265"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017277,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Emet",
     "wof:parent_id":907199669,
     "wof:placetype":"locality",

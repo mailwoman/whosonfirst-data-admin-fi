@@ -9,6 +9,18 @@
     "geom:bbox":"21.56932,60.15951,21.56932,60.15951",
     "geom:latitude":60.15951,
     "geom:longitude":21.56932,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kyrkaker",
+    "gn:country_code":"FI",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12593965,
+    "gn:latitude":60.15951,
+    "gn:longitude":21.56932,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Kyrk\u00e5ker",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199741 (Parainen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12593965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12593965"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018534,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kyrk\u00e5ker",
     "wof:parent_id":907199741,
     "wof:placetype":"locality",

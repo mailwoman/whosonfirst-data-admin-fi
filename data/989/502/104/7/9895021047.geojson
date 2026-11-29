@@ -9,6 +9,19 @@
     "geom:bbox":"31.29559,62.93401,31.29559,62.93401",
     "geom:latitude":62.93401,
     "geom:longitude":31.29559,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Sirkeela",
+    "gn:country_code":"FI",
+    "gn:dem":198,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12769122,
+    "gn:latitude":62.93401,
+    "gn:longitude":31.29559,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Sirkeel\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199525 (Ilomantsi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12769122: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12769122"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021047,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sirkeel\u00e4",
     "wof:parent_id":907199525,
     "wof:placetype":"locality",

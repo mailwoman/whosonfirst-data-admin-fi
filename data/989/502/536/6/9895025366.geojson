@@ -9,6 +9,19 @@
     "geom:bbox":"24.23329,64.4583,24.23329,64.4583",
     "geom:latitude":64.4583,
     "geom:longitude":24.23329,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"174",
+    "gn:asciiname":"Etelankyla",
+    "gn:country_code":"FI",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13180774,
+    "gn:latitude":64.4583,
+    "gn:longitude":24.23329,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Etel\u00e4nkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199655 (Pyhajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13180774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13180774"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025366,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Etel\u00e4nkyl\u00e4",
     "wof:parent_id":907199655,
     "wof:placetype":"locality",

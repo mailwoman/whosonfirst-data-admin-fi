@@ -9,6 +9,18 @@
     "geom:bbox":"23.7949,60.16306,23.7949,60.16306",
     "geom:latitude":60.16306,
     "geom:longitude":23.7949,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Ballarby",
+    "gn:country_code":"FI",
+    "gn:dem":36,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12590651,
+    "gn:latitude":60.16306,
+    "gn:longitude":23.7949,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"B\u00e4llarby",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199747 (Raasepori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12590651: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12590651"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018455,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"B\u00e4llarby",
     "wof:parent_id":907199747,
     "wof:placetype":"locality",

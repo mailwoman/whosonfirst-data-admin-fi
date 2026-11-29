@@ -9,6 +9,19 @@
     "geom:bbox":"23.88359,62.75756,23.88359,62.75756",
     "geom:latitude":62.75756,
     "geom:longitude":23.88359,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"144",
+    "gn:asciiname":"Niemelanpera",
+    "gn:country_code":"FI",
+    "gn:dem":198,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12947416,
+    "gn:latitude":62.75756,
+    "gn:longitude":23.88359,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Niemel\u00e4nper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199105 (Alajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12947416: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12947416"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023912,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Niemel\u00e4nper\u00e4",
     "wof:parent_id":907199105,
     "wof:placetype":"locality",

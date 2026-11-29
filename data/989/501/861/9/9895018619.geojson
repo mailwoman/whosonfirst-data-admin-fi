@@ -9,6 +9,18 @@
     "geom:bbox":"22.0239,60.49444,22.0239,60.49444",
     "geom:latitude":60.49444,
     "geom:longitude":22.0239,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Soininen",
+    "gn:country_code":"FI",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12598075,
+    "gn:latitude":60.49444,
+    "gn:longitude":22.0239,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Soininen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198913 (Naantali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12598075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12598075"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018619,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Soininen",
     "wof:parent_id":907198913,
     "wof:placetype":"locality",

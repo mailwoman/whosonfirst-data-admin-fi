@@ -9,6 +9,19 @@
     "geom:bbox":"22.79615,63.63201,22.79615,63.63201",
     "geom:latitude":63.63201,
     "geom:longitude":22.79615,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Langstranden",
+    "gn:country_code":"FI",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13189820,
+    "gn:latitude":63.63201,
+    "gn:longitude":22.79615,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"L\u00e5ngstranden",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199161 (Pedersoren kunta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13189820: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13189820"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025536,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"L\u00e5ngstranden",
     "wof:parent_id":907199161,
     "wof:placetype":"locality",

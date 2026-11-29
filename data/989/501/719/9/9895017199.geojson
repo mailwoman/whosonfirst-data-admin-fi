@@ -9,6 +9,19 @@
     "geom:bbox":"24.26034,62.89997,24.26034,62.89997",
     "geom:latitude":62.89997,
     "geom:longitude":24.26034,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Huosianmaki",
+    "gn:country_code":"FI",
+    "gn:dem":205,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":657090,
+    "gn:latitude":62.89997,
+    "gn:longitude":24.26034,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Huosianm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199079 (Soini), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 657090: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/657090"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017199,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Huosianm\u00e4ki",
     "wof:parent_id":907199079,
     "wof:placetype":"locality",

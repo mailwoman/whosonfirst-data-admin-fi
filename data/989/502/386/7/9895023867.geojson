@@ -9,6 +9,19 @@
     "geom:bbox":"22.76057,62.83007,22.76057,62.83007",
     "geom:latitude":62.83007,
     "geom:longitude":22.76057,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Aunes",
+    "gn:country_code":"FI",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12945594,
+    "gn:latitude":62.83007,
+    "gn:longitude":22.76057,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Aunes",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199285 (Seinajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12945594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12945594"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023867,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Aunes",
     "wof:parent_id":907199285,
     "wof:placetype":"locality",

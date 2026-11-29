@@ -9,6 +9,19 @@
     "geom:bbox":"23.60609,62.1385,23.60609,62.1385",
     "geom:latitude":62.1385,
     "geom:longitude":23.60609,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"069",
+    "gn:asciiname":"Tiukanpera",
+    "gn:country_code":"FI",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12865470,
+    "gn:latitude":62.1385,
+    "gn:longitude":23.60609,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Tiukanper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199171 (Virrat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12865470: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12865470"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022370,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tiukanper\u00e4",
     "wof:parent_id":907199171,
     "wof:placetype":"locality",

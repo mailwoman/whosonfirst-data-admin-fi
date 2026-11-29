@@ -9,6 +9,19 @@
     "geom:bbox":"26.23228,60.67521,26.23228,60.67521",
     "geom:latitude":60.67521,
     "geom:longitude":26.23228,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"016",
+    "gn:asciiname":"Finnbacken",
+    "gn:country_code":"FI",
+    "gn:dem":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12633858,
+    "gn:latitude":60.67521,
+    "gn:longitude":26.23228,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Finnbacken",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198607 (Lapinjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12633858: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12633858"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019008,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Finnbacken",
     "wof:parent_id":907198607,
     "wof:placetype":"locality",

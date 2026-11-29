@@ -9,6 +9,18 @@
     "geom:bbox":"22.73871,61.24638,22.73871,61.24638",
     "geom:latitude":61.24638,
     "geom:longitude":22.73871,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Heinimaankulma",
+    "gn:country_code":"FI",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12595182,
+    "gn:latitude":61.24638,
+    "gn:longitude":22.73871,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Heinimaankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199751 (Sastamala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12595182: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12595182"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018551,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Heinimaankulma",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

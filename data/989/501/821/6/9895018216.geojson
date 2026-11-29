@@ -9,6 +9,18 @@
     "geom:bbox":"22.53583,60.81483,22.53583,60.81483",
     "geom:latitude":60.81483,
     "geom:longitude":22.53583,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Poytasuo",
+    "gn:country_code":"FI",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12582223,
+    "gn:latitude":60.81483,
+    "gn:longitude":22.53583,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"P\u00f6yt\u00e4suo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198921 (Poytya), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12582223: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12582223"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018216,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"P\u00f6yt\u00e4suo",
     "wof:parent_id":907198921,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.02661,60.924,25.02661,60.924",
     "geom:latitude":60.924,
     "geom:longitude":25.02661,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"051",
+    "gn:asciiname":"Pippuri",
+    "gn:country_code":"FI",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12665707,
+    "gn:latitude":60.924,
+    "gn:longitude":25.02661,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Pippuri",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199245 (Hameenlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12665707: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12665707"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019264,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pippuri",
     "wof:parent_id":907199245,
     "wof:placetype":"locality",

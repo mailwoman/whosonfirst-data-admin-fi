@@ -9,6 +9,19 @@
     "geom:bbox":"24.69368,60.41851,24.69368,60.41851",
     "geom:latitude":60.41851,
     "geom:longitude":24.69368,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Paeivaerinne",
+    "gn:country_code":"FI",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":12556981,
+    "gn:latitude":60.41851,
+    "gn:longitude":24.69368,
+    "gn:modification_date":"2023-08-16",
+    "gn:name":"P\u00e4iv\u00e4rinne",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198599 (Nurmijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12556981: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12556981"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017797,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"P\u00e4iv\u00e4rinne",
     "wof:parent_id":907198599,
     "wof:placetype":"locality",

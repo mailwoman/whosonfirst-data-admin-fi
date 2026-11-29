@@ -9,6 +9,19 @@
     "geom:bbox":"23.32627,62.5903,23.32627,62.5903",
     "geom:latitude":62.5903,
     "geom:longitude":23.32627,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"144",
+    "gn:asciiname":"Rajalanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12950331,
+    "gn:latitude":62.5903,
+    "gn:longitude":23.32627,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Rajalanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199157 (Alavus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12950331: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12950331"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023994,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rajalanm\u00e4ki",
     "wof:parent_id":907199157,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.33337,64.01313,29.33337,64.01313",
     "geom:latitude":64.01313,
     "geom:longitude":29.33337,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Peurajarvi",
+    "gn:country_code":"FI",
+    "gn:dem":184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12780512,
+    "gn:latitude":64.01313,
+    "gn:longitude":29.33337,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Peuraj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199507 (Kuhmo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12780512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12780512"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021102,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Peuraj\u00e4rvi",
     "wof:parent_id":907199507,
     "wof:placetype":"locality",

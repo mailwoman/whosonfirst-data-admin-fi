@@ -9,6 +9,19 @@
     "geom:bbox":"22.54902,63.22175,22.54902,63.22175",
     "geom:latitude":63.22175,
     "geom:longitude":22.54902,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"152",
+    "gn:asciiname":"Dalabacken",
+    "gn:country_code":"FI",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13049782,
+    "gn:latitude":63.22175,
+    "gn:longitude":22.54902,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Dalabacken",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199763 (Voyri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13049782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13049782"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024213,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Dalabacken",
     "wof:parent_id":907199763,
     "wof:placetype":"locality",

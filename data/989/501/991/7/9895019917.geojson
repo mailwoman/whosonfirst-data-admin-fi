@@ -9,7 +9,20 @@
     "geom:bbox":"28.0304,60.9616,28.0304,60.9616",
     "geom:latitude":60.9616,
     "geom:longitude":28.0304,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Myllymaeki",
+    "gn:country_code":"FI",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12704079,
+    "gn:latitude":60.9616,
+    "gn:longitude":28.0304,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Myllym\u00e4ki",
     "gn:population":1269,
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198887 (Lappeenranta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12704079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12704079"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +80,7 @@
         }
     ],
     "wof:id":9895019917,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Myllym\u00e4ki",
     "wof:parent_id":907198887,
     "wof:placetype":"locality",

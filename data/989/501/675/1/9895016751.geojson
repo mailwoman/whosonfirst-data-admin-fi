@@ -9,6 +9,19 @@
     "geom:bbox":"22.46413,60.41703,22.46413,60.41703",
     "geom:latitude":60.41703,
     "geom:longitude":22.46413,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Raadelma",
+    "gn:country_code":"FI",
+    "gn:dem":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":640280,
+    "gn:latitude":60.41703,
+    "gn:longitude":22.46413,
+    "gn:modification_date":"2023-12-11",
+    "gn:name":"Raadelma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198993 (Kaarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 640280: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/640280"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016751,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Raadelma",
     "wof:parent_id":907198993,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.99946,60.54644,24.99946,60.54644",
     "geom:latitude":60.54644,
     "geom:longitude":24.99946,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Einolanmaeki",
+    "gn:country_code":"FI",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13284320,
+    "gn:latitude":60.54644,
+    "gn:longitude":24.99946,
+    "gn:modification_date":"2025-03-30",
+    "gn:name":"Einolanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198631 (Tuusula), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13284320: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13284320"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026763,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Einolanm\u00e4ki",
     "wof:parent_id":907198631,
     "wof:placetype":"locality",

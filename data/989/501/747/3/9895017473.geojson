@@ -9,6 +9,19 @@
     "geom:bbox":"21.68963,61.87002,21.68963,61.87002",
     "geom:latitude":61.87002,
     "geom:longitude":21.68963,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Kaellinkulma",
+    "gn:country_code":"FI",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12238210,
+    "gn:latitude":61.87002,
+    "gn:longitude":21.68963,
+    "gn:modification_date":"2021-06-07",
+    "gn:name":"K\u00e4llinkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198797 (Merikarvia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12238210: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12238210"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017473,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00e4llinkulma",
     "wof:parent_id":907198797,
     "wof:placetype":"locality",

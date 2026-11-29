@@ -9,6 +9,19 @@
     "geom:bbox":"22.20392,60.40651,22.20392,60.40651",
     "geom:latitude":60.40651,
     "geom:longitude":22.20392,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Pyoelinmaeki",
+    "gn:country_code":"FI",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510772,
+    "gn:latitude":60.40651,
+    "gn:longitude":22.20392,
+    "gn:modification_date":"2023-01-28",
+    "gn:name":"Py\u00f6linm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198909 (Turku), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510772: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510772"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017789,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Py\u00f6linm\u00e4ki",
     "wof:parent_id":907198909,
     "wof:placetype":"locality",

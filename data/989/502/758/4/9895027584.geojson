@@ -9,6 +9,19 @@
     "geom:bbox":"26.0414,66.58748,26.0414,66.58748",
     "geom:latitude":66.58748,
     "geom:longitude":26.0414,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"191",
+    "gn:asciiname":"Olkkajarvi",
+    "gn:country_code":"FI",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13470566,
+    "gn:latitude":66.58748,
+    "gn:longitude":26.0414,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Olkkaj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199591 (Rovaniemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13470566: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13470566"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027584,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Olkkaj\u00e4rvi",
     "wof:parent_id":907199591,
     "wof:placetype":"locality",

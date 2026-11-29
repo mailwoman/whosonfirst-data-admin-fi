@@ -9,6 +9,19 @@
     "geom:bbox":"26.02581,61.44481,26.02581,61.44481",
     "geom:latitude":61.44481,
     "geom:longitude":26.02581,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Hirvi-Kumu",
+    "gn:country_code":"FI",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12831330,
+    "gn:latitude":61.44481,
+    "gn:longitude":26.02581,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Hirvi-Kumu",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198701 (Sysma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12831330: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12831330"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021724,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hirvi-Kumu",
     "wof:parent_id":907198701,
     "wof:placetype":"locality",

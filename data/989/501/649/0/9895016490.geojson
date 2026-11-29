@@ -9,6 +9,19 @@
     "geom:bbox":"24.41561,66.03405,24.41561,66.03405",
     "geom:latitude":66.03405,
     "geom:longitude":24.41561,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Vojakkalanaho",
+    "gn:country_code":"FI",
+    "gn:dem":45,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":631266,
+    "gn:latitude":66.03405,
+    "gn:longitude":24.41561,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Vojakkalanaho",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199557 (Tornio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 631266: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/631266"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016490,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vojakkalanaho",
     "wof:parent_id":907199557,
     "wof:placetype":"locality",

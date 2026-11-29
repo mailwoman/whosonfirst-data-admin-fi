@@ -9,6 +9,19 @@
     "geom:bbox":"22.30566,61.84021,22.30566,61.84021",
     "geom:latitude":61.84021,
     "geom:longitude":22.30566,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Hirvikankaankulma",
+    "gn:country_code":"FI",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12852695,
+    "gn:latitude":61.84021,
+    "gn:longitude":22.30566,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Hirvikankaankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199299 (Kankaanpaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12852695: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12852695"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022081,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hirvikankaankulma",
     "wof:parent_id":907199299,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.93121,61.03414,24.93121,61.03414",
     "geom:latitude":61.03414,
     "geom:longitude":24.93121,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"051",
+    "gn:asciiname":"Kurkijarvi",
+    "gn:country_code":"FI",
+    "gn:dem":148,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12828370,
+    "gn:latitude":61.03414,
+    "gn:longitude":24.93121,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Kurkij\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199245 (Hameenlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12828370: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12828370"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021653,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kurkij\u00e4rvi",
     "wof:parent_id":907199245,
     "wof:placetype":"locality",

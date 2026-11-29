@@ -9,6 +9,19 @@
     "geom:bbox":"24.65869,65.72056,24.65869,65.72056",
     "geom:latitude":65.72056,
     "geom:longitude":24.65869,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Kittilanjarvi",
+    "gn:country_code":"FI",
+    "gn:dem":23,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13340397,
+    "gn:latitude":65.72056,
+    "gn:longitude":24.65869,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Kittil\u00e4nj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199597 (Kemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13340397: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13340397"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027063,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kittil\u00e4nj\u00e4rvi",
     "wof:parent_id":907199597,
     "wof:placetype":"locality",

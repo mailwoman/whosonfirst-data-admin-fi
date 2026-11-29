@@ -9,6 +9,19 @@
     "geom:bbox":"24.2299,62.17028,24.2299,62.17028",
     "geom:latitude":62.17028,
     "geom:longitude":24.2299,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"069",
+    "gn:asciiname":"Salmentaka",
+    "gn:country_code":"FI",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12866454,
+    "gn:latitude":62.17028,
+    "gn:longitude":24.2299,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Salmentaka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199743 (Mantta-Vilppula), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12866454: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12866454"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022387,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Salmentaka",
     "wof:parent_id":907199743,
     "wof:placetype":"locality",

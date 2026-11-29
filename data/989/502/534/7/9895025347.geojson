@@ -9,6 +9,19 @@
     "geom:bbox":"28.23636,62.52773,28.23636,62.52773",
     "geom:latitude":62.52773,
     "geom:longitude":28.23636,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"114",
+    "gn:asciiname":"Kapylahti",
+    "gn:country_code":"FI",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13177726,
+    "gn:latitude":62.52773,
+    "gn:longitude":28.23636,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"K\u00e4pylahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198899 (Leppavirta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13177726: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13177726"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025347,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00e4pylahti",
     "wof:parent_id":907198899,
     "wof:placetype":"locality",

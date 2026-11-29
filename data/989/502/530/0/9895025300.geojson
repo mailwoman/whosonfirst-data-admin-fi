@@ -9,6 +9,19 @@
     "geom:bbox":"27.58476,62.72331,27.58476,62.72331",
     "geom:latitude":62.72331,
     "geom:longitude":27.58476,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Heinaaho",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13175975,
+    "gn:latitude":62.72331,
+    "gn:longitude":27.58476,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Hein\u00e4aho",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13175975: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13175975"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025300,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hein\u00e4aho",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

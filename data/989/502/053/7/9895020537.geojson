@@ -9,6 +9,19 @@
     "geom:bbox":"23.25427,60.91877,23.25427,60.91877",
     "geom:latitude":60.91877,
     "geom:longitude":23.25427,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"053",
+    "gn:asciiname":"Jaukkarinkulma",
+    "gn:country_code":"FI",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12735913,
+    "gn:latitude":60.91877,
+    "gn:longitude":23.25427,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Jaukkarinkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198829 (Humppila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12735913: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12735913"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020537,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jaukkarinkulma",
     "wof:parent_id":907198829,
     "wof:placetype":"locality",

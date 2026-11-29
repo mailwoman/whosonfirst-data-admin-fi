@@ -9,6 +9,19 @@
     "geom:bbox":"28.01576,63.15036,28.01576,63.15036",
     "geom:latitude":63.15036,
     "geom:longitude":28.01576,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Suorakyla",
+    "gn:country_code":"FI",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13170638,
+    "gn:latitude":63.15036,
+    "gn:longitude":28.01576,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Suorakyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13170638: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13170638"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025162,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Suorakyl\u00e4",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.53554,63.80342,26.53554,63.80342",
     "geom:latitude":63.80342,
     "geom:longitude":26.53554,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Tyrsava",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13260400,
+    "gn:latitude":63.80342,
+    "gn:longitude":26.53554,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Tyrs\u00e4v\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199481 (Kiuruvesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13260400: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13260400"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026762,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tyrs\u00e4v\u00e4",
     "wof:parent_id":907199481,
     "wof:placetype":"locality",

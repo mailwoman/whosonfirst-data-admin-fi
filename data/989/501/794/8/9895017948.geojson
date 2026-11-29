@@ -9,6 +9,18 @@
     "geom:bbox":"21.96441,61.30102,21.96441,61.30102",
     "geom:latitude":61.30102,
     "geom:longitude":21.96441,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Uotinmaki",
+    "gn:country_code":"FI",
+    "gn:dem":23,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12569141,
+    "gn:latitude":61.30102,
+    "gn:longitude":21.96441,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Uotinm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198705 (Nakkila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12569141: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12569141"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017948,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Uotinm\u00e4ki",
     "wof:parent_id":907198705,
     "wof:placetype":"locality",

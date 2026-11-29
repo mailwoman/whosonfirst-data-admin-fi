@@ -9,6 +9,19 @@
     "geom:bbox":"21.34008,63.19776,21.34008,63.19776",
     "geom:latitude":63.19776,
     "geom:longitude":21.34008,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"152",
+    "gn:asciiname":"Munkang",
+    "gn:country_code":"FI",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13046301,
+    "gn:latitude":63.19776,
+    "gn:longitude":21.34008,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Munk\u00e4ng",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198985 (Mustasaari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13046301: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13046301"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024199,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Munk\u00e4ng",
     "wof:parent_id":907198985,
     "wof:placetype":"locality",

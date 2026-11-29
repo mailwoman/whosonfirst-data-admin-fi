@@ -9,6 +9,19 @@
     "geom:bbox":"24.23158,64.1829,24.23158,64.1829",
     "geom:latitude":64.1829,
     "geom:longitude":24.23158,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Suutarinmaki",
+    "gn:country_code":"FI",
+    "gn:dem":45,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13183532,
+    "gn:latitude":64.1829,
+    "gn:longitude":24.23158,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Suutarinm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199429 (Alavieska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13183532: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13183532"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025413,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Suutarinm\u00e4ki",
     "wof:parent_id":907199429,
     "wof:placetype":"locality",

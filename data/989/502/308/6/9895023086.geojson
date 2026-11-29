@@ -9,6 +9,19 @@
     "geom:bbox":"27.65393,62.35146,27.65393,62.35146",
     "geom:latitude":62.35146,
     "geom:longitude":27.65393,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Haapa-aho",
+    "gn:country_code":"FI",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12914709,
+    "gn:latitude":62.35146,
+    "gn:longitude":27.65393,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Haapa-aho",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199013 (Pieksamaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12914709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12914709"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023086,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Haapa-aho",
     "wof:parent_id":907199013,
     "wof:placetype":"locality",

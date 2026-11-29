@@ -9,6 +9,19 @@
     "geom:bbox":"28.311,63.61655,28.311,63.61655",
     "geom:latitude":63.61655,
     "geom:longitude":28.311,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Sammakkola",
+    "gn:country_code":"FI",
+    "gn:dem":191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":637863,
+    "gn:latitude":63.61655,
+    "gn:longitude":28.311,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"Sammakkola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199323 (Rautavaara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 637863: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/637863"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016691,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sammakkola",
     "wof:parent_id":907199323,
     "wof:placetype":"locality",

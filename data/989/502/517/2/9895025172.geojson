@@ -9,6 +9,19 @@
     "geom:bbox":"28.12992,63.13484,28.12992,63.13484",
     "geom:latitude":63.13484,
     "geom:longitude":28.12992,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Sahinpuro",
+    "gn:country_code":"FI",
+    "gn:dem":155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13170977,
+    "gn:latitude":63.13484,
+    "gn:longitude":28.12992,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Sahinpuro",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13170977: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13170977"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025172,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sahinpuro",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

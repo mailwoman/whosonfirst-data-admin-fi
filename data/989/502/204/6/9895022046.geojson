@@ -9,6 +9,19 @@
     "geom:bbox":"21.80212,61.83351,21.80212,61.83351",
     "geom:latitude":61.83351,
     "geom:longitude":21.80212,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Salonkulma",
+    "gn:country_code":"FI",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12851079,
+    "gn:latitude":61.83351,
+    "gn:longitude":21.80212,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Salonkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198809 (Siikainen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12851079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12851079"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022046,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Salonkulma",
     "wof:parent_id":907198809,
     "wof:placetype":"locality",

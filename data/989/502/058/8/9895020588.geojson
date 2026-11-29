@@ -9,6 +9,19 @@
     "geom:bbox":"30.51617,62.30947,30.51617,62.30947",
     "geom:latitude":62.30947,
     "geom:longitude":30.51617,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"124",
+    "gn:asciiname":"Ruhka",
+    "gn:country_code":"FI",
+    "gn:dem":113,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12738760,
+    "gn:latitude":62.30947,
+    "gn:longitude":30.51617,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Ruhka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199417 (Tohmajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12738760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12738760"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020588,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ruhka",
     "wof:parent_id":907199417,
     "wof:placetype":"locality",

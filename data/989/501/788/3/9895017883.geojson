@@ -9,6 +9,18 @@
     "geom:bbox":"22.63201,61.4732,22.63201,61.4732",
     "geom:latitude":61.4732,
     "geom:longitude":22.63201,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Myontee",
+    "gn:country_code":"FI",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12568122,
+    "gn:latitude":61.4732,
+    "gn:longitude":22.63201,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"My\u00f6ntee",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199751 (Sastamala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12568122: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12568122"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017883,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"My\u00f6ntee",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.57683,63.19015,26.57683,63.19015",
     "geom:latitude":63.19015,
     "geom:longitude":26.57683,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Jauhokyla",
+    "gn:country_code":"FI",
+    "gn:dem":113,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":655802,
+    "gn:latitude":63.19015,
+    "gn:longitude":26.57683,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Jauhokyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199287 (Pielavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 655802: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/655802"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017172,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jauhokyl\u00e4",
     "wof:parent_id":907199287,
     "wof:placetype":"locality",

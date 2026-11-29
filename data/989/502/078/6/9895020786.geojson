@@ -9,6 +9,19 @@
     "geom:bbox":"30.03822,61.9718,30.03822,61.9718",
     "geom:latitude":61.9718,
     "geom:longitude":30.03822,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"124",
+    "gn:asciiname":"Pohjukka",
+    "gn:country_code":"FI",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12746025,
+    "gn:latitude":61.9718,
+    "gn:longitude":30.03822,
+    "gn:modification_date":"2024-02-11",
+    "gn:name":"Pohjukka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198727 (Kitee), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12746025: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12746025"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020786,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pohjukka",
     "wof:parent_id":907198727,
     "wof:placetype":"locality",

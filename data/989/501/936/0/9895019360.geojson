@@ -9,6 +9,19 @@
     "geom:bbox":"24.56932,60.41106,24.56932,60.41106",
     "geom:latitude":60.41106,
     "geom:longitude":24.56932,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Gasterby",
+    "gn:country_code":"FI",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12668562,
+    "gn:latitude":60.41106,
+    "gn:longitude":24.56932,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"G\u00e4sterby",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198595 (Vihti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12668562: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12668562"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019360,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"G\u00e4sterby",
     "wof:parent_id":907198595,
     "wof:placetype":"locality",

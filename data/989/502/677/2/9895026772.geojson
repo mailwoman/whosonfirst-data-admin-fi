@@ -9,6 +9,19 @@
     "geom:bbox":"27.66739,65.63927,27.66739,65.63927",
     "geom:latitude":65.63927,
     "geom:longitude":27.66739,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Varpupera",
+    "gn:country_code":"FI",
+    "gn:dem":234,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13313598,
+    "gn:latitude":65.63927,
+    "gn:longitude":27.66739,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Varpuper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199499 (Pudasjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13313598: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13313598"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026772,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Varpuper\u00e4",
     "wof:parent_id":907199499,
     "wof:placetype":"locality",

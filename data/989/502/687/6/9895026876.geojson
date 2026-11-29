@@ -9,6 +9,19 @@
     "geom:bbox":"25.56591,64.81412,25.56591,64.81412",
     "geom:latitude":64.81412,
     "geom:longitude":25.56591,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Kiviojanvarsi",
+    "gn:country_code":"FI",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13327922,
+    "gn:latitude":64.81412,
+    "gn:longitude":25.56591,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Kiviojanvarsi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199615 (Tyrnava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13327922: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13327922"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026876,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kiviojanvarsi",
     "wof:parent_id":907199615,
     "wof:placetype":"locality",

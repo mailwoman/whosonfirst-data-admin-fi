@@ -9,6 +9,18 @@
     "geom:bbox":"24.61139,60.67461,24.61139,60.67461",
     "geom:latitude":60.67461,
     "geom:longitude":24.61139,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Hirvijarvi",
+    "gn:country_code":"FI",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12579568,
+    "gn:latitude":60.67461,
+    "gn:longitude":24.61139,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Hirvij\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198573 (Loppi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12579568: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12579568"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018123,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hirvij\u00e4rvi",
     "wof:parent_id":907198573,
     "wof:placetype":"locality",

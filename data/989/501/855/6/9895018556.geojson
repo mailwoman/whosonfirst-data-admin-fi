@@ -9,6 +9,18 @@
     "geom:bbox":"22.62012,61.18034,22.62012,61.18034",
     "geom:latitude":61.18034,
     "geom:longitude":22.62012,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Alhonkulma",
+    "gn:country_code":"FI",
+    "gn:dem":60,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12595203,
+    "gn:latitude":61.18034,
+    "gn:longitude":22.62012,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Alhonkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198933 (Huittinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12595203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12595203"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018556,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Alhonkulma",
     "wof:parent_id":907198933,
     "wof:placetype":"locality",

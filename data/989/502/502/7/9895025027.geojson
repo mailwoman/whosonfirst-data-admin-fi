@@ -9,6 +9,19 @@
     "geom:bbox":"27.79952,63.29154,27.79952,63.29154",
     "geom:latitude":63.29154,
     "geom:longitude":27.79952,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Maaselka",
+    "gn:country_code":"FI",
+    "gn:dem":194,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13166919,
+    "gn:latitude":63.29154,
+    "gn:longitude":27.79952,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Maaselk\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199373 (Lapinlahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13166919: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13166919"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025027,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Maaselk\u00e4",
     "wof:parent_id":907199373,
     "wof:placetype":"locality",

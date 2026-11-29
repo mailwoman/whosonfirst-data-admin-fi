@@ -9,6 +9,19 @@
     "geom:bbox":"29.03067,63.49183,29.03067,63.49183",
     "geom:latitude":63.49183,
     "geom:longitude":29.03067,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Vilppola",
+    "gn:country_code":"FI",
+    "gn:dem":133,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13205079,
+    "gn:latitude":63.49183,
+    "gn:longitude":29.03067,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Vilppola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199409 (Nurmes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13205079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13205079"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025713,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vilppola",
     "wof:parent_id":907199409,
     "wof:placetype":"locality",

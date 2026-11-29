@@ -9,6 +9,19 @@
     "geom:bbox":"23.94881,61.22623,23.94881,61.22623",
     "geom:latitude":61.22623,
     "geom:longitude":23.94881,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"063",
+    "gn:asciiname":"Lantonen",
+    "gn:country_code":"FI",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12822891,
+    "gn:latitude":61.22623,
+    "gn:longitude":23.94881,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Lantonen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199063 (Valkeakoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12822891: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12822891"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021522,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lantonen",
     "wof:parent_id":907199063,
     "wof:placetype":"locality",

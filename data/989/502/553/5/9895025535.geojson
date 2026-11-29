@@ -9,6 +9,19 @@
     "geom:bbox":"22.78912,63.74938,22.78912,63.74938",
     "geom:latitude":63.74938,
     "geom:longitude":22.78912,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Fagerudd",
+    "gn:country_code":"FI",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13189811,
+    "gn:latitude":63.74938,
+    "gn:longitude":22.78912,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Fagerudd",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199167 (Luoto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13189811: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13189811"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025535,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Fagerudd",
     "wof:parent_id":907199167,
     "wof:placetype":"locality",

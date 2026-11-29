@@ -9,6 +9,19 @@
     "geom:bbox":"23.2492,61.57261,23.2492,61.57261",
     "geom:latitude":61.57261,
     "geom:longitude":23.2492,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Ruskee",
+    "gn:country_code":"FI",
+    "gn:dem":58,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12897456,
+    "gn:latitude":61.57261,
+    "gn:longitude":23.2492,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Ruskee",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199131 (Hameenkyro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12897456: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12897456"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022935,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ruskee",
     "wof:parent_id":907199131,
     "wof:placetype":"locality",

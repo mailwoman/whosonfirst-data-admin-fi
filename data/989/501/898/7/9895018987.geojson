@@ -9,6 +9,19 @@
     "geom:bbox":"26.16086,60.56934,26.16086,60.56934",
     "geom:latitude":60.56934,
     "geom:longitude":26.16086,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"016",
+    "gn:asciiname":"Kvarnbacken",
+    "gn:country_code":"FI",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12633418,
+    "gn:latitude":60.56934,
+    "gn:longitude":26.16086,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Kvarnbacken",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198469 (Loviisa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12633418: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12633418"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018987,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kvarnbacken",
     "wof:parent_id":907198469,
     "wof:placetype":"locality",

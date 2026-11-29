@@ -9,6 +9,19 @@
     "geom:bbox":"27.52911,63.81371,27.52911,63.81371",
     "geom:latitude":63.81371,
     "geom:longitude":27.52911,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Kumpumaki",
+    "gn:country_code":"FI",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13245280,
+    "gn:latitude":63.81371,
+    "gn:longitude":27.52911,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Kumpum\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199331 (Sonkajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13245280: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13245280"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026540,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kumpum\u00e4ki",
     "wof:parent_id":907199331,
     "wof:placetype":"locality",

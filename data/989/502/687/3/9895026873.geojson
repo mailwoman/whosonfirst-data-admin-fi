@@ -9,6 +9,19 @@
     "geom:bbox":"25.50273,64.78399,25.50273,64.78399",
     "geom:latitude":64.78399,
     "geom:longitude":25.50273,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Honkisuo",
+    "gn:country_code":"FI",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13327875,
+    "gn:latitude":64.78399,
+    "gn:longitude":25.50273,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Honkisuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199635 (Liminka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13327875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13327875"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026873,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Honkisuo",
     "wof:parent_id":907199635,
     "wof:placetype":"locality",

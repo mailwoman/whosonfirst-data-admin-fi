@@ -9,6 +9,19 @@
     "geom:bbox":"27.16972,60.66078,27.16972,60.66078",
     "geom:latitude":60.66078,
     "geom:longitude":27.16972,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"082",
+    "gn:asciiname":"Pakkalanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12704692,
+    "gn:latitude":60.66078,
+    "gn:longitude":27.16972,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Pakkalanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199723 (Hamina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12704692: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12704692"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019938,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pakkalanm\u00e4ki",
     "wof:parent_id":907199723,
     "wof:placetype":"locality",

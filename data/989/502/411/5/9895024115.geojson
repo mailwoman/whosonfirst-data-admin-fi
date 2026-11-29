@@ -9,6 +9,19 @@
     "geom:bbox":"22.44556,63.40741,22.44556,63.40741",
     "geom:latitude":63.40741,
     "geom:longitude":22.44556,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Traskesbacken",
+    "gn:country_code":"FI",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13041269,
+    "gn:latitude":63.40741,
+    "gn:longitude":22.44556,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Tr\u00e4skesbacken",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199045 (Uusikaarlepyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13041269: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13041269"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024115,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tr\u00e4skesbacken",
     "wof:parent_id":907199045,
     "wof:placetype":"locality",

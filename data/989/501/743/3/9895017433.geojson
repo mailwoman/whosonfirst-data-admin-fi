@@ -9,6 +9,19 @@
     "geom:bbox":"22.78543,60.8935,22.78543,60.8935",
     "geom:latitude":60.8935,
     "geom:longitude":22.78543,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"025",
+    "gn:asciiname":"Luikinstonkulma",
+    "gn:country_code":"FI",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12225670,
+    "gn:latitude":60.8935,
+    "gn:longitude":22.78543,
+    "gn:modification_date":"2021-04-12",
+    "gn:name":"Luikinstonkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198963 (Loimaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12225670: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12225670"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017433,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Luikinstonkulma",
     "wof:parent_id":907198963,
     "wof:placetype":"locality",

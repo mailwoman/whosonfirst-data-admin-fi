@@ -9,6 +9,19 @@
     "geom:bbox":"29.15783,63.66223,29.15783,63.66223",
     "geom:latitude":63.66223,
     "geom:longitude":29.15783,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Heinapuro",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13202659,
+    "gn:latitude":63.66223,
+    "gn:longitude":29.15783,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Hein\u00e4puro",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199409 (Nurmes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13202659: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13202659"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025673,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hein\u00e4puro",
     "wof:parent_id":907199409,
     "wof:placetype":"locality",

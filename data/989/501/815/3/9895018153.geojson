@@ -9,6 +9,18 @@
     "geom:bbox":"25.02065,60.51478,25.02065,60.51478",
     "geom:latitude":60.51478,
     "geom:longitude":25.02065,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Vaasankulma",
+    "gn:country_code":"FI",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12580594,
+    "gn:latitude":60.51478,
+    "gn:longitude":25.02065,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Vaasankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198631 (Tuusula), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12580594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12580594"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018153,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vaasankulma",
     "wof:parent_id":907198631,
     "wof:placetype":"locality",

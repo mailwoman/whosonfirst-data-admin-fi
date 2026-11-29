@@ -9,6 +9,19 @@
     "geom:bbox":"24.37335,63.21176,24.37335,63.21176",
     "geom:latitude":63.21176,
     "geom:longitude":24.37335,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Koskela",
+    "gn:country_code":"FI",
+    "gn:dem":162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13069551,
+    "gn:latitude":63.21176,
+    "gn:longitude":24.37335,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Koskela",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199111 (Perho), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13069551: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13069551"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024472,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Koskela",
     "wof:parent_id":907199111,
     "wof:placetype":"locality",

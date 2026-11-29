@@ -9,6 +9,19 @@
     "geom:bbox":"28.02921,64.66622,28.02921,64.66622",
     "geom:latitude":64.66622,
     "geom:longitude":28.02921,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Paljakka",
+    "gn:country_code":"FI",
+    "gn:dem":278,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13338208,
+    "gn:latitude":64.66622,
+    "gn:longitude":28.02921,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Paljakka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199513 (Puolanka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13338208: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13338208"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027036,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Paljakka",
     "wof:parent_id":907199513,
     "wof:placetype":"locality",

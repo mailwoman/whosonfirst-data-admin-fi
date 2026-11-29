@@ -9,6 +9,19 @@
     "geom:bbox":"22.82018,63.01072,22.82018,63.01072",
     "geom:latitude":63.01072,
     "geom:longitude":22.82018,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Porolanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12942554,
+    "gn:latitude":63.01072,
+    "gn:longitude":22.82018,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Porolanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199241 (Lapua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12942554: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12942554"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023755,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Porolanm\u00e4ki",
     "wof:parent_id":907199241,
     "wof:placetype":"locality",

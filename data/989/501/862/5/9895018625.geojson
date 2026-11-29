@@ -9,6 +9,18 @@
     "geom:bbox":"22.00741,60.44976,22.00741,60.44976",
     "geom:latitude":60.44976,
     "geom:longitude":22.00741,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kaivola",
+    "gn:country_code":"FI",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12598425,
+    "gn:latitude":60.44976,
+    "gn:longitude":22.00741,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Kaivola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198913 (Naantali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12598425: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12598425"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018625,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kaivola",
     "wof:parent_id":907198913,
     "wof:placetype":"locality",

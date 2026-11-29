@@ -9,6 +9,19 @@
     "geom:bbox":"24.01787,67.35768,24.01787,67.35768",
     "geom:latitude":67.35768,
     "geom:longitude":24.01787,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"196",
+    "gn:asciiname":"Teurajaervi",
+    "gn:country_code":"FI",
+    "gn:dem":191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":634573,
+    "gn:latitude":67.35768,
+    "gn:longitude":24.01787,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Teuraj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199583 (Kolari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 634573: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/634573"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016595,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Teuraj\u00e4rvi",
     "wof:parent_id":907199583,
     "wof:placetype":"locality",

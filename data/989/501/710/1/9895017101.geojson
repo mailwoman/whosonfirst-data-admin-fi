@@ -9,6 +9,19 @@
     "geom:bbox":"28.07793,65.01798,28.07793,65.01798",
     "geom:latitude":65.01798,
     "geom:longitude":28.07793,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Kempasvaara",
+    "gn:country_code":"FI",
+    "gn:dem":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":653254,
+    "gn:latitude":65.01798,
+    "gn:longitude":28.07793,
+    "gn:modification_date":"2025-06-12",
+    "gn:name":"Kempasvaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199513 (Puolanka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 653254: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/653254"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017101,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kempasvaara",
     "wof:parent_id":907199513,
     "wof:placetype":"locality",

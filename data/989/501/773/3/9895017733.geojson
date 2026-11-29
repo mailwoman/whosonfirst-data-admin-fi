@@ -9,6 +9,18 @@
     "geom:bbox":"23.23318,60.38396,23.23318,60.38396",
     "geom:latitude":60.38396,
     "geom:longitude":23.23318,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Lakianummi",
+    "gn:country_code":"FI",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12364294,
+    "gn:latitude":60.38396,
+    "gn:longitude":23.23318,
+    "gn:modification_date":"2022-01-20",
+    "gn:name":"Lakianummi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198943 (Salo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12364294: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12364294"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017733,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lakianummi",
     "wof:parent_id":907198943,
     "wof:placetype":"locality",

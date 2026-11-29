@@ -9,6 +9,19 @@
     "geom:bbox":"24.89058,60.74497,24.89058,60.74497",
     "geom:latitude":60.74497,
     "geom:longitude":24.89058,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"052",
+    "gn:asciiname":"Kekomaki",
+    "gn:country_code":"FI",
+    "gn:dem":108,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12667257,
+    "gn:latitude":60.74497,
+    "gn:longitude":24.89058,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Kekom\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198561 (Hausjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12667257: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12667257"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019318,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kekom\u00e4ki",
     "wof:parent_id":907198561,
     "wof:placetype":"locality",

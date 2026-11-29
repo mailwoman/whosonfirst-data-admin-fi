@@ -9,6 +9,19 @@
     "geom:bbox":"21.83093,60.57282,21.83093,60.57282",
     "geom:latitude":60.57282,
     "geom:longitude":21.83093,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Louhisaari",
+    "gn:country_code":"FI",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":647615,
+    "gn:latitude":60.57282,
+    "gn:longitude":21.83093,
+    "gn:modification_date":"2023-12-11",
+    "gn:name":"Louhisaari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198919 (Masku), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 647615: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/647615"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016946,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Louhisaari",
     "wof:parent_id":907198919,
     "wof:placetype":"locality",

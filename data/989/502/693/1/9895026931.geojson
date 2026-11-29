@@ -9,6 +9,19 @@
     "geom:bbox":"28.13747,64.11645,28.13747,64.11645",
     "geom:latitude":64.11645,
     "geom:longitude":28.13747,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Maattalanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":182,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13331475,
+    "gn:latitude":64.11645,
+    "gn:longitude":28.13747,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"M\u00e4\u00e4tt\u00e4l\u00e4nm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199319 (Sotkamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13331475: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13331475"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026931,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00e4\u00e4tt\u00e4l\u00e4nm\u00e4ki",
     "wof:parent_id":907199319,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"23.00357,60.42661,23.00357,60.42661",
     "geom:latitude":60.42661,
     "geom:longitude":23.00357,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Ammakko",
+    "gn:country_code":"FI",
+    "gn:dem":31,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12363781,
+    "gn:latitude":60.42661,
+    "gn:longitude":23.00357,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Ammakko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198943 (Salo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12363781: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12363781"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017706,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ammakko",
     "wof:parent_id":907198943,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.28179,61.47344,29.28179,61.47344",
     "geom:latitude":61.47344,
     "geom:longitude":29.28179,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"093",
+    "gn:asciiname":"Hinkkasennotko",
+    "gn:country_code":"FI",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718133,
+    "gn:latitude":61.47344,
+    "gn:longitude":29.28179,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Hinkkasennotko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198805 (Rautjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718133: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718133"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020143,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hinkkasennotko",
     "wof:parent_id":907198805,
     "wof:placetype":"locality",

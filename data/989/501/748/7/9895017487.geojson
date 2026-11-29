@@ -9,6 +9,18 @@
     "geom:bbox":"22.70562,60.22125,22.70562,60.22125",
     "geom:latitude":60.22125,
     "geom:longitude":22.70562,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mattbole",
+    "gn:country_code":"FI",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12298550,
+    "gn:latitude":60.22125,
+    "gn:longitude":22.70562,
+    "gn:modification_date":"2022-01-20",
+    "gn:name":"Mattb\u00f6le",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199735 (Kemionsaari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12298550: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12298550"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017487,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mattb\u00f6le",
     "wof:parent_id":907199735,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.92623,63.57943,23.92623,63.57943",
     "geom:latitude":63.57943,
     "geom:longitude":23.92623,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Kaensaekoski",
+    "gn:country_code":"FI",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":654303,
+    "gn:latitude":63.57943,
+    "gn:longitude":23.92623,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"K\u00e4ns\u00e4koski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199305 (Kaustinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 654303: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/654303"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017129,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00e4ns\u00e4koski",
     "wof:parent_id":907199305,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.13323,60.29845,23.13323,60.29845",
     "geom:latitude":60.29845,
     "geom:longitude":23.13323,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"022",
+    "gn:asciiname":"Pohjankartano",
+    "gn:country_code":"FI",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":641221,
+    "gn:latitude":60.29845,
+    "gn:longitude":23.13323,
+    "gn:modification_date":"2023-10-06",
+    "gn:name":"Pohjankartano",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198943 (Salo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 641221: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/641221"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016775,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pohjankartano",
     "wof:parent_id":907198943,
     "wof:placetype":"locality",

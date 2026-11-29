@@ -9,6 +9,19 @@
     "geom:bbox":"22.97403,63.7035,22.97403,63.7035",
     "geom:latitude":63.7035,
     "geom:longitude":22.97403,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Krogers",
+    "gn:country_code":"FI",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13189863,
+    "gn:latitude":63.7035,
+    "gn:longitude":22.97403,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Kr\u00f6gers",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199669 (Kruunupyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13189863: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13189863"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025538,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kr\u00f6gers",
     "wof:parent_id":907199669,
     "wof:placetype":"locality",

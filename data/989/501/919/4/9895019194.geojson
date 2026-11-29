@@ -9,6 +9,19 @@
     "geom:bbox":"22.38245,60.04151,22.38245,60.04151",
     "geom:latitude":60.04151,
     "geom:longitude":22.38245,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"021",
+    "gn:asciiname":"Ekhamn",
+    "gn:country_code":"FI",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12658870,
+    "gn:latitude":60.04151,
+    "gn:longitude":22.38245,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Ekhamn",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199735 (Kemionsaari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12658870: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12658870"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019194,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ekhamn",
     "wof:parent_id":907199735,
     "wof:placetype":"locality",

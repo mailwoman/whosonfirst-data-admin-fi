@@ -9,6 +9,18 @@
     "geom:bbox":"22.5037,60.43652,22.5037,60.43652",
     "geom:latitude":60.43652,
     "geom:longitude":22.5037,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kirismaki",
+    "gn:country_code":"FI",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12596686,
+    "gn:latitude":60.43652,
+    "gn:longitude":22.5037,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Kirism\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198993 (Kaarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12596686: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12596686"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018601,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kirism\u00e4ki",
     "wof:parent_id":907198993,
     "wof:placetype":"locality",

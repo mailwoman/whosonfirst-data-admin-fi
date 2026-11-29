@@ -9,6 +9,19 @@
     "geom:bbox":"27.06759,63.01195,27.06759,63.01195",
     "geom:latitude":63.01195,
     "geom:longitude":27.06759,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"115",
+    "gn:asciiname":"Etelaniemi",
+    "gn:country_code":"FI",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13168215,
+    "gn:latitude":63.01195,
+    "gn:longitude":27.06759,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Etel\u00e4niemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199369 (Tervo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13168215: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13168215"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025074,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Etel\u00e4niemi",
     "wof:parent_id":907199369,
     "wof:placetype":"locality",

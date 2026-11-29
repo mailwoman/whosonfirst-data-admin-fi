@@ -9,6 +9,19 @@
     "geom:bbox":"30.22345,63.90815,30.22345,63.90815",
     "geom:latitude":63.90815,
     "geom:longitude":30.22345,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Riihivaara",
+    "gn:country_code":"FI",
+    "gn:dem":254,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":639394,
+    "gn:latitude":63.90815,
+    "gn:longitude":30.22345,
+    "gn:modification_date":"2024-05-15",
+    "gn:name":"Riihivaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199507 (Kuhmo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 639394: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/639394"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016724,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Riihivaara",
     "wof:parent_id":907199507,
     "wof:placetype":"locality",

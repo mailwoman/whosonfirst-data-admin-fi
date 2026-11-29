@@ -9,6 +9,19 @@
     "geom:bbox":"23.96434,63.42514,23.96434,63.42514",
     "geom:latitude":63.42514,
     "geom:longitude":23.96434,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Hyvaeluoma",
+    "gn:country_code":"FI",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":656931,
+    "gn:latitude":63.42514,
+    "gn:longitude":23.96434,
+    "gn:modification_date":"2024-07-10",
+    "gn:name":"Hyv\u00e4luoma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199293 (Veteli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 656931: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/656931"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017193,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hyv\u00e4luoma",
     "wof:parent_id":907199293,
     "wof:placetype":"locality",

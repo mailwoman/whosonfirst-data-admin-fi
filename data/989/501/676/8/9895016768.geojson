@@ -9,6 +9,19 @@
     "geom:bbox":"24.25691,63.15859,24.25691,63.15859",
     "geom:latitude":63.15859,
     "geom:longitude":24.25691,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Poranen",
+    "gn:country_code":"FI",
+    "gn:dem":188,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":641006,
+    "gn:latitude":63.15859,
+    "gn:longitude":24.25691,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Poranen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199111 (Perho), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 641006: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/641006"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016768,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Poranen",
     "wof:parent_id":907199111,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"29.7795,67.5727,29.7795,67.5727",
     "geom:latitude":67.5727,
     "geom:longitude":29.7795,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Tuntsa",
+    "gn:country_code":"FI",
+    "gn:dem":319,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":828753,
+    "gn:latitude":67.5727,
+    "gn:longitude":29.7795,
+    "gn:modification_date":"2024-04-20",
+    "gn:name":"Tuntsa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199555 (Salla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 828753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/828753"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017306,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tuntsa",
     "wof:parent_id":907199555,
     "wof:placetype":"locality",

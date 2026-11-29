@@ -9,6 +9,19 @@
     "geom:bbox":"24.19641,63.48354,24.19641,63.48354",
     "geom:latitude":63.48354,
     "geom:longitude":24.19641,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Tiilisaari",
+    "gn:country_code":"FI",
+    "gn:dem":128,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12942156,
+    "gn:latitude":63.48354,
+    "gn:longitude":24.19641,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Tiilisaari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199301 (Halsua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12942156: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12942156"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023739,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tiilisaari",
     "wof:parent_id":907199301,
     "wof:placetype":"locality",

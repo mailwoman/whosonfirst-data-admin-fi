@@ -9,6 +9,19 @@
     "geom:bbox":"22.76622,60.64187,22.76622,60.64187",
     "geom:latitude":60.64187,
     "geom:longitude":22.76622,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"025",
+    "gn:asciiname":"Naerppi",
+    "gn:country_code":"FI",
+    "gn:dem":54,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":645077,
+    "gn:latitude":60.64187,
+    "gn:longitude":22.76622,
+    "gn:modification_date":"2023-09-06",
+    "gn:name":"N\u00e4rppi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198921 (Poytya), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 645077: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/645077"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016861,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"N\u00e4rppi",
     "wof:parent_id":907198921,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.91514,63.57965,23.91514,63.57965",
     "geom:latitude":63.57965,
     "geom:longitude":23.91514,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Alipaa",
+    "gn:country_code":"FI",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13198080,
+    "gn:latitude":63.57965,
+    "gn:longitude":23.91514,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Alip\u00e4\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199305 (Kaustinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13198080: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13198080"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025612,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Alip\u00e4\u00e4",
     "wof:parent_id":907199305,
     "wof:placetype":"locality",

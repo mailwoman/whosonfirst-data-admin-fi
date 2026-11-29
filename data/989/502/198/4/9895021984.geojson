@@ -9,6 +9,19 @@
     "geom:bbox":"21.71928,62.0921,21.71928,62.0921",
     "geom:latitude":62.0921,
     "geom:longitude":21.71928,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"141",
+    "gn:asciiname":"Siiroo",
+    "gn:country_code":"FI",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12846953,
+    "gn:latitude":62.0921,
+    "gn:longitude":21.71928,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Siiroo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198871 (Isojoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12846953: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12846953"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021984,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Siiroo",
     "wof:parent_id":907198871,
     "wof:placetype":"locality",

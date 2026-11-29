@@ -9,6 +9,19 @@
     "geom:bbox":"24.53389,61.70822,24.53389,61.70822",
     "geom:latitude":61.70822,
     "geom:longitude":24.53389,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Karttimi",
+    "gn:country_code":"FI",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12876990,
+    "gn:latitude":61.70822,
+    "gn:longitude":24.53389,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Karttimi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199393 (Orivesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12876990: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12876990"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022533,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Karttimi",
     "wof:parent_id":907199393,
     "wof:placetype":"locality",

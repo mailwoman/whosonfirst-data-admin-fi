@@ -9,6 +9,19 @@
     "geom:bbox":"23.07739,63.39043,23.07739,63.39043",
     "geom:latitude":63.39043,
     "geom:longitude":23.07739,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Langgravsbacka",
+    "gn:country_code":"FI",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12937961,
+    "gn:latitude":63.39043,
+    "gn:longitude":23.07739,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"L\u00e5nggr\u00e4vsbacka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199161 (Pedersoren kunta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12937961: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12937961"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023639,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"L\u00e5nggr\u00e4vsbacka",
     "wof:parent_id":907199161,
     "wof:placetype":"locality",
