@@ -9,6 +9,19 @@
     "geom:bbox":"27.55792,60.63868,27.55792,60.63868",
     "geom:latitude":60.63868,
     "geom:longitude":27.55792,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"082",
+    "gn:asciiname":"Yla-Sakajarvi",
+    "gn:country_code":"FI",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12706894,
+    "gn:latitude":60.63868,
+    "gn:longitude":27.55792,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Yl\u00e4-S\u00e4k\u00e4j\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198719 (Virolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12706894: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12706894"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019975,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Yl\u00e4-S\u00e4k\u00e4j\u00e4rvi",
     "wof:parent_id":907198719,
     "wof:placetype":"locality",

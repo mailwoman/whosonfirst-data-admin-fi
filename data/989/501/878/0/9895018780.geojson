@@ -9,6 +9,19 @@
     "geom:bbox":"22.42005,60.39843,22.42005,60.39843",
     "geom:latitude":60.39843,
     "geom:longitude":22.42005,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Munkee",
+    "gn:country_code":"FI",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12625726,
+    "gn:latitude":60.39843,
+    "gn:longitude":22.42005,
+    "gn:modification_date":"2023-11-01",
+    "gn:name":"Munkee",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198993 (Kaarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12625726: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12625726"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018780,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Munkee",
     "wof:parent_id":907198993,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.6554,60.30309,25.6554,60.30309",
     "geom:latitude":60.30309,
     "geom:longitude":25.6554,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Nase",
+    "gn:country_code":"FI",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12679598,
+    "gn:latitude":60.30309,
+    "gn:longitude":25.6554,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"N\u00e4se",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198525 (Porvoo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12679598: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12679598"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019651,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"N\u00e4se",
     "wof:parent_id":907198525,
     "wof:placetype":"locality",

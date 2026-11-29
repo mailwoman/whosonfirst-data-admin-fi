@@ -9,6 +9,19 @@
     "geom:bbox":"25.90277,64.84855,25.90277,64.84855",
     "geom:latitude":64.84855,
     "geom:longitude":25.90277,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Riihikyla",
+    "gn:country_code":"FI",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13328242,
+    "gn:latitude":64.84855,
+    "gn:longitude":25.90277,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Riihikyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199477 (Muhos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13328242: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13328242"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026892,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Riihikyl\u00e4",
     "wof:parent_id":907199477,
     "wof:placetype":"locality",

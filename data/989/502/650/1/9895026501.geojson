@@ -9,6 +9,19 @@
     "geom:bbox":"26.31568,63.77029,26.31568,63.77029",
     "geom:latitude":63.77029,
     "geom:longitude":26.31568,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Kokkosalo",
+    "gn:country_code":"FI",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13244013,
+    "gn:latitude":63.77029,
+    "gn:longitude":26.31568,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Kokkosalo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199481 (Kiuruvesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13244013: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13244013"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026501,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kokkosalo",
     "wof:parent_id":907199481,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.46348,60.93943,23.46348,60.93943",
     "geom:latitude":60.93943,
     "geom:longitude":23.46348,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"053",
+    "gn:asciiname":"Sironkulma",
+    "gn:country_code":"FI",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12735801,
+    "gn:latitude":60.93943,
+    "gn:longitude":23.46348,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Sironkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198829 (Humppila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12735801: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12735801"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020527,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sironkulma",
     "wof:parent_id":907198829,
     "wof:placetype":"locality",

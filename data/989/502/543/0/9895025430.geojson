@@ -9,6 +9,19 @@
     "geom:bbox":"24.36161,64.14277,24.36161,64.14277",
     "geom:latitude":64.14277,
     "geom:longitude":24.36161,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Veivaripera",
+    "gn:country_code":"FI",
+    "gn:dem":53,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13183820,
+    "gn:latitude":64.14277,
+    "gn:longitude":24.36161,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Veivariper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199429 (Alavieska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13183820: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13183820"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025430,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Veivariper\u00e4",
     "wof:parent_id":907199429,
     "wof:placetype":"locality",

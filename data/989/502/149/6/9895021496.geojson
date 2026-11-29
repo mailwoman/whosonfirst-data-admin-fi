@@ -9,6 +9,19 @@
     "geom:bbox":"23.62236,61.08186,23.62236,61.08186",
     "geom:latitude":61.08186,
     "geom:longitude":23.62236,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"063",
+    "gn:asciiname":"Pertunkulma",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12822222,
+    "gn:latitude":61.08186,
+    "gn:longitude":23.62236,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Pertunkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198841 (Urjala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12822222: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12822222"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021496,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pertunkulma",
     "wof:parent_id":907198841,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"22.75953,60.32445,22.75953,60.32445",
     "geom:latitude":60.32445,
     "geom:longitude":22.75953,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Pyrila",
+    "gn:country_code":"FI",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12363055,
+    "gn:latitude":60.32445,
+    "gn:longitude":22.75953,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Pyril\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198941 (Sauvo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12363055: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12363055"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017595,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pyril\u00e4",
     "wof:parent_id":907198941,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.48428,63.48583,29.48428,63.48583",
     "geom:latitude":63.48583,
     "geom:longitude":29.48428,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Pohjois-Holjakka",
+    "gn:country_code":"FI",
+    "gn:dem":149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13454440,
+    "gn:latitude":63.48583,
+    "gn:longitude":29.48428,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Pohjois-H\u00f6lj\u00e4kk\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199409 (Nurmes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13454440: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13454440"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027444,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pohjois-H\u00f6lj\u00e4kk\u00e4",
     "wof:parent_id":907199409,
     "wof:placetype":"locality",

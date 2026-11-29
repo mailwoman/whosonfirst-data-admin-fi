@@ -9,6 +9,19 @@
     "geom:bbox":"28.23098,63.3823,28.23098,63.3823",
     "geom:latitude":63.3823,
     "geom:longitude":28.23098,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Pirttipuro",
+    "gn:country_code":"FI",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":641406,
+    "gn:latitude":63.3823,
+    "gn:longitude":28.23098,
+    "gn:modification_date":"2025-01-10",
+    "gn:name":"Pirttipuro",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199323 (Rautavaara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 641406: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/641406"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016782,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pirttipuro",
     "wof:parent_id":907199323,
     "wof:placetype":"locality",

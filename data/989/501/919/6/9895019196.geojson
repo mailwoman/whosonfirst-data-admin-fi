@@ -9,6 +9,19 @@
     "geom:bbox":"22.49652,60.01091,22.49652,60.01091",
     "geom:latitude":60.01091,
     "geom:longitude":22.49652,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"021",
+    "gn:asciiname":"Byholmen",
+    "gn:country_code":"FI",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12658881,
+    "gn:latitude":60.01091,
+    "gn:longitude":22.49652,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Byholmen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199735 (Kemionsaari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12658881: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12658881"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019196,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Byholmen",
     "wof:parent_id":907199735,
     "wof:placetype":"locality",

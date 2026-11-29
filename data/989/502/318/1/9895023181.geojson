@@ -9,6 +9,19 @@
     "geom:bbox":"28.5133,62.25827,28.5133,62.25827",
     "geom:latitude":62.25827,
     "geom:longitude":28.5133,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"114",
+    "gn:asciiname":"Kitukallio",
+    "gn:country_code":"FI",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12917458,
+    "gn:latitude":62.25827,
+    "gn:longitude":28.5133,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Kitukallio",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199707 (Varkaus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12917458: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12917458"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023181,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kitukallio",
     "wof:parent_id":907199707,
     "wof:placetype":"locality",

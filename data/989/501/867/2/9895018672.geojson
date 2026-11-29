@@ -9,6 +9,18 @@
     "geom:bbox":"22.9333,60.94104,22.9333,60.94104",
     "geom:latitude":60.94104,
     "geom:longitude":22.9333,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Anninen",
+    "gn:country_code":"FI",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12600496,
+    "gn:latitude":60.94104,
+    "gn:longitude":22.9333,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Anninen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198963 (Loimaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12600496: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12600496"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018672,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Anninen",
     "wof:parent_id":907198963,
     "wof:placetype":"locality",

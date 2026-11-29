@@ -9,6 +9,19 @@
     "geom:bbox":"21.71667,61.47583,21.71667,61.47583",
     "geom:latitude":61.47583,
     "geom:longitude":21.71667,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Klasipruuki",
+    "gn:country_code":"FI",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12276971,
+    "gn:latitude":61.47583,
+    "gn:longitude":21.71667,
+    "gn:modification_date":"2021-08-22",
+    "gn:name":"Klasipruuki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199653 (Pori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12276971: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12276971"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017478,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Klasipruuki",
     "wof:parent_id":907199653,
     "wof:placetype":"locality",

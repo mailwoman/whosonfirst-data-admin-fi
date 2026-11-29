@@ -9,6 +9,19 @@
     "geom:bbox":"25.5404,60.54852,25.5404,60.54852",
     "geom:latitude":60.54852,
     "geom:longitude":25.5404,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Kylmaesuo",
+    "gn:country_code":"FI",
+    "gn:dem":42,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":649697,
+    "gn:latitude":60.54852,
+    "gn:longitude":25.5404,
+    "gn:modification_date":"2023-11-08",
+    "gn:name":"Kylm\u00e4suo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198543 (Askola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 649697: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/649697"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017007,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kylm\u00e4suo",
     "wof:parent_id":907198543,
     "wof:placetype":"locality",

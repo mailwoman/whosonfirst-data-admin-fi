@@ -9,6 +9,18 @@
     "geom:bbox":"22.65867,60.71615,22.65867,60.71615",
     "geom:latitude":60.71615,
     "geom:longitude":22.65867,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Ellinen",
+    "gn:country_code":"FI",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12582684,
+    "gn:latitude":60.71615,
+    "gn:longitude":22.65867,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Ellinen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198921 (Poytya), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12582684: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12582684"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018239,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ellinen",
     "wof:parent_id":907198921,
     "wof:placetype":"locality",

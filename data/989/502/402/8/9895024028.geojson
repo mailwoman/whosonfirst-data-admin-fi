@@ -9,6 +9,19 @@
     "geom:bbox":"23.55835,62.69892,23.55835,62.69892",
     "geom:latitude":62.69892,
     "geom:longitude":23.55835,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"144",
+    "gn:asciiname":"Rintalanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12951049,
+    "gn:latitude":62.69892,
+    "gn:longitude":23.55835,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Rintalanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199291 (Kuortane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12951049: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12951049"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024028,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rintalanm\u00e4ki",
     "wof:parent_id":907199291,
     "wof:placetype":"locality",

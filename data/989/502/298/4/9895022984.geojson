@@ -9,6 +9,19 @@
     "geom:bbox":"24.19014,61.73293,24.19014,61.73293",
     "geom:latitude":61.73293,
     "geom:longitude":24.19014,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Viteli",
+    "gn:country_code":"FI",
+    "gn:dem":184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12900159,
+    "gn:latitude":61.73293,
+    "gn:longitude":24.19014,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Viteli",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199393 (Orivesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12900159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12900159"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022984,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Viteli",
     "wof:parent_id":907199393,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.1231,64.33971,25.1231,64.33971",
     "geom:latitude":64.33971,
     "geom:longitude":25.1231,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"174",
+    "gn:asciiname":"Kauranurkka",
+    "gn:country_code":"FI",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13221129,
+    "gn:latitude":64.33971,
+    "gn:longitude":25.1231,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Kauranurkka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199449 (Raahe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13221129: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13221129"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026045,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kauranurkka",
     "wof:parent_id":907199449,
     "wof:placetype":"locality",

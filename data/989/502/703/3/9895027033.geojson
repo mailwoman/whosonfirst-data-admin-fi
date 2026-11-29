@@ -9,6 +9,19 @@
     "geom:bbox":"25.90414,65.14686,25.90414,65.14686",
     "geom:latitude":65.14686,
     "geom:longitude":25.90414,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Pitkaaho",
+    "gn:country_code":"FI",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13337693,
+    "gn:latitude":65.14686,
+    "gn:longitude":25.90414,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Pitk\u00e4aho",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199459 (Oulu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13337693: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13337693"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027033,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pitk\u00e4aho",
     "wof:parent_id":907199459,
     "wof:placetype":"locality",

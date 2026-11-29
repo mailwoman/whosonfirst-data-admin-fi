@@ -9,6 +9,19 @@
     "geom:bbox":"23.29212,63.76046,23.29212,63.76046",
     "geom:latitude":63.76046,
     "geom:longitude":23.29212,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"162",
+    "gn:asciiname":"Lillaivo",
+    "gn:country_code":"FI",
+    "gn:dem":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13185769,
+    "gn:latitude":63.76046,
+    "gn:longitude":23.29212,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Lill\u00e5ivo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199049 (Kokkola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13185769: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13185769"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025475,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lill\u00e5ivo",
     "wof:parent_id":907199049,
     "wof:placetype":"locality",

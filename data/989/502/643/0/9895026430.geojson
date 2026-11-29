@@ -9,6 +9,19 @@
     "geom:bbox":"26.49237,64.14875,26.49237,64.14875",
     "geom:latitude":64.14875,
     "geom:longitude":26.49237,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"175",
+    "gn:asciiname":"Perukka",
+    "gn:country_code":"FI",
+    "gn:dem":113,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13238203,
+    "gn:latitude":64.14875,
+    "gn:longitude":26.49237,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Perukka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199491 (Pyhanta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13238203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13238203"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026430,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Perukka",
     "wof:parent_id":907199491,
     "wof:placetype":"locality",

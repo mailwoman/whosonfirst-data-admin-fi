@@ -9,6 +9,19 @@
     "geom:bbox":"23.45827,60.81221,23.45827,60.81221",
     "geom:latitude":60.81221,
     "geom:longitude":23.45827,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"053",
+    "gn:asciiname":"Kirkonkulma",
+    "gn:country_code":"FI",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12735534,
+    "gn:latitude":60.81221,
+    "gn:longitude":23.45827,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Kirkonkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198951 (Jokioinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12735534: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12735534"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020506,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kirkonkulma",
     "wof:parent_id":907198951,
     "wof:placetype":"locality",

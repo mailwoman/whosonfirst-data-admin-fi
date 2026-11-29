@@ -9,6 +9,19 @@
     "geom:bbox":"23.25209,61.51146,23.25209,61.51146",
     "geom:latitude":61.51146,
     "geom:longitude":23.25209,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Meskankulma",
+    "gn:country_code":"FI",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12253602,
+    "gn:latitude":61.51146,
+    "gn:longitude":23.25209,
+    "gn:modification_date":"2021-07-06",
+    "gn:name":"Meskankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198999 (Nokia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12253602: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12253602"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017474,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Meskankulma",
     "wof:parent_id":907198999,
     "wof:placetype":"locality",

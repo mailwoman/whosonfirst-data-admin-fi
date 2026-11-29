@@ -9,6 +9,18 @@
     "geom:bbox":"23.94534,60.5536,23.94534,60.5536",
     "geom:latitude":60.5536,
     "geom:longitude":23.94534,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Heinaistenranta",
+    "gn:country_code":"FI",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12580340,
+    "gn:latitude":60.5536,
+    "gn:longitude":23.94534,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Hein\u00e4istenranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198655 (Lohja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12580340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12580340"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018146,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hein\u00e4istenranta",
     "wof:parent_id":907198655,
     "wof:placetype":"locality",

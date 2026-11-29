@@ -9,6 +9,19 @@
     "geom:bbox":"24.36581,64.33556,24.36581,64.33556",
     "geom:latitude":64.33556,
     "geom:longitude":24.36581,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Tahjanpera",
+    "gn:country_code":"FI",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13181094,
+    "gn:latitude":64.33556,
+    "gn:longitude":24.36581,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"T\u00e4hj\u00e4nper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199489 (Merijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13181094: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13181094"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025379,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"T\u00e4hj\u00e4nper\u00e4",
     "wof:parent_id":907199489,
     "wof:placetype":"locality",

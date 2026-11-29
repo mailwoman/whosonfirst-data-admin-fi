@@ -9,6 +9,19 @@
     "geom:bbox":"28.76604,62.98409,28.76604,62.98409",
     "geom:latitude":62.98409,
     "geom:longitude":28.76604,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Riihimaki",
+    "gn:country_code":"FI",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13210651,
+    "gn:latitude":62.98409,
+    "gn:longitude":28.76604,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Riihim\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199313 (Kaavi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13210651: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13210651"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025841,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Riihim\u00e4ki",
     "wof:parent_id":907199313,
     "wof:placetype":"locality",

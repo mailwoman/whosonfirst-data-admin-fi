@@ -9,6 +9,19 @@
     "geom:bbox":"22.79575,61.3168,22.79575,61.3168",
     "geom:latitude":61.3168,
     "geom:longitude":22.79575,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"068",
+    "gn:asciiname":"Hoipola",
+    "gn:country_code":"FI",
+    "gn:dem":54,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":657563,
+    "gn:latitude":61.3168,
+    "gn:longitude":22.79575,
+    "gn:modification_date":"2024-05-15",
+    "gn:name":"Hoipola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199751 (Sastamala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 657563: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/657563"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017214,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hoipola",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

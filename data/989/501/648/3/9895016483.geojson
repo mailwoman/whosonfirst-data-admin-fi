@@ -9,6 +9,19 @@
     "geom:bbox":"24.03333,63.61667,24.03333,63.61667",
     "geom:latitude":63.61667,
     "geom:longitude":24.03333,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"162",
+    "gn:asciiname":"Ylikylae",
+    "gn:country_code":"FI",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":630895,
+    "gn:latitude":63.61667,
+    "gn:longitude":24.03333,
+    "gn:modification_date":"2014-09-25",
+    "gn:name":"Ylikyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199049 (Kokkola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 630895: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/630895"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016483,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ylikyl\u00e4",
     "wof:parent_id":907199049,
     "wof:placetype":"locality",

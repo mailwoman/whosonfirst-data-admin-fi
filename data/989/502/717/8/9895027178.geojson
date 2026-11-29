@@ -9,6 +9,19 @@
     "geom:bbox":"25.76877,65.68291,25.76877,65.68291",
     "geom:latitude":65.68291,
     "geom:longitude":25.76877,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Harjula",
+    "gn:country_code":"FI",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13347224,
+    "gn:latitude":65.68291,
+    "gn:longitude":25.76877,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Harjula",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199699 (Ii), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13347224: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13347224"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027178,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Harjula",
     "wof:parent_id":907199699,
     "wof:placetype":"locality",

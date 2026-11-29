@@ -9,6 +9,19 @@
     "geom:bbox":"26.18359,61.04434,26.18359,61.04434",
     "geom:latitude":61.04434,
     "geom:longitude":26.18359,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Keikki",
+    "gn:country_code":"FI",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12840820,
+    "gn:latitude":61.04434,
+    "gn:longitude":26.18359,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Keikki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198619 (Iitti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12840820: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12840820"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021831,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Keikki",
     "wof:parent_id":907198619,
     "wof:placetype":"locality",

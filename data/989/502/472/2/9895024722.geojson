@@ -9,6 +9,19 @@
     "geom:bbox":"26.87045,63.38225,26.87045,63.38225",
     "geom:latitude":63.38225,
     "geom:longitude":26.87045,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Kukkaromaki",
+    "gn:country_code":"FI",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13083942,
+    "gn:latitude":63.38225,
+    "gn:longitude":26.87045,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Kukkarom\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199287 (Pielavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13083942: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13083942"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024722,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kukkarom\u00e4ki",
     "wof:parent_id":907199287,
     "wof:placetype":"locality",

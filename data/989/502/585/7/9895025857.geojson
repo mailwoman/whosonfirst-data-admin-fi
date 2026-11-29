@@ -9,6 +9,19 @@
     "geom:bbox":"29.00513,62.76077,29.00513,62.76077",
     "geom:latitude":62.76077,
     "geom:longitude":29.00513,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Riihikangas",
+    "gn:country_code":"FI",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13211745,
+    "gn:latitude":62.76077,
+    "gn:longitude":29.00513,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Riihikangas",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198859 (Outokumpu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13211745: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13211745"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025857,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Riihikangas",
     "wof:parent_id":907198859,
     "wof:placetype":"locality",

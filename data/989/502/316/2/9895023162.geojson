@@ -9,6 +9,19 @@
     "geom:bbox":"27.37816,62.14508,27.37816,62.14508",
     "geom:latitude":62.14508,
     "geom:longitude":27.37816,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Pussinpohja",
+    "gn:country_code":"FI",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12917172,
+    "gn:latitude":62.14508,
+    "gn:longitude":27.37816,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Pussinpohja",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199013 (Pieksamaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12917172: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12917172"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023162,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pussinpohja",
     "wof:parent_id":907199013,
     "wof:placetype":"locality",

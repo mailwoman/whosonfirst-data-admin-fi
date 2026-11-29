@@ -9,6 +9,19 @@
     "geom:bbox":"29.59423,66.12346,29.59423,66.12346",
     "geom:latitude":66.12346,
     "geom:longitude":29.59423,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"178",
+    "gn:asciiname":"Jyrkankoski",
+    "gn:country_code":"FI",
+    "gn:dem":249,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12799971,
+    "gn:latitude":66.12346,
+    "gn:longitude":29.59423,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Jyrk\u00e4nkoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199519 (Kuusamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12799971: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12799971"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021198,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jyrk\u00e4nkoski",
     "wof:parent_id":907199519,
     "wof:placetype":"locality",

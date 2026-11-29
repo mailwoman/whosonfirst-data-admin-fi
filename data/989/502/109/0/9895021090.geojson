@@ -9,6 +9,19 @@
     "geom:bbox":"29.67075,64.26651,29.67075,64.26651",
     "geom:latitude":64.26651,
     "geom:longitude":29.67075,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Salonsaari",
+    "gn:country_code":"FI",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12777706,
+    "gn:latitude":64.26651,
+    "gn:longitude":29.67075,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Salonsaari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199507 (Kuhmo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12777706: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12777706"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021090,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Salonsaari",
     "wof:parent_id":907199507,
     "wof:placetype":"locality",

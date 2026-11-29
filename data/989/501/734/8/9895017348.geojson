@@ -9,6 +9,19 @@
     "geom:bbox":"22.81056,60.28781,22.81056,60.28781",
     "geom:latitude":60.28781,
     "geom:longitude":22.81056,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Etelaemaeki",
+    "gn:country_code":"FI",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11874889,
+    "gn:latitude":60.28781,
+    "gn:longitude":22.81056,
+    "gn:modification_date":"2018-05-21",
+    "gn:name":"Etel\u00e4m\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198941 (Sauvo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11874889: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11874889"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017348,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Etel\u00e4m\u00e4ki",
     "wof:parent_id":907198941,
     "wof:placetype":"locality",

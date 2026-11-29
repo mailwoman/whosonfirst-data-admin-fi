@@ -9,6 +9,19 @@
     "geom:bbox":"24.69335,63.49476,24.69335,63.49476",
     "geom:latitude":63.49476,
     "geom:longitude":24.69335,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Tikka",
+    "gn:country_code":"FI",
+    "gn:dem":156,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13065591,
+    "gn:latitude":63.49476,
+    "gn:longitude":24.69335,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Tikka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199175 (Lestijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13065591: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13065591"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024433,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tikka",
     "wof:parent_id":907199175,
     "wof:placetype":"locality",

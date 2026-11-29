@@ -9,6 +9,19 @@
     "geom:bbox":"30.22553,62.9748,30.22553,62.9748",
     "geom:latitude":62.9748,
     "geom:longitude":30.22553,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Petro",
+    "gn:country_code":"FI",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12766626,
+    "gn:latitude":62.9748,
+    "gn:longitude":30.22553,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Petro",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199609 (Joensuu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12766626: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12766626"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020998,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Petro",
     "wof:parent_id":907199609,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.22811,63.15477,23.22811,63.15477",
     "geom:latitude":63.15477,
     "geom:longitude":23.22811,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Pahkakangas",
+    "gn:country_code":"FI",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12943694,
+    "gn:latitude":63.15477,
+    "gn:longitude":23.22811,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Pahkakangas",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199237 (Kauhava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12943694: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12943694"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023789,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pahkakangas",
     "wof:parent_id":907199237,
     "wof:placetype":"locality",

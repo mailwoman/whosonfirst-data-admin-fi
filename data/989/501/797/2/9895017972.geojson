@@ -9,6 +9,18 @@
     "geom:bbox":"22.0911,61.26503,22.0911,61.26503",
     "geom:latitude":61.26503,
     "geom:longitude":22.0911,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Praikanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12569431,
+    "gn:latitude":61.26503,
+    "gn:longitude":22.0911,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Pr\u00e4ik\u00e4nm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198915 (Eura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12569431: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12569431"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017972,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pr\u00e4ik\u00e4nm\u00e4ki",
     "wof:parent_id":907198915,
     "wof:placetype":"locality",

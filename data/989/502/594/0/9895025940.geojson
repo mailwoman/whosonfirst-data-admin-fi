@@ -9,6 +9,19 @@
     "geom:bbox":"24.84144,64.53993,24.84144,64.53993",
     "geom:latitude":64.53993,
     "geom:longitude":24.84144,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"174",
+    "gn:asciiname":"Moykkypera",
+    "gn:country_code":"FI",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13217769,
+    "gn:latitude":64.53993,
+    "gn:longitude":24.84144,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"M\u00f6ykkyper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199449 (Raahe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13217769: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13217769"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025940,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00f6ykkyper\u00e4",
     "wof:parent_id":907199449,
     "wof:placetype":"locality",

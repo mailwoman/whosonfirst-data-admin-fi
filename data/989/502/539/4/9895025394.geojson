@@ -9,6 +9,19 @@
     "geom:bbox":"24.47631,64.28136,24.47631,64.28136",
     "geom:latitude":64.28136,
     "geom:longitude":24.47631,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Keltamaa",
+    "gn:country_code":"FI",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13181358,
+    "gn:latitude":64.28136,
+    "gn:longitude":24.47631,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Keltamaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199489 (Merijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13181358: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13181358"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025394,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Keltamaa",
     "wof:parent_id":907199489,
     "wof:placetype":"locality",

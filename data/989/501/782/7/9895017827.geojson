@@ -9,6 +9,18 @@
     "geom:bbox":"25.01383,62.63817,25.01383,62.63817",
     "geom:latitude":62.63817,
     "geom:longitude":25.01383,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Vesipera",
+    "gn:country_code":"FI",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12563651,
+    "gn:latitude":62.63817,
+    "gn:longitude":25.01383,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Vesiper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199213 (Saarijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12563651: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12563651"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017827,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vesiper\u00e4",
     "wof:parent_id":907199213,
     "wof:placetype":"locality",

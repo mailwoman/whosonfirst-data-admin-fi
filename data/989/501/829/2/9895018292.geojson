@@ -9,6 +9,18 @@
     "geom:bbox":"22.51711,60.61844,22.51711,60.61844",
     "geom:latitude":60.61844,
     "geom:longitude":22.51711,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Jarvenoja",
+    "gn:country_code":"FI",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12583130,
+    "gn:latitude":60.61844,
+    "gn:longitude":22.51711,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"J\u00e4rvenoja",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199059 (Aura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12583130: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12583130"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018292,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"J\u00e4rvenoja",
     "wof:parent_id":907199059,
     "wof:placetype":"locality",

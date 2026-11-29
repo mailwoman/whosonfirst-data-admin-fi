@@ -9,6 +9,19 @@
     "geom:bbox":"23.77011,62.98599,23.77011,62.98599",
     "geom:latitude":62.98599,
     "geom:longitude":23.77011,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Reipakka",
+    "gn:country_code":"FI",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12947369,
+    "gn:latitude":62.98599,
+    "gn:longitude":23.77011,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Reipakka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199105 (Alajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12947369: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12947369"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023909,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Reipakka",
     "wof:parent_id":907199105,
     "wof:placetype":"locality",

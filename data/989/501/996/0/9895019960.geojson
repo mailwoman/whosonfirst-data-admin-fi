@@ -9,6 +9,19 @@
     "geom:bbox":"27.44224,60.51178,27.44224,60.51178",
     "geom:latitude":60.51178,
     "geom:longitude":27.44224,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"082",
+    "gn:asciiname":"Kyoperikki",
+    "gn:country_code":"FI",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12706065,
+    "gn:latitude":60.51178,
+    "gn:longitude":27.44224,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Ky\u00f6perikki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198719 (Virolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12706065: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12706065"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019960,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ky\u00f6perikki",
     "wof:parent_id":907198719,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.37098,61.88573,28.37098,61.88573",
     "geom:latitude":61.88573,
     "geom:longitude":28.37098,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Rahkola",
+    "gn:country_code":"FI",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12928024,
+    "gn:latitude":61.88573,
+    "gn:longitude":28.37098,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Rahkola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198787 (Sulkava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12928024: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12928024"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023454,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rahkola",
     "wof:parent_id":907198787,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.96993,63.06133,28.96993,63.06133",
     "geom:latitude":63.06133,
     "geom:longitude":28.96993,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Hamulanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":226,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13207250,
+    "gn:latitude":63.06133,
+    "gn:longitude":28.96993,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Hamulanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199389 (Juuka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13207250: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13207250"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025771,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hamulanm\u00e4ki",
     "wof:parent_id":907199389,
     "wof:placetype":"locality",

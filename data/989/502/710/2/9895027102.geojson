@@ -9,6 +9,19 @@
     "geom:bbox":"29.02555,63.80786,29.02555,63.80786",
     "geom:latitude":63.80786,
     "geom:longitude":29.02555,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Peri-Sivakka",
+    "gn:country_code":"FI",
+    "gn:dem":211,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13343284,
+    "gn:latitude":63.80786,
+    "gn:longitude":29.02555,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Peri-Sivakka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199405 (Valtimo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13343284: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13343284"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027102,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Peri-Sivakka",
     "wof:parent_id":907199405,
     "wof:placetype":"locality",

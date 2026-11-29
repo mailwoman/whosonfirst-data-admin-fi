@@ -9,6 +9,19 @@
     "geom:bbox":"23.45851,61.67705,23.45851,61.67705",
     "geom:latitude":61.67705,
     "geom:longitude":23.45851,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Majanmaankulma",
+    "gn:country_code":"FI",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12898105,
+    "gn:latitude":61.67705,
+    "gn:longitude":23.45851,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Majanmaankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199275 (Ylojarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12898105: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12898105"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022955,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Majanmaankulma",
     "wof:parent_id":907199275,
     "wof:placetype":"locality",

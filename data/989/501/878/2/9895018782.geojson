@@ -9,6 +9,19 @@
     "geom:bbox":"22.02572,61.36198,22.02572,61.36198",
     "geom:latitude":61.36198,
     "geom:longitude":22.02572,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Soinila",
+    "gn:country_code":"FI",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12625788,
+    "gn:latitude":61.36198,
+    "gn:longitude":22.02572,
+    "gn:modification_date":"2023-11-02",
+    "gn:name":"Soinila",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198705 (Nakkila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12625788: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12625788"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018782,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Soinila",
     "wof:parent_id":907198705,
     "wof:placetype":"locality",

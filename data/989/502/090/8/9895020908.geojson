@@ -9,6 +9,19 @@
     "geom:bbox":"29.85033,63.05665,29.85033,63.05665",
     "geom:latitude":63.05665,
     "geom:longitude":29.85033,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Kotaniemi",
+    "gn:country_code":"FI",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12758121,
+    "gn:latitude":63.05665,
+    "gn:longitude":29.85033,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Kotaniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199445 (Kontiolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12758121: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12758121"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020908,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kotaniemi",
     "wof:parent_id":907199445,
     "wof:placetype":"locality",

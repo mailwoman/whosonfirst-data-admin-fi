@@ -9,6 +9,19 @@
     "geom:bbox":"26.0368,60.59243,26.0368,60.59243",
     "geom:latitude":60.59243,
     "geom:longitude":26.0368,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"016",
+    "gn:asciiname":"Annalandet",
+    "gn:country_code":"FI",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12633428,
+    "gn:latitude":60.59243,
+    "gn:longitude":26.0368,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Annalandet",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198469 (Loviisa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12633428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12633428"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018988,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Annalandet",
     "wof:parent_id":907198469,
     "wof:placetype":"locality",

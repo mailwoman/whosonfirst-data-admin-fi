@@ -9,6 +9,18 @@
     "geom:bbox":"22.6939,60.36033,22.6939,60.36033",
     "geom:latitude":60.36033,
     "geom:longitude":22.6939,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Marjamaki",
+    "gn:country_code":"FI",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12363438,
+    "gn:latitude":60.36033,
+    "gn:longitude":22.6939,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Marjam\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198941 (Sauvo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12363438: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12363438"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017657,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Marjam\u00e4ki",
     "wof:parent_id":907198941,
     "wof:placetype":"locality",

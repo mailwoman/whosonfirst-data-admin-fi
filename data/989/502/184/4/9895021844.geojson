@@ -9,6 +9,19 @@
     "geom:bbox":"26.71215,61.00288,26.71215,61.00288",
     "geom:latitude":61.00288,
     "geom:longitude":26.71215,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"081",
+    "gn:asciiname":"Korvenlaita",
+    "gn:country_code":"FI",
+    "gn:dem":73,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12842195,
+    "gn:latitude":61.00288,
+    "gn:longitude":26.71215,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Korvenlaita",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198969 (Kouvola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12842195: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12842195"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021844,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Korvenlaita",
     "wof:parent_id":907198969,
     "wof:placetype":"locality",

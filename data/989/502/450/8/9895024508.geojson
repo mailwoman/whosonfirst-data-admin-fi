@@ -9,6 +9,19 @@
     "geom:bbox":"25.18966,63.01323,25.18966,63.01323",
     "geom:latitude":63.01323,
     "geom:longitude":25.18966,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"138",
+    "gn:asciiname":"Piispala",
+    "gn:country_code":"FI",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13072627,
+    "gn:latitude":63.01323,
+    "gn:longitude":25.18966,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Piispala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199227 (Kannonkoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13072627: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13072627"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024508,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Piispala",
     "wof:parent_id":907199227,
     "wof:placetype":"locality",

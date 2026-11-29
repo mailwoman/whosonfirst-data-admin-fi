@@ -9,6 +9,19 @@
     "geom:bbox":"28.00427,62.99551,28.00427,62.99551",
     "geom:latitude":62.99551,
     "geom:longitude":28.00427,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Kotasalmi",
+    "gn:country_code":"FI",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13173944,
+    "gn:latitude":62.99551,
+    "gn:longitude":28.00427,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Kotasalmi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13173944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13173944"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025235,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kotasalmi",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

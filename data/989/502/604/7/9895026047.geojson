@@ -9,6 +9,19 @@
     "geom:bbox":"25.12574,64.3579,25.12574,64.3579",
     "geom:latitude":64.3579,
     "geom:longitude":25.12574,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"174",
+    "gn:asciiname":"Lievola",
+    "gn:country_code":"FI",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13221150,
+    "gn:latitude":64.3579,
+    "gn:longitude":25.12574,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Lievola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199449 (Raahe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13221150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13221150"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026047,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lievola",
     "wof:parent_id":907199449,
     "wof:placetype":"locality",

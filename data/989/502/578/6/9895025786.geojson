@@ -9,6 +9,19 @@
     "geom:bbox":"29.19609,63.23874,29.19609,63.23874",
     "geom:latitude":63.23874,
     "geom:longitude":29.19609,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Vanhajoki",
+    "gn:country_code":"FI",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13208411,
+    "gn:latitude":63.23874,
+    "gn:longitude":29.19609,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Vanhajoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199389 (Juuka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13208411: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13208411"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025786,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vanhajoki",
     "wof:parent_id":907199389,
     "wof:placetype":"locality",

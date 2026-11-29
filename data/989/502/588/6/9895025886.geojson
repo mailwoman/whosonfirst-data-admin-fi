@@ -9,6 +9,19 @@
     "geom:bbox":"28.65743,62.59523,28.65743,62.59523",
     "geom:latitude":62.59523,
     "geom:longitude":28.65743,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Arhinmaki",
+    "gn:country_code":"FI",
+    "gn:dem":164,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13213404,
+    "gn:latitude":62.59523,
+    "gn:longitude":28.65743,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Arhinm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199027 (Heinavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13213404: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13213404"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025886,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Arhinm\u00e4ki",
     "wof:parent_id":907199027,
     "wof:placetype":"locality",

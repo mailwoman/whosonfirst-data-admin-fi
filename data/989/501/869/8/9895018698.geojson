@@ -9,6 +9,18 @@
     "geom:bbox":"23.79935,60.80649,23.79935,60.80649",
     "geom:latitude":60.80649,
     "geom:longitude":23.79935,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Lamala",
+    "gn:country_code":"FI",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12601681,
+    "gn:latitude":60.80649,
+    "gn:longitude":23.79935,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Lamala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198581 (Tammela), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12601681: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12601681"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018698,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lamala",
     "wof:parent_id":907198581,
     "wof:placetype":"locality",

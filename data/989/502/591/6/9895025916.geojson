@@ -9,6 +9,19 @@
     "geom:bbox":"29.09849,62.70323,29.09849,62.70323",
     "geom:latitude":62.70323,
     "geom:longitude":29.09849,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Vanha-Sysma",
+    "gn:country_code":"FI",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13214792,
+    "gn:latitude":62.70323,
+    "gn:longitude":29.09849,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Vanha-Sysm\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198859 (Outokumpu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13214792: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13214792"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025916,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vanha-Sysm\u00e4",
     "wof:parent_id":907198859,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.14651,62.90569,29.14651,62.90569",
     "geom:latitude":62.90569,
     "geom:longitude":29.14651,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Lopotti",
+    "gn:country_code":"FI",
+    "gn:dem":145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13211242,
+    "gn:latitude":62.90569,
+    "gn:longitude":29.14651,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Lopotti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199399 (Polvijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13211242: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13211242"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025847,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lopotti",
     "wof:parent_id":907199399,
     "wof:placetype":"locality",

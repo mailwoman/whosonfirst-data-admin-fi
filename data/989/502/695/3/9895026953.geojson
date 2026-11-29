@@ -9,6 +9,19 @@
     "geom:bbox":"28.27716,64.09421,28.27716,64.09421",
     "geom:latitude":64.09421,
     "geom:longitude":28.27716,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Ohravaara",
+    "gn:country_code":"FI",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13332130,
+    "gn:latitude":64.09421,
+    "gn:longitude":28.27716,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Ohravaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199319 (Sotkamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13332130: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13332130"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026953,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ohravaara",
     "wof:parent_id":907199319,
     "wof:placetype":"locality",

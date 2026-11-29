@@ -9,6 +9,19 @@
     "geom:bbox":"29.76442,64.12237,29.76442,64.12237",
     "geom:latitude":64.12237,
     "geom:longitude":29.76442,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Seilonen",
+    "gn:country_code":"FI",
+    "gn:dem":167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12781582,
+    "gn:latitude":64.12237,
+    "gn:longitude":29.76442,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Seilonen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199507 (Kuhmo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12781582: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12781582"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021115,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Seilonen",
     "wof:parent_id":907199507,
     "wof:placetype":"locality",

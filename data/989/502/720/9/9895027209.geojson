@@ -9,6 +9,19 @@
     "geom:bbox":"26.0854,65.25186,26.0854,65.25186",
     "geom:latitude":65.25186,
     "geom:longitude":26.0854,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Somerovaara",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13351325,
+    "gn:latitude":65.25186,
+    "gn:longitude":26.0854,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Somerovaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199459 (Oulu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13351325: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13351325"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027209,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Somerovaara",
     "wof:parent_id":907199459,
     "wof:placetype":"locality",

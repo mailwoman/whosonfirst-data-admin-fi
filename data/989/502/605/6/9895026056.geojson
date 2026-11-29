@@ -9,6 +9,19 @@
     "geom:bbox":"25.21233,64.37758,25.21233,64.37758",
     "geom:latitude":64.37758,
     "geom:longitude":25.21233,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"174",
+    "gn:asciiname":"Mantyniemenpera",
+    "gn:country_code":"FI",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13221369,
+    "gn:latitude":64.37758,
+    "gn:longitude":25.21233,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"M\u00e4ntyniemenper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199449 (Raahe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13221369: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13221369"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026056,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00e4ntyniemenper\u00e4",
     "wof:parent_id":907199449,
     "wof:placetype":"locality",

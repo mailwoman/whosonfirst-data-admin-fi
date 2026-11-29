@@ -9,6 +9,19 @@
     "geom:bbox":"27.9094,63.22416,27.9094,63.22416",
     "geom:latitude":63.22416,
     "geom:longitude":27.9094,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Pajustenmaki",
+    "gn:country_code":"FI",
+    "gn:dem":149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13170464,
+    "gn:latitude":63.22416,
+    "gn:longitude":27.9094,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Pajustenm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13170464: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13170464"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025154,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pajustenm\u00e4ki",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

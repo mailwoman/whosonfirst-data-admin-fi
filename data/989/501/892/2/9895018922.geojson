@@ -9,6 +9,19 @@
     "geom:bbox":"22.36769,61.24996,22.36769,61.24996",
     "geom:latitude":61.24996,
     "geom:longitude":22.36769,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Krootila",
+    "gn:country_code":"FI",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12632224,
+    "gn:latitude":61.24996,
+    "gn:longitude":22.36769,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Krootila",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198937 (Kokemaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12632224: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12632224"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018922,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Krootila",
     "wof:parent_id":907198937,
     "wof:placetype":"locality",

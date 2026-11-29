@@ -9,6 +9,19 @@
     "geom:bbox":"28.02401,66.22104,28.02401,66.22104",
     "geom:latitude":66.22104,
     "geom:longitude":28.02401,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Sarkela",
+    "gn:country_code":"FI",
+    "gn:dem":247,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13387025,
+    "gn:latitude":66.22104,
+    "gn:longitude":28.02401,
+    "gn:modification_date":"2025-06-14",
+    "gn:name":"S\u00e4rkel\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199533 (Posio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13387025: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13387025"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027377,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"S\u00e4rkel\u00e4",
     "wof:parent_id":907199533,
     "wof:placetype":"locality",

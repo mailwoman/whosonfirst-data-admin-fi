@@ -9,6 +9,19 @@
     "geom:bbox":"28.44409,63.02282,28.44409,63.02282",
     "geom:latitude":63.02282,
     "geom:longitude":28.44409,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Orikorpi",
+    "gn:country_code":"FI",
+    "gn:dem":137,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":643646,
+    "gn:latitude":63.02282,
+    "gn:longitude":28.44409,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"Orikorpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199339 (Juankoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 643646: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/643646"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016829,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Orikorpi",
     "wof:parent_id":907199339,
     "wof:placetype":"locality",

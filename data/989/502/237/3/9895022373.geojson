@@ -9,6 +9,19 @@
     "geom:bbox":"23.64547,62.21227,23.64547,62.21227",
     "geom:latitude":62.21227,
     "geom:longitude":23.64547,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"069",
+    "gn:asciiname":"Koronkyla",
+    "gn:country_code":"FI",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12865540,
+    "gn:latitude":62.21227,
+    "gn:longitude":23.64547,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Koronkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199171 (Virrat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12865540: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12865540"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022373,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Koronkyl\u00e4",
     "wof:parent_id":907199171,
     "wof:placetype":"locality",

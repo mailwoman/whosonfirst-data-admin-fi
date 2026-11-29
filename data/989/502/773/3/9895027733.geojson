@@ -9,6 +9,19 @@
     "geom:bbox":"23.45279,68.56772,23.45279,68.56772",
     "geom:latitude":68.56772,
     "geom:longitude":23.45279,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"196",
+    "gn:asciiname":"Nartteli",
+    "gn:country_code":"FI",
+    "gn:dem":365,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13509895,
+    "gn:latitude":68.56772,
+    "gn:longitude":23.45279,
+    "gn:modification_date":"2025-08-15",
+    "gn:name":"Nartteli",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199599 (Enontekio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13509895: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13509895"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027733,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Nartteli",
     "wof:parent_id":907199599,
     "wof:placetype":"locality",

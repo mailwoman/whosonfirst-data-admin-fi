@@ -9,6 +9,18 @@
     "geom:bbox":"24.35781,60.38248,24.35781,60.38248",
     "geom:latitude":60.38248,
     "geom:longitude":24.35781,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Pyoli",
+    "gn:country_code":"FI",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12588256,
+    "gn:latitude":60.38248,
+    "gn:longitude":24.35781,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Py\u00f6li",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198595 (Vihti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12588256: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12588256"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018397,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Py\u00f6li",
     "wof:parent_id":907198595,
     "wof:placetype":"locality",

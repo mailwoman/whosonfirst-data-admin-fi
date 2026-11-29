@@ -9,6 +9,19 @@
     "geom:bbox":"26.77578,67.95207,26.77578,67.95207",
     "geom:latitude":67.95207,
     "geom:longitude":26.77578,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Yli-Kitinen",
+    "gn:country_code":"FI",
+    "gn:dem":242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13477162,
+    "gn:latitude":67.95207,
+    "gn:longitude":26.77578,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Yli-Kitinen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199561 (Sodankyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13477162: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13477162"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027684,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Yli-Kitinen",
     "wof:parent_id":907199561,
     "wof:placetype":"locality",

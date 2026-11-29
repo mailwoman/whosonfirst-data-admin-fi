@@ -9,6 +9,19 @@
     "geom:bbox":"29.13757,62.43924,29.13757,62.43924",
     "geom:latitude":62.43924,
     "geom:longitude":29.13757,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Vihevaara",
+    "gn:country_code":"FI",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12919664,
+    "gn:latitude":62.43924,
+    "gn:longitude":29.13757,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Vihevaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198863 (Liperi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12919664: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12919664"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023221,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vihevaara",
     "wof:parent_id":907198863,
     "wof:placetype":"locality",

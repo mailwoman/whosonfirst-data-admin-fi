@@ -9,6 +9,19 @@
     "geom:bbox":"22.96567,62.58111,22.96567,62.58111",
     "geom:latitude":62.58111,
     "geom:longitude":22.96567,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Luomanloukko",
+    "gn:country_code":"FI",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12949119,
+    "gn:latitude":62.58111,
+    "gn:longitude":22.96567,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Luomanloukko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199285 (Seinajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12949119: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12949119"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023959,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Luomanloukko",
     "wof:parent_id":907199285,
     "wof:placetype":"locality",

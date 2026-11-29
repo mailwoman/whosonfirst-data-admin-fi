@@ -9,6 +9,19 @@
     "geom:bbox":"24.85809,66.28308,24.85809,66.28308",
     "geom:latitude":66.28308,
     "geom:longitude":24.85809,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Mustamaa",
+    "gn:country_code":"FI",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":645530,
+    "gn:latitude":66.28308,
+    "gn:longitude":24.85809,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Mustamaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199545 (Tervola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 645530: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/645530"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016877,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mustamaa",
     "wof:parent_id":907199545,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"23.07878,60.88556,23.07878,60.88556",
     "geom:latitude":60.88556,
     "geom:longitude":23.07878,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Suokulma",
+    "gn:country_code":"FI",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12568109,
+    "gn:latitude":60.88556,
+    "gn:longitude":23.07878,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Suokulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198963 (Loimaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12568109: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12568109"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017882,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Suokulma",
     "wof:parent_id":907198963,
     "wof:placetype":"locality",

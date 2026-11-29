@@ -9,6 +9,19 @@
     "geom:bbox":"24.73932,60.77623,24.73932,60.77623",
     "geom:latitude":60.77623,
     "geom:longitude":24.73932,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"052",
+    "gn:asciiname":"Siirtola",
+    "gn:country_code":"FI",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12664906,
+    "gn:latitude":60.77623,
+    "gn:longitude":24.73932,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Siirtola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199603 (Riihimaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12664906: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12664906"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019221,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Siirtola",
     "wof:parent_id":907199603,
     "wof:placetype":"locality",

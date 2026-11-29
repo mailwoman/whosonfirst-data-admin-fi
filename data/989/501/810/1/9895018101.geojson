@@ -9,6 +9,18 @@
     "geom:bbox":"21.7489,61.26022,21.7489,61.26022",
     "geom:latitude":61.26022,
     "geom:longitude":21.7489,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Jarvikyla",
+    "gn:country_code":"FI",
+    "gn:dem":34,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12576253,
+    "gn:latitude":61.26022,
+    "gn:longitude":21.7489,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"J\u00e4rvikyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198669 (Eurajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12576253: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12576253"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018101,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"J\u00e4rvikyl\u00e4",
     "wof:parent_id":907198669,
     "wof:placetype":"locality",

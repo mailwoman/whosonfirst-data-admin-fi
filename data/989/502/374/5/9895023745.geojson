@@ -9,6 +9,19 @@
     "geom:bbox":"22.84583,63.15464,22.84583,63.15464",
     "geom:latitude":63.15464,
     "geom:longitude":22.84583,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Liinamaa",
+    "gn:country_code":"FI",
+    "gn:dem":45,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12942338,
+    "gn:latitude":63.15464,
+    "gn:longitude":22.84583,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Liinamaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199237 (Kauhava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12942338: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12942338"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023745,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Liinamaa",
     "wof:parent_id":907199237,
     "wof:placetype":"locality",

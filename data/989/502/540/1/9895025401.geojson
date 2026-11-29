@@ -9,6 +9,19 @@
     "geom:bbox":"23.88311,64.14023,23.88311,64.14023",
     "geom:latitude":64.14023,
     "geom:longitude":23.88311,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Metsapera",
+    "gn:country_code":"FI",
+    "gn:dem":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13182758,
+    "gn:latitude":64.14023,
+    "gn:longitude":23.88311,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Mets\u00e4per\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199617 (Kalajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13182758: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13182758"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025401,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mets\u00e4per\u00e4",
     "wof:parent_id":907199617,
     "wof:placetype":"locality",

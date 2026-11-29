@@ -9,6 +9,19 @@
     "geom:bbox":"29.66259,62.99605,29.66259,62.99605",
     "geom:latitude":62.99605,
     "geom:longitude":29.66259,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Komakka",
+    "gn:country_code":"FI",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12765743,
+    "gn:latitude":62.99605,
+    "gn:longitude":29.66259,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Komakka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199389 (Juuka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12765743: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12765743"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020978,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Komakka",
     "wof:parent_id":907199389,
     "wof:placetype":"locality",

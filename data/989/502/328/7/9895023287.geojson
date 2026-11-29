@@ -9,6 +9,19 @@
     "geom:bbox":"28.95905,62.11573,28.95905,62.11573",
     "geom:latitude":62.11573,
     "geom:longitude":28.95905,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Simaninkulma",
+    "gn:country_code":"FI",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12921922,
+    "gn:latitude":62.11573,
+    "gn:longitude":28.95905,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Simaninkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199021 (Enonkoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12921922: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12921922"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023287,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Simaninkulma",
     "wof:parent_id":907199021,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.29425,63.27248,28.29425,63.27248",
     "geom:latitude":63.27248,
     "geom:longitude":28.29425,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Nilakka",
+    "gn:country_code":"FI",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13203257,
+    "gn:latitude":63.27248,
+    "gn:longitude":28.29425,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Nilakka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13203257: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13203257"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025685,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Nilakka",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

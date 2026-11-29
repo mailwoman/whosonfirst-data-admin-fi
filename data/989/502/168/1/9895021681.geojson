@@ -9,6 +9,19 @@
     "geom:bbox":"25.05855,61.0629,25.05855,61.0629",
     "geom:latitude":61.0629,
     "geom:longitude":25.05855,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"051",
+    "gn:asciiname":"Hampaanmaa",
+    "gn:country_code":"FI",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12829427,
+    "gn:latitude":61.0629,
+    "gn:longitude":25.05855,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Hampaanmaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199245 (Hameenlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12829427: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12829427"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021681,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hampaanmaa",
     "wof:parent_id":907199245,
     "wof:placetype":"locality",

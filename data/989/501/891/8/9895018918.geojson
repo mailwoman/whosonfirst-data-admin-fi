@@ -9,6 +9,19 @@
     "geom:bbox":"22.35733,61.08154,22.35733,61.08154",
     "geom:latitude":61.08154,
     "geom:longitude":22.35733,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"041",
+    "gn:asciiname":"Munnankorpi",
+    "gn:country_code":"FI",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12632200,
+    "gn:latitude":61.08154,
+    "gn:longitude":22.35733,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Munnankorpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198925 (Sakyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12632200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12632200"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018918,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Munnankorpi",
     "wof:parent_id":907198925,
     "wof:placetype":"locality",

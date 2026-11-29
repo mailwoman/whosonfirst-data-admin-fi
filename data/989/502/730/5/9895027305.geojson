@@ -9,6 +9,19 @@
     "geom:bbox":"26.7923,64.59483,26.7923,64.59483",
     "geom:latitude":64.59483,
     "geom:longitude":26.7923,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Jarvikyla",
+    "gn:country_code":"FI",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13373711,
+    "gn:latitude":64.59483,
+    "gn:longitude":26.7923,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"J\u00e4rvikyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199621 (Vaala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13373711: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13373711"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027305,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"J\u00e4rvikyl\u00e4",
     "wof:parent_id":907199621,
     "wof:placetype":"locality",

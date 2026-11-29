@@ -9,6 +9,19 @@
     "geom:bbox":"25.12187,64.79366,25.12187,64.79366",
     "geom:latitude":64.79366,
     "geom:longitude":25.12187,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Pakanen",
+    "gn:country_code":"FI",
+    "gn:dem":27,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13325517,
+    "gn:latitude":64.79366,
+    "gn:longitude":25.12187,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Pakanen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199537 (Lumijoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13325517: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13325517"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026840,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pakanen",
     "wof:parent_id":907199537,
     "wof:placetype":"locality",

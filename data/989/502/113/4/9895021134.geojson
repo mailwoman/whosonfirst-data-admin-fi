@@ -9,6 +9,19 @@
     "geom:bbox":"28.45012,66.96861,28.45012,66.96861",
     "geom:latitude":66.96861,
     "geom:longitude":28.45012,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Tiukurova",
+    "gn:country_code":"FI",
+    "gn:dem":223,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12785025,
+    "gn:latitude":66.96861,
+    "gn:longitude":28.45012,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Tiukurova",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199555 (Salla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12785025: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12785025"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021134,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tiukurova",
     "wof:parent_id":907199555,
     "wof:placetype":"locality",

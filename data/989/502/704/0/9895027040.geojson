@@ -9,6 +9,19 @@
     "geom:bbox":"28.50506,64.68145,28.50506,64.68145",
     "geom:latitude":64.68145,
     "geom:longitude":28.50506,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Katajaranta",
+    "gn:country_code":"FI",
+    "gn:dem":149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13338935,
+    "gn:latitude":64.68145,
+    "gn:longitude":28.50506,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Katajaranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199531 (Hyrynsalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13338935: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13338935"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027040,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Katajaranta",
     "wof:parent_id":907199531,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.28243,60.96712,28.28243,60.96712",
     "geom:latitude":60.96712,
     "geom:longitude":28.28243,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Kiiala",
+    "gn:country_code":"FI",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13454176,
+    "gn:latitude":60.96712,
+    "gn:longitude":28.28243,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Kiiala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198887 (Lappeenranta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13454176: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13454176"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027440,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kiiala",
     "wof:parent_id":907198887,
     "wof:placetype":"locality",

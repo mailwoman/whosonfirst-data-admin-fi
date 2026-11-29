@@ -9,6 +9,19 @@
     "geom:bbox":"24.68398,64.26385,24.68398,64.26385",
     "geom:latitude":64.26385,
     "geom:longitude":24.68398,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Hirsipera",
+    "gn:country_code":"FI",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13219920,
+    "gn:latitude":64.26385,
+    "gn:longitude":24.68398,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Hirsiper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199517 (Oulainen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13219920: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13219920"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026013,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hirsiper\u00e4",
     "wof:parent_id":907199517,
     "wof:placetype":"locality",

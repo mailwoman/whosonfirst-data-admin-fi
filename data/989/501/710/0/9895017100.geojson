@@ -9,6 +9,19 @@
     "geom:bbox":"22.67909,63.37434,22.67909,63.37434",
     "geom:latitude":63.37434,
     "geom:longitude":22.67909,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Keppo",
+    "gn:country_code":"FI",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":653213,
+    "gn:latitude":63.37434,
+    "gn:longitude":22.67909,
+    "gn:modification_date":"2024-08-12",
+    "gn:name":"Keppo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199045 (Uusikaarlepyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 653213: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/653213"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017100,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Keppo",
     "wof:parent_id":907199045,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"22.1774,60.47975,22.1774,60.47975",
     "geom:latitude":60.47975,
     "geom:longitude":22.1774,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kauri",
+    "gn:country_code":"FI",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12598121,
+    "gn:latitude":60.47975,
+    "gn:longitude":22.1774,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Kauri",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198957 (Raisio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12598121: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12598121"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018620,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kauri",
     "wof:parent_id":907198957,
     "wof:placetype":"locality",

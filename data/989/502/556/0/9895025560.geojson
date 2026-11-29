@@ -9,6 +9,19 @@
     "geom:bbox":"23.38756,63.70709,23.38756,63.70709",
     "geom:latitude":63.70709,
     "geom:longitude":23.38756,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Langbacka",
+    "gn:country_code":"FI",
+    "gn:dem":34,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13190743,
+    "gn:latitude":63.70709,
+    "gn:longitude":23.38756,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"L\u00e5ngbacka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199669 (Kruunupyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13190743: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13190743"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025560,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"L\u00e5ngbacka",
     "wof:parent_id":907199669,
     "wof:placetype":"locality",

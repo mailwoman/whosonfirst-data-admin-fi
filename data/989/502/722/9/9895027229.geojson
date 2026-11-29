@@ -9,6 +9,19 @@
     "geom:bbox":"28.61419,65.36386,28.61419,65.36386",
     "geom:latitude":65.36386,
     "geom:longitude":28.61419,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"178",
+    "gn:asciiname":"Lohilahti",
+    "gn:country_code":"FI",
+    "gn:dem":249,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13360990,
+    "gn:latitude":65.36386,
+    "gn:longitude":28.61419,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Lohilahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199503 (Taivalkoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13360990: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13360990"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027229,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lohilahti",
     "wof:parent_id":907199503,
     "wof:placetype":"locality",

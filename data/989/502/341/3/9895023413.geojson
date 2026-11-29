@@ -9,6 +9,19 @@
     "geom:bbox":"28.07305,61.80703,28.07305,61.80703",
     "geom:latitude":61.80703,
     "geom:longitude":28.07305,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Kurenaho",
+    "gn:country_code":"FI",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12927029,
+    "gn:latitude":61.80703,
+    "gn:longitude":28.07305,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Kurenaho",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198761 (Juva), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12927029: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12927029"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023413,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kurenaho",
     "wof:parent_id":907198761,
     "wof:placetype":"locality",

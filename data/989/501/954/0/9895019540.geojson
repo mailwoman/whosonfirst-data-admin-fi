@@ -9,6 +9,19 @@
     "geom:bbox":"25.95503,60.64312,25.95503,60.64312",
     "geom:latitude":60.64312,
     "geom:longitude":25.95503,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Kurjenkulma",
+    "gn:country_code":"FI",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12677401,
+    "gn:latitude":60.64312,
+    "gn:longitude":25.95503,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Kurjenkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198681 (Myrskyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12677401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12677401"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019540,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kurjenkulma",
     "wof:parent_id":907198681,
     "wof:placetype":"locality",

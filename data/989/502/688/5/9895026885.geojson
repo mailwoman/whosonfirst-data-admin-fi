@@ -9,6 +9,19 @@
     "geom:bbox":"25.96234,64.97048,25.96234,64.97048",
     "geom:latitude":64.97048,
     "geom:longitude":25.96234,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Kassinen",
+    "gn:country_code":"FI",
+    "gn:dem":61,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13328063,
+    "gn:latitude":64.97048,
+    "gn:longitude":25.96234,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Kassinen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199477 (Muhos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13328063: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13328063"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026885,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kassinen",
     "wof:parent_id":907199477,
     "wof:placetype":"locality",

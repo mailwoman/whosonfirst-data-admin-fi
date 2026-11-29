@@ -9,6 +9,19 @@
     "geom:bbox":"25.95957,64.00035,25.95957,64.00035",
     "geom:latitude":64.00035,
     "geom:longitude":25.95957,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Tienvarsi",
+    "gn:country_code":"FI",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13226549,
+    "gn:latitude":64.00035,
+    "gn:longitude":25.95957,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Tienvarsi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199465 (Karsamaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13226549: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13226549"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026178,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tienvarsi",
     "wof:parent_id":907199465,
     "wof:placetype":"locality",

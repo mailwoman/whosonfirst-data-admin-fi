@@ -9,6 +9,18 @@
     "geom:bbox":"24.4772,60.39975,24.4772,60.39975",
     "geom:latitude":60.39975,
     "geom:longitude":24.4772,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Kukkoinharju",
+    "gn:country_code":"FI",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12587878,
+    "gn:latitude":60.39975,
+    "gn:longitude":24.4772,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Kukkoinharju",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198595 (Vihti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12587878: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12587878"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018378,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kukkoinharju",
     "wof:parent_id":907198595,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.71332,60.55465,25.71332,60.55465",
     "geom:latitude":60.55465,
     "geom:longitude":25.71332,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Vaha-Huuvari",
+    "gn:country_code":"FI",
+    "gn:dem":23,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12633079,
+    "gn:latitude":60.55465,
+    "gn:longitude":25.71332,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"V\u00e4h\u00e4-Huuvari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198543 (Askola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12633079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12633079"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018972,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"V\u00e4h\u00e4-Huuvari",
     "wof:parent_id":907198543,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.51069,61.65178,24.51069,61.65178",
     "geom:latitude":61.65178,
     "geom:longitude":24.51069,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Koljonkulma",
+    "gn:country_code":"FI",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12876880,
+    "gn:latitude":61.65178,
+    "gn:longitude":24.51069,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Koljonkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199393 (Orivesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12876880: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12876880"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022530,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Koljonkulma",
     "wof:parent_id":907199393,
     "wof:placetype":"locality",

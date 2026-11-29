@@ -9,6 +9,19 @@
     "geom:bbox":"24.82234,61.61657,24.82234,61.61657",
     "geom:latitude":61.61657,
     "geom:longitude":24.82234,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Ojastenkulma",
+    "gn:country_code":"FI",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440250,
+    "gn:latitude":61.61657,
+    "gn:longitude":24.82234,
+    "gn:modification_date":"2022-07-30",
+    "gn:name":"Ojastenkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198799 (Kuhmoinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440250: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440250"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017774,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ojastenkulma",
     "wof:parent_id":907198799,
     "wof:placetype":"locality",

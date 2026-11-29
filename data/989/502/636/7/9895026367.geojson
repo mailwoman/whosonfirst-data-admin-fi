@@ -9,6 +9,19 @@
     "geom:bbox":"26.29172,64.345,26.29172,64.345",
     "geom:latitude":64.345,
     "geom:longitude":26.29172,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"175",
+    "gn:asciiname":"Retupera",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13232647,
+    "gn:latitude":64.345,
+    "gn:longitude":26.29172,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Retuper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199755 (Siikalatva), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13232647: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13232647"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026367,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Retuper\u00e4",
     "wof:parent_id":907199755,
     "wof:placetype":"locality",

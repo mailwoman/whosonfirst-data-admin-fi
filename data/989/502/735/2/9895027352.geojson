@@ -9,6 +9,19 @@
     "geom:bbox":"28.15741,66.60704,28.15741,66.60704",
     "geom:latitude":66.60704,
     "geom:longitude":28.15741,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Raakku",
+    "gn:country_code":"FI",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13380379,
+    "gn:latitude":66.60704,
+    "gn:longitude":28.15741,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Raakku",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199539 (Kemijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13380379: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13380379"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027352,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Raakku",
     "wof:parent_id":907199539,
     "wof:placetype":"locality",

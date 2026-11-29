@@ -9,6 +9,19 @@
     "geom:bbox":"26.02418,60.69183,26.02418,60.69183",
     "geom:latitude":60.69183,
     "geom:longitude":26.02418,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"016",
+    "gn:asciiname":"Seppalaishuoppi",
+    "gn:country_code":"FI",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12633618,
+    "gn:latitude":60.69183,
+    "gn:longitude":26.02418,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Sepp\u00e4l\u00e4ishuoppi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198607 (Lapinjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12633618: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12633618"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018999,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sepp\u00e4l\u00e4ishuoppi",
     "wof:parent_id":907198607,
     "wof:placetype":"locality",

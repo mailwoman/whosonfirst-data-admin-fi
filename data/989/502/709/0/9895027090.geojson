@@ -9,6 +9,19 @@
     "geom:bbox":"25.00194,65.63233,25.00194,65.63233",
     "geom:latitude":65.63233,
     "geom:longitude":25.00194,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Vasankari",
+    "gn:country_code":"FI",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13342786,
+    "gn:latitude":65.63233,
+    "gn:longitude":25.00194,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Vasankari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199485 (Simo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13342786: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13342786"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027090,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vasankari",
     "wof:parent_id":907199485,
     "wof:placetype":"locality",

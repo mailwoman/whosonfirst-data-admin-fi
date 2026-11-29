@@ -9,6 +9,19 @@
     "geom:bbox":"28.20343,63.04082,28.20343,63.04082",
     "geom:latitude":63.04082,
     "geom:longitude":28.20343,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Koiramaki",
+    "gn:country_code":"FI",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13171055,
+    "gn:latitude":63.04082,
+    "gn:longitude":28.20343,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Koiram\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199339 (Juankoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13171055: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13171055"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025174,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Koiram\u00e4ki",
     "wof:parent_id":907199339,
     "wof:placetype":"locality",

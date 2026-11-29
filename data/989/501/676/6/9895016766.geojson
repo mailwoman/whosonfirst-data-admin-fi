@@ -9,6 +9,19 @@
     "geom:bbox":"26.94869,62.18919,26.94869,62.18919",
     "geom:latitude":62.18919,
     "geom:longitude":26.94869,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Porsaskoski",
+    "gn:country_code":"FI",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":640929,
+    "gn:latitude":62.18919,
+    "gn:longitude":26.94869,
+    "gn:modification_date":"2024-07-10",
+    "gn:name":"Porsaskoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199013 (Pieksamaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 640929: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/640929"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016766,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Porsaskoski",
     "wof:parent_id":907199013,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"22.89445,60.3731,22.89445,60.3731",
     "geom:latitude":60.3731,
     "geom:longitude":22.89445,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Hevonpaa",
+    "gn:country_code":"FI",
+    "gn:dem":56,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12363731,
+    "gn:latitude":60.3731,
+    "gn:longitude":22.89445,
+    "gn:modification_date":"2022-01-20",
+    "gn:name":"Hevonp\u00e4\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198943 (Salo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12363731: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12363731"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017698,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hevonp\u00e4\u00e4",
     "wof:parent_id":907198943,
     "wof:placetype":"locality",

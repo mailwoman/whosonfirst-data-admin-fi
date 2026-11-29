@@ -9,6 +9,19 @@
     "geom:bbox":"26.79962,60.71663,26.79962,60.71663",
     "geom:latitude":60.71663,
     "geom:longitude":26.79962,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"081",
+    "gn:asciiname":"Pitkaoja",
+    "gn:country_code":"FI",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12679161,
+    "gn:latitude":60.71663,
+    "gn:longitude":26.79962,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Pitk\u00e4oja",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198969 (Kouvola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12679161: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12679161"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019642,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pitk\u00e4oja",
     "wof:parent_id":907198969,
     "wof:placetype":"locality",

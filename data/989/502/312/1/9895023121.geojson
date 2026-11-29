@@ -9,6 +9,19 @@
     "geom:bbox":"26.86706,62.20645,26.86706,62.20645",
     "geom:latitude":62.20645,
     "geom:longitude":26.86706,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Alaselka",
+    "gn:country_code":"FI",
+    "gn:dem":156,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12916177,
+    "gn:latitude":62.20645,
+    "gn:longitude":26.86706,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Alaselk\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199013 (Pieksamaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12916177: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12916177"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023121,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Alaselk\u00e4",
     "wof:parent_id":907199013,
     "wof:placetype":"locality",

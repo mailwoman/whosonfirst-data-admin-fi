@@ -9,6 +9,19 @@
     "geom:bbox":"22.30673,61.22301,22.30673,61.22301",
     "geom:latitude":61.22301,
     "geom:longitude":22.30673,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Tuomaala",
+    "gn:country_code":"FI",
+    "gn:dem":53,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12632442,
+    "gn:latitude":61.22301,
+    "gn:longitude":22.30673,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Tuomaala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198937 (Kokemaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12632442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12632442"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018944,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tuomaala",
     "wof:parent_id":907198937,
     "wof:placetype":"locality",

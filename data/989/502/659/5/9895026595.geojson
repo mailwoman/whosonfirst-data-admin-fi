@@ -9,6 +9,19 @@
     "geom:bbox":"26.72821,63.51277,26.72821,63.51277",
     "geom:latitude":63.51277,
     "geom:longitude":26.72821,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Taipaleenlahti",
+    "gn:country_code":"FI",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13247658,
+    "gn:latitude":63.51277,
+    "gn:longitude":26.72821,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Taipaleenlahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199481 (Kiuruvesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13247658: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13247658"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026595,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Taipaleenlahti",
     "wof:parent_id":907199481,
     "wof:placetype":"locality",

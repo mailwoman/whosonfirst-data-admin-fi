@@ -9,6 +9,19 @@
     "geom:bbox":"23.91937,60.26259,23.91937,60.26259",
     "geom:latitude":60.26259,
     "geom:longitude":23.91937,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Linnaniemi",
+    "gn:country_code":"FI",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12226427,
+    "gn:latitude":60.26259,
+    "gn:longitude":23.91937,
+    "gn:modification_date":"2021-04-16",
+    "gn:name":"Linnaniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198655 (Lohja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12226427: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12226427"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017446,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Linnaniemi",
     "wof:parent_id":907198655,
     "wof:placetype":"locality",

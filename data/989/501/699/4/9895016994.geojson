@@ -9,6 +9,19 @@
     "geom:bbox":"24.5666,66.0924,24.5666,66.0924",
     "geom:latitude":66.0924,
     "geom:longitude":24.5666,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Lainkumpu",
+    "gn:country_code":"FI",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":649341,
+    "gn:latitude":66.0924,
+    "gn:longitude":24.5666,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Lainkumpu",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199545 (Tervola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 649341: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/649341"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016994,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lainkumpu",
     "wof:parent_id":907199545,
     "wof:placetype":"locality",

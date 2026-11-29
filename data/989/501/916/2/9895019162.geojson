@@ -9,6 +9,19 @@
     "geom:bbox":"22.35119,60.58416,22.35119,60.58416",
     "geom:latitude":60.58416,
     "geom:longitude":22.35119,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Rintahaka",
+    "gn:country_code":"FI",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12656987,
+    "gn:latitude":60.58416,
+    "gn:longitude":22.35119,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Rintahaka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198909 (Turku), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12656987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12656987"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019162,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rintahaka",
     "wof:parent_id":907198909,
     "wof:placetype":"locality",

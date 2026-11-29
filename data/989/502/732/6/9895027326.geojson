@@ -9,6 +9,19 @@
     "geom:bbox":"27.86329,64.68934,27.86329,64.68934",
     "geom:latitude":64.68934,
     "geom:longitude":27.86329,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Lehtojoki",
+    "gn:country_code":"FI",
+    "gn:dem":241,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13375172,
+    "gn:latitude":64.68934,
+    "gn:longitude":27.86329,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Lehtojoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199513 (Puolanka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13375172: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13375172"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027326,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lehtojoki",
     "wof:parent_id":907199513,
     "wof:placetype":"locality",

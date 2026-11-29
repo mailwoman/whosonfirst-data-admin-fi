@@ -9,6 +9,19 @@
     "geom:bbox":"27.50651,61.10949,27.50651,61.10949",
     "geom:latitude":61.10949,
     "geom:longitude":27.50651,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Peijo",
+    "gn:country_code":"FI",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12697525,
+    "gn:latitude":61.10949,
+    "gn:longitude":27.50651,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Peijo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198759 (Savitaipale), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12697525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12697525"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019735,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Peijo",
     "wof:parent_id":907198759,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.19789,63.02025,23.19789,63.02025",
     "geom:latitude":63.02025,
     "geom:longitude":23.19789,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Ihamaki",
+    "gn:country_code":"FI",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12943353,
+    "gn:latitude":63.02025,
+    "gn:longitude":23.19789,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Iham\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199241 (Lapua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12943353: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12943353"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023777,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Iham\u00e4ki",
     "wof:parent_id":907199241,
     "wof:placetype":"locality",

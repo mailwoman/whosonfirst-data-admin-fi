@@ -9,6 +9,19 @@
     "geom:bbox":"22.51423,62.04904,22.51423,62.04904",
     "geom:latitude":62.04904,
     "geom:longitude":22.51423,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Luomanvarsi",
+    "gn:country_code":"FI",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12848966,
+    "gn:latitude":62.04904,
+    "gn:longitude":22.51423,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Luomanvarsi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199119 (Karvia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12848966: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12848966"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022011,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Luomanvarsi",
     "wof:parent_id":907199119,
     "wof:placetype":"locality",

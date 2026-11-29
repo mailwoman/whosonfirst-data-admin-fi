@@ -9,6 +9,19 @@
     "geom:bbox":"26.09964,63.70643,26.09964,63.70643",
     "geom:latitude":63.70643,
     "geom:longitude":26.09964,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Saerkiperae",
+    "gn:country_code":"FI",
+    "gn:dem":153,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":637594,
+    "gn:latitude":63.70643,
+    "gn:longitude":26.09964,
+    "gn:modification_date":"2025-03-11",
+    "gn:name":"S\u00e4rkiper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199151 (Pyhajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 637594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/637594"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016682,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"S\u00e4rkiper\u00e4",
     "wof:parent_id":907199151,
     "wof:placetype":"locality",

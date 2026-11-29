@@ -9,6 +9,19 @@
     "geom:bbox":"25.73535,63.96359,25.73535,63.96359",
     "geom:latitude":63.96359,
     "geom:longitude":25.73535,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Rannankyla",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13227848,
+    "gn:latitude":63.96359,
+    "gn:longitude":25.73535,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Rannankyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199465 (Karsamaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13227848: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13227848"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026202,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rannankyl\u00e4",
     "wof:parent_id":907199465,
     "wof:placetype":"locality",

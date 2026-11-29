@@ -9,6 +9,19 @@
     "geom:bbox":"28.75652,61.39742,28.75652,61.39742",
     "geom:latitude":61.39742,
     "geom:longitude":28.75652,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"093",
+    "gn:asciiname":"Kalpiiviita",
+    "gn:country_code":"FI",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":654566,
+    "gn:latitude":61.39742,
+    "gn:longitude":28.75652,
+    "gn:modification_date":"2024-01-09",
+    "gn:name":"Kalpiiviita",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198791 (Ruokolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 654566: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/654566"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017134,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kalpiiviita",
     "wof:parent_id":907198791,
     "wof:placetype":"locality",

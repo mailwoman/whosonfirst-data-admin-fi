@@ -9,6 +9,19 @@
     "geom:bbox":"26.52788,63.55019,26.52788,63.55019",
     "geom:latitude":63.55019,
     "geom:longitude":26.52788,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Kaarteenpera",
+    "gn:country_code":"FI",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13247624,
+    "gn:latitude":63.55019,
+    "gn:longitude":26.52788,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Kaarteenper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199481 (Kiuruvesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13247624: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13247624"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026592,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kaarteenper\u00e4",
     "wof:parent_id":907199481,
     "wof:placetype":"locality",

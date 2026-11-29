@@ -9,6 +9,19 @@
     "geom:bbox":"25.60314,60.6655,25.60314,60.6655",
     "geom:latitude":60.6655,
     "geom:longitude":25.60314,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Kukonkorpi",
+    "gn:country_code":"FI",
+    "gn:dem":47,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12633097,
+    "gn:latitude":60.6655,
+    "gn:longitude":25.60314,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Kukonkorpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198663 (Pukkila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12633097: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12633097"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018975,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kukonkorpi",
     "wof:parent_id":907198663,
     "wof:placetype":"locality",

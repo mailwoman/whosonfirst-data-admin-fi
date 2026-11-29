@@ -9,6 +9,19 @@
     "geom:bbox":"23.59049,63.45203,23.59049,63.45203",
     "geom:latitude":63.45203,
     "geom:longitude":23.59049,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Haltas",
+    "gn:country_code":"FI",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12940005,
+    "gn:latitude":63.45203,
+    "gn:longitude":23.59049,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Haltas",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199669 (Kruunupyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12940005: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12940005"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023683,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Haltas",
     "wof:parent_id":907199669,
     "wof:placetype":"locality",

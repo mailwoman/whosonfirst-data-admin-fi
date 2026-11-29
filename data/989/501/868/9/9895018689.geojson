@@ -9,6 +9,18 @@
     "geom:bbox":"23.81366,60.84079,23.81366,60.84079",
     "geom:latitude":60.84079,
     "geom:longitude":23.81366,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Piilolankulma",
+    "gn:country_code":"FI",
+    "gn:dem":124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12601331,
+    "gn:latitude":60.84079,
+    "gn:longitude":23.81366,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Piilolankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198581 (Tammela), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12601331: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12601331"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018689,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Piilolankulma",
     "wof:parent_id":907198581,
     "wof:placetype":"locality",

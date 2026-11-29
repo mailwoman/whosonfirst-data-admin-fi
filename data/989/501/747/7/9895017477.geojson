@@ -9,6 +9,19 @@
     "geom:bbox":"24.77721,64.09206,24.77721,64.09206",
     "geom:latitude":64.09206,
     "geom:longitude":24.77721,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Levaeneva",
+    "gn:country_code":"FI",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12276829,
+    "gn:latitude":64.09206,
+    "gn:longitude":24.77721,
+    "gn:modification_date":"2021-08-12",
+    "gn:name":"Lev\u00e4neva",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199437 (Ylivieska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12276829: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12276829"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017477,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lev\u00e4neva",
     "wof:parent_id":907199437,
     "wof:placetype":"locality",

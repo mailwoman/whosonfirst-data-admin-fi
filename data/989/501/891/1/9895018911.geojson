@@ -9,6 +9,19 @@
     "geom:bbox":"22.3009,61.15322,22.3009,61.15322",
     "geom:latitude":61.15322,
     "geom:longitude":22.3009,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"041",
+    "gn:asciiname":"Vinnari",
+    "gn:country_code":"FI",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12632142,
+    "gn:latitude":61.15322,
+    "gn:longitude":22.3009,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Vinnari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198925 (Sakyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12632142: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12632142"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018911,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vinnari",
     "wof:parent_id":907198925,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.53449,62.1073,26.53449,62.1073",
     "geom:latitude":62.1073,
     "geom:longitude":26.53449,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Kilpiselka",
+    "gn:country_code":"FI",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12885828,
+    "gn:latitude":62.1073,
+    "gn:longitude":26.53449,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Kilpiselk\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198773 (Kangasniemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12885828: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12885828"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022706,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kilpiselk\u00e4",
     "wof:parent_id":907198773,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.74774,60.49398,26.74774,60.49398",
     "geom:latitude":60.49398,
     "geom:longitude":26.74774,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"082",
+    "gn:asciiname":"Karsaharju",
+    "gn:country_code":"FI",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12638813,
+    "gn:latitude":60.49398,
+    "gn:longitude":26.74774,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"K\u00e4rs\u00e4harju",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198651 (Pyhtaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12638813: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12638813"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019072,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00e4rs\u00e4harju",
     "wof:parent_id":907198651,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"22.53443,61.49452,22.53443,61.49452",
     "geom:latitude":61.49452,
     "geom:longitude":22.53443,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Nevanpera",
+    "gn:country_code":"FI",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12568806,
+    "gn:latitude":61.49452,
+    "gn:longitude":22.53443,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Nevanper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199751 (Sastamala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12568806: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12568806"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017922,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Nevanper\u00e4",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

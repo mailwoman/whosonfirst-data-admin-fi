@@ -9,6 +9,19 @@
     "geom:bbox":"24.33102,63.72313,24.33102,63.72313",
     "geom:latitude":63.72313,
     "geom:longitude":24.33102,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Annala",
+    "gn:country_code":"FI",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13200204,
+    "gn:latitude":63.72313,
+    "gn:longitude":24.33102,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Annala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199309 (Toholampi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13200204: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13200204"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025619,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Annala",
     "wof:parent_id":907199309,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.90665,62.76416,26.90665,62.76416",
     "geom:latitude":62.76416,
     "geom:longitude":26.90665,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"115",
+    "gn:asciiname":"Ranta",
+    "gn:country_code":"FI",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13090066,
+    "gn:latitude":62.76416,
+    "gn:longitude":26.90665,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Ranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198847 (Suonenjoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13090066: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13090066"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024846,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ranta",
     "wof:parent_id":907198847,
     "wof:placetype":"locality",

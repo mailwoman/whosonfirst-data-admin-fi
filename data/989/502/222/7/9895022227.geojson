@@ -9,6 +9,19 @@
     "geom:bbox":"22.71805,61.59212,22.71805,61.59212",
     "geom:latitude":61.59212,
     "geom:longitude":22.71805,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"068",
+    "gn:asciiname":"Torisevanmaa",
+    "gn:country_code":"FI",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12857359,
+    "gn:latitude":61.59212,
+    "gn:longitude":22.71805,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Torisevanmaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199751 (Sastamala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12857359: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12857359"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022227,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Torisevanmaa",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

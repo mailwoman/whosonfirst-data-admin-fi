@@ -9,6 +9,19 @@
     "geom:bbox":"29.11613,63.66299,29.11613,63.66299",
     "geom:latitude":63.66299,
     "geom:longitude":29.11613,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Pitkaekoski",
+    "gn:country_code":"FI",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":641321,
+    "gn:latitude":63.66299,
+    "gn:longitude":29.11613,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"Pitk\u00e4koski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199409 (Nurmes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 641321: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/641321"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016779,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pitk\u00e4koski",
     "wof:parent_id":907199409,
     "wof:placetype":"locality",

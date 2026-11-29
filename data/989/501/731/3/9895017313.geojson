@@ -9,6 +9,19 @@
     "geom:bbox":"21.95783,60.61653,21.95783,60.61653",
     "geom:latitude":60.61653,
     "geom:longitude":21.95783,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Mahala",
+    "gn:country_code":"FI",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":854965,
+    "gn:latitude":60.61653,
+    "gn:longitude":21.95783,
+    "gn:modification_date":"2023-12-11",
+    "gn:name":"Mahala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198955 (Nousiainen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 854965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/854965"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017313,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mahala",
     "wof:parent_id":907198955,
     "wof:placetype":"locality",

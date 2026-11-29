@@ -9,6 +9,19 @@
     "geom:bbox":"26.19449,63.12157,26.19449,63.12157",
     "geom:latitude":63.12157,
     "geom:longitude":26.19449,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Rimminjoki",
+    "gn:country_code":"FI",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13085428,
+    "gn:latitude":63.12157,
+    "gn:longitude":26.19449,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Rimminjoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199277 (Keitele), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13085428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13085428"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024738,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rimminjoki",
     "wof:parent_id":907199277,
     "wof:placetype":"locality",

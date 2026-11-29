@@ -9,6 +9,18 @@
     "geom:bbox":"22.02206,61.16837,22.02206,61.16837",
     "geom:latitude":61.16837,
     "geom:longitude":22.02206,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Valli",
+    "gn:country_code":"FI",
+    "gn:dem":46,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12581265,
+    "gn:latitude":61.16837,
+    "gn:longitude":22.02206,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Valli",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198915 (Eura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12581265: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12581265"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018182,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Valli",
     "wof:parent_id":907198915,
     "wof:placetype":"locality",

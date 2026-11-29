@@ -9,6 +9,19 @@
     "geom:bbox":"28.16889,66.40732,28.16889,66.40732",
     "geom:latitude":66.40732,
     "geom:longitude":28.16889,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Nolimo",
+    "gn:country_code":"FI",
+    "gn:dem":245,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12165998,
+    "gn:latitude":66.40732,
+    "gn:longitude":28.16889,
+    "gn:modification_date":"2020-05-18",
+    "gn:name":"Nolimo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199533 (Posio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12165998: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12165998"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017391,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Nolimo",
     "wof:parent_id":907199533,
     "wof:placetype":"locality",

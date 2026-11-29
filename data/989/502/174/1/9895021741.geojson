@@ -9,6 +9,19 @@
     "geom:bbox":"26.71166,61.25828,26.71166,61.25828",
     "geom:latitude":61.25828,
     "geom:longitude":26.71166,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Koiraoja",
+    "gn:country_code":"FI",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12833346,
+    "gn:latitude":61.25828,
+    "gn:longitude":26.71166,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Koiraoja",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198721 (Mantyharju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12833346: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12833346"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021741,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Koiraoja",
     "wof:parent_id":907198721,
     "wof:placetype":"locality",

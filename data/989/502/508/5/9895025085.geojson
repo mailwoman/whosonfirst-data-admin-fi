@@ -9,6 +9,19 @@
     "geom:bbox":"27.17259,63.10545,27.17259,63.10545",
     "geom:latitude":63.10545,
     "geom:longitude":27.17259,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Kapee",
+    "gn:country_code":"FI",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13168529,
+    "gn:latitude":63.10545,
+    "gn:longitude":27.17259,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Kapee",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13168529: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13168529"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025085,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kapee",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

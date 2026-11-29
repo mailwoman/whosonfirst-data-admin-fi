@@ -9,6 +9,19 @@
     "geom:bbox":"27.02298,65.06575,27.02298,65.06575",
     "geom:latitude":65.06575,
     "geom:longitude":27.02298,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Marttisjarvi",
+    "gn:country_code":"FI",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13363990,
+    "gn:latitude":65.06575,
+    "gn:longitude":27.02298,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Marttisj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199509 (Utajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13363990: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13363990"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027240,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Marttisj\u00e4rvi",
     "wof:parent_id":907199509,
     "wof:placetype":"locality",

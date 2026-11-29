@@ -9,6 +9,19 @@
     "geom:bbox":"28.83297,63.93041,28.83297,63.93041",
     "geom:latitude":63.93041,
     "geom:longitude":28.83297,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Kuikkakyla",
+    "gn:country_code":"FI",
+    "gn:dem":221,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13351813,
+    "gn:latitude":63.93041,
+    "gn:longitude":28.83297,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Kuikkakyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199319 (Sotkamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13351813: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13351813"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027213,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kuikkakyl\u00e4",
     "wof:parent_id":907199319,
     "wof:placetype":"locality",

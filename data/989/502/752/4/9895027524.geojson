@@ -9,6 +9,19 @@
     "geom:bbox":"24.64948,66.85659,24.64948,66.85659",
     "geom:latitude":66.85659,
     "geom:longitude":24.64948,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"193",
+    "gn:asciiname":"Ruuhijarvi",
+    "gn:country_code":"FI",
+    "gn:dem":191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13466181,
+    "gn:latitude":66.85659,
+    "gn:longitude":24.64948,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Ruuhij\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199553 (Pello), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13466181: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13466181"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027524,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ruuhij\u00e4rvi",
     "wof:parent_id":907199553,
     "wof:placetype":"locality",

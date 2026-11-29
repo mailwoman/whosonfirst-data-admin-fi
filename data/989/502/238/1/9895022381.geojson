@@ -9,6 +9,19 @@
     "geom:bbox":"23.69494,62.24273,23.69494,62.24273",
     "geom:latitude":62.24273,
     "geom:longitude":23.69494,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"069",
+    "gn:asciiname":"Harkoskyla",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12866008,
+    "gn:latitude":62.24273,
+    "gn:longitude":23.69494,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"H\u00e4rk\u00f6skyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199171 (Virrat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12866008: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12866008"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022381,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"H\u00e4rk\u00f6skyl\u00e4",
     "wof:parent_id":907199171,
     "wof:placetype":"locality",

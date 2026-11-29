@@ -9,6 +9,19 @@
     "geom:bbox":"28.51557,63.05751,28.51557,63.05751",
     "geom:latitude":63.05751,
     "geom:longitude":28.51557,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Ilmola",
+    "gn:country_code":"FI",
+    "gn:dem":162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13207154,
+    "gn:latitude":63.05751,
+    "gn:longitude":28.51557,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Ilmola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199313 (Kaavi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13207154: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13207154"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025768,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ilmola",
     "wof:parent_id":907199313,
     "wof:placetype":"locality",

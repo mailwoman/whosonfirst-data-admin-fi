@@ -9,6 +9,19 @@
     "geom:bbox":"26.89469,63.89946,26.89469,63.89946",
     "geom:latitude":63.89946,
     "geom:longitude":26.89469,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Lahnalehto",
+    "gn:country_code":"FI",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13251485,
+    "gn:latitude":63.89946,
+    "gn:longitude":26.89469,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Lahnalehto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199359 (Vierema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13251485: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13251485"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026732,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lahnalehto",
     "wof:parent_id":907199359,
     "wof:placetype":"locality",

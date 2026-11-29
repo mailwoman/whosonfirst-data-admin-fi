@@ -9,6 +9,19 @@
     "geom:bbox":"21.97075,60.55353,21.97075,60.55353",
     "geom:latitude":60.55353,
     "geom:longitude":21.97075,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Peinikkala",
+    "gn:country_code":"FI",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12656419,
+    "gn:latitude":60.55353,
+    "gn:longitude":21.97075,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Peinikkala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198919 (Masku), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12656419: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12656419"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019129,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Peinikkala",
     "wof:parent_id":907198919,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"30.05185,62.63676,30.05185,62.63676",
     "geom:latitude":62.63676,
     "geom:longitude":30.05185,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Jukajoki",
+    "gn:country_code":"FI",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":655507,
+    "gn:latitude":62.63676,
+    "gn:longitude":30.05185,
+    "gn:modification_date":"2024-02-08",
+    "gn:name":"Jukajoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199445 (Kontiolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 655507: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/655507"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017164,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jukajoki",
     "wof:parent_id":907199445,
     "wof:placetype":"locality",

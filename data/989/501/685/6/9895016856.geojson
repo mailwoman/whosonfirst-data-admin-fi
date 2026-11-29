@@ -9,6 +9,19 @@
     "geom:bbox":"26.58835,62.99167,26.58835,62.99167",
     "geom:latitude":62.99167,
     "geom:longitude":26.58835,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"115",
+    "gn:asciiname":"Nilakanranta",
+    "gn:country_code":"FI",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":644650,
+    "gn:latitude":62.99167,
+    "gn:longitude":26.58835,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Nilakanranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199369 (Tervo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 644650: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/644650"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016856,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Nilakanranta",
     "wof:parent_id":907199369,
     "wof:placetype":"locality",

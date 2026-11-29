@@ -9,6 +9,19 @@
     "geom:bbox":"28.76911,67.71384,28.76911,67.71384",
     "geom:latitude":67.71384,
     "geom:longitude":28.76911,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Lattuna",
+    "gn:country_code":"FI",
+    "gn:dem":214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12791820,
+    "gn:latitude":67.71384,
+    "gn:longitude":28.76911,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Lattuna",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199579 (Savukoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12791820: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12791820"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021138,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lattuna",
     "wof:parent_id":907199579,
     "wof:placetype":"locality",

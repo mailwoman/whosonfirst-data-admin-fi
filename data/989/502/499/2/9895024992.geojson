@@ -9,6 +9,19 @@
     "geom:bbox":"27.44442,63.33921,27.44442,63.33921",
     "geom:latitude":63.33921,
     "geom:longitude":27.44442,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Humppi",
+    "gn:country_code":"FI",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13166226,
+    "gn:latitude":63.33921,
+    "gn:longitude":27.44442,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Humppi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199373 (Lapinlahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13166226: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13166226"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024992,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Humppi",
     "wof:parent_id":907199373,
     "wof:placetype":"locality",

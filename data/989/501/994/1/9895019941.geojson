@@ -9,6 +9,19 @@
     "geom:bbox":"27.18478,60.60898,27.18478,60.60898",
     "geom:latitude":60.60898,
     "geom:longitude":27.18478,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"082",
+    "gn:asciiname":"Uusimaki",
+    "gn:country_code":"FI",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12704736,
+    "gn:latitude":60.60898,
+    "gn:longitude":27.18478,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Uusim\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199723 (Hamina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12704736: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12704736"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019941,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Uusim\u00e4ki",
     "wof:parent_id":907199723,
     "wof:placetype":"locality",

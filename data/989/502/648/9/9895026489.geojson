@@ -9,6 +9,19 @@
     "geom:bbox":"26.39641,63.75374,26.39641,63.75374",
     "geom:latitude":63.75374,
     "geom:longitude":26.39641,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Sivulankangas",
+    "gn:country_code":"FI",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13243677,
+    "gn:latitude":63.75374,
+    "gn:longitude":26.39641,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Sivulankangas",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199481 (Kiuruvesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13243677: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13243677"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026489,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sivulankangas",
     "wof:parent_id":907199481,
     "wof:placetype":"locality",

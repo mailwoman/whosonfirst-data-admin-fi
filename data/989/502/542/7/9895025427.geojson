@@ -9,6 +9,19 @@
     "geom:bbox":"24.34012,64.16945,24.34012,64.16945",
     "geom:latitude":64.16945,
     "geom:longitude":24.34012,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Takkupera",
+    "gn:country_code":"FI",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13183789,
+    "gn:latitude":64.16945,
+    "gn:longitude":24.34012,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Takkuper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199429 (Alavieska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13183789: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13183789"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025427,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Takkuper\u00e4",
     "wof:parent_id":907199429,
     "wof:placetype":"locality",

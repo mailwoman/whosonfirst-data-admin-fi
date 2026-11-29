@@ -9,6 +9,18 @@
     "geom:bbox":"21.55745,61.24465,21.55745,61.24465",
     "geom:latitude":61.24465,
     "geom:longitude":21.55745,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Rannankulma",
+    "gn:country_code":"FI",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12591305,
+    "gn:latitude":61.24465,
+    "gn:longitude":21.55745,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Rannankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198669 (Eurajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12591305: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12591305"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018485,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rannankulma",
     "wof:parent_id":907198669,
     "wof:placetype":"locality",

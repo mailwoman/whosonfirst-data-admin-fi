@@ -9,6 +9,18 @@
     "geom:bbox":"26.53743,60.82636,26.53743,60.82636",
     "geom:latitude":60.82636,
     "geom:longitude":26.53743,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Hevossuo",
+    "gn:country_code":"FI",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11908281,
+    "gn:latitude":60.82636,
+    "gn:longitude":26.53743,
+    "gn:modification_date":"2023-12-12",
+    "gn:name":"Hevossuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198969 (Kouvola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11908281: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11908281"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017357,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hevossuo",
     "wof:parent_id":907198969,
     "wof:placetype":"locality",

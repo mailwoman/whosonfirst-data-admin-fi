@@ -9,6 +9,19 @@
     "geom:bbox":"29.1907,62.79483,29.1907,62.79483",
     "geom:latitude":62.79483,
     "geom:longitude":29.1907,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Perttilahti",
+    "gn:country_code":"FI",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13211678,
+    "gn:latitude":62.79483,
+    "gn:longitude":29.1907,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Perttilahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198859 (Outokumpu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13211678: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13211678"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025854,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Perttilahti",
     "wof:parent_id":907198859,
     "wof:placetype":"locality",

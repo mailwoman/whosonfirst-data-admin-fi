@@ -9,6 +9,19 @@
     "geom:bbox":"25.70797,64.89107,25.70797,64.89107",
     "geom:latitude":64.89107,
     "geom:longitude":25.70797,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Juurussuo",
+    "gn:country_code":"FI",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13327944,
+    "gn:latitude":64.89107,
+    "gn:longitude":25.70797,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Juurussuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199615 (Tyrnava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13327944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13327944"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026879,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Juurussuo",
     "wof:parent_id":907199615,
     "wof:placetype":"locality",

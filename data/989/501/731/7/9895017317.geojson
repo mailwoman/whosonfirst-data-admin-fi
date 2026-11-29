@@ -9,6 +9,19 @@
     "geom:bbox":"24.69624,60.39936,24.69624,60.39936",
     "geom:latitude":60.39936,
     "geom:longitude":24.69624,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Toukola",
+    "gn:country_code":"FI",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":7646238,
+    "gn:latitude":60.39936,
+    "gn:longitude":24.69624,
+    "gn:modification_date":"2014-09-25",
+    "gn:name":"Toukola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198599 (Nurmijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 7646238: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7646238"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017317,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Toukola",
     "wof:parent_id":907198599,
     "wof:placetype":"locality",

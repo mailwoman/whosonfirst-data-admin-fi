@@ -9,6 +9,19 @@
     "geom:bbox":"25.36751,61.67304,25.36751,61.67304",
     "geom:latitude":61.67304,
     "geom:longitude":25.36751,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Lattila",
+    "gn:country_code":"FI",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12879602,
+    "gn:latitude":61.67304,
+    "gn:longitude":25.36751,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"L\u00e4ttil\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198799 (Kuhmoinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12879602: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12879602"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022575,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"L\u00e4ttil\u00e4",
     "wof:parent_id":907198799,
     "wof:placetype":"locality",

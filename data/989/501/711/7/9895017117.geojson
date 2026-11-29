@@ -9,6 +9,19 @@
     "geom:bbox":"24.63311,63.83142,24.63311,63.83142",
     "geom:latitude":63.83142,
     "geom:longitude":24.63311,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Karjulanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":654001,
+    "gn:latitude":63.83142,
+    "gn:longitude":24.63311,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"Karjulanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199347 (Sievi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 654001: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/654001"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017117,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Karjulanm\u00e4ki",
     "wof:parent_id":907199347,
     "wof:placetype":"locality",

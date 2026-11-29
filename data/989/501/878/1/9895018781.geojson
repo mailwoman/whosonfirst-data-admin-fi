@@ -9,6 +9,19 @@
     "geom:bbox":"21.88763,61.42971,21.88763,61.42971",
     "geom:latitude":61.42971,
     "geom:longitude":21.88763,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Pappila",
+    "gn:country_code":"FI",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12625782,
+    "gn:latitude":61.42971,
+    "gn:longitude":21.88763,
+    "gn:modification_date":"2023-11-02",
+    "gn:name":"Pappila",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198905 (Ulvila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12625782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12625782"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018781,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pappila",
     "wof:parent_id":907198905,
     "wof:placetype":"locality",

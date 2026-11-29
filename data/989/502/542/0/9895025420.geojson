@@ -9,6 +9,19 @@
     "geom:bbox":"24.28211,64.23923,24.28211,64.23923",
     "geom:latitude":64.23923,
     "geom:longitude":24.28211,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Koutospera",
+    "gn:country_code":"FI",
+    "gn:dem":47,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13183716,
+    "gn:latitude":64.23923,
+    "gn:longitude":24.28211,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Koutosper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199429 (Alavieska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13183716: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13183716"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025420,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Koutosper\u00e4",
     "wof:parent_id":907199429,
     "wof:placetype":"locality",

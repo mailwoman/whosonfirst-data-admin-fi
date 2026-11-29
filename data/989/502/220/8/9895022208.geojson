@@ -9,6 +9,19 @@
     "geom:bbox":"22.59014,61.56472,22.59014,61.56472",
     "geom:latitude":61.56472,
     "geom:longitude":22.59014,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Heinolankulma",
+    "gn:country_code":"FI",
+    "gn:dem":70,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12856928,
+    "gn:latitude":61.56472,
+    "gn:longitude":22.59014,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Heinolankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199653 (Pori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12856928: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12856928"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022208,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Heinolankulma",
     "wof:parent_id":907199653,
     "wof:placetype":"locality",

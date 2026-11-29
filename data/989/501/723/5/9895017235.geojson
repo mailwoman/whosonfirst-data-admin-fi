@@ -9,6 +9,19 @@
     "geom:bbox":"25.89266,67.27075,25.89266,67.27075",
     "geom:latitude":67.27075,
     "geom:longitude":25.89266,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Heinaeperae",
+    "gn:country_code":"FI",
+    "gn:dem":205,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":658340,
+    "gn:latitude":67.27075,
+    "gn:longitude":25.89266,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Hein\u00e4per\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199561 (Sodankyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 658340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/658340"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017235,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hein\u00e4per\u00e4",
     "wof:parent_id":907199561,
     "wof:placetype":"locality",

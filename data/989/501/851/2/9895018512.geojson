@@ -9,6 +9,18 @@
     "geom:bbox":"24.14284,60.68602,24.14284,60.68602",
     "geom:latitude":60.68602,
     "geom:longitude":24.14284,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Myllykyla",
+    "gn:country_code":"FI",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12592491,
+    "gn:latitude":60.68602,
+    "gn:longitude":24.14284,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Myllykyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198573 (Loppi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12592491: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12592491"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018512,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Myllykyl\u00e4",
     "wof:parent_id":907198573,
     "wof:placetype":"locality",

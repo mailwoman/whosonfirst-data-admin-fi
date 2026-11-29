@@ -9,6 +9,19 @@
     "geom:bbox":"25.20927,60.39294,25.20927,60.39294",
     "geom:latitude":60.39294,
     "geom:longitude":25.20927,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Lonnbacka",
+    "gn:country_code":"FI",
+    "gn:dem":35,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12668925,
+    "gn:latitude":60.39294,
+    "gn:longitude":25.20927,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"L\u00f6nnbacka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198521 (Sipoo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12668925: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12668925"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019371,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"L\u00f6nnbacka",
     "wof:parent_id":907198521,
     "wof:placetype":"locality",

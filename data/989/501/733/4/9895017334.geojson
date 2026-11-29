@@ -9,6 +9,18 @@
     "geom:bbox":"26.39098,60.92679,26.39098,60.92679",
     "geom:latitude":60.92679,
     "geom:longitude":26.39098,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Niskaportti",
+    "gn:country_code":"FI",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11830396,
+    "gn:latitude":60.92679,
+    "gn:longitude":26.39098,
+    "gn:modification_date":"2023-11-09",
+    "gn:name":"Niskaportti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198619 (Iitti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11830396: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11830396"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017334,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Niskaportti",
     "wof:parent_id":907198619,
     "wof:placetype":"locality",

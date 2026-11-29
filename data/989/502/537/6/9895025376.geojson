@@ -9,6 +9,19 @@
     "geom:bbox":"24.33163,64.40408,24.33163,64.40408",
     "geom:latitude":64.40408,
     "geom:longitude":24.33163,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"174",
+    "gn:asciiname":"Ojakankaanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13181073,
+    "gn:latitude":64.40408,
+    "gn:longitude":24.33163,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Ojakankaanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199655 (Pyhajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13181073: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13181073"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025376,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ojakankaanm\u00e4ki",
     "wof:parent_id":907199655,
     "wof:placetype":"locality",

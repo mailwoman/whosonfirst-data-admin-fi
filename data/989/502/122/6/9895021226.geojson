@@ -9,6 +9,19 @@
     "geom:bbox":"29.95908,65.96768,29.95908,65.96768",
     "geom:latitude":65.96768,
     "geom:longitude":29.95908,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"178",
+    "gn:asciiname":"Pikku Kiviranta",
+    "gn:country_code":"FI",
+    "gn:dem":277,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12804249,
+    "gn:latitude":65.96768,
+    "gn:longitude":29.95908,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Pikku Kiviranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199519 (Kuusamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12804249: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12804249"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021226,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pikku Kiviranta",
     "wof:parent_id":907199519,
     "wof:placetype":"locality",

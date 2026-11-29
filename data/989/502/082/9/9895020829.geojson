@@ -9,6 +9,19 @@
     "geom:bbox":"29.50721,63.45956,29.50721,63.45956",
     "geom:latitude":63.45956,
     "geom:longitude":29.50721,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Saarivaara",
+    "gn:country_code":"FI",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12754102,
+    "gn:latitude":63.45956,
+    "gn:longitude":29.50721,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Saarivaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199409 (Nurmes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12754102: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12754102"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020829,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Saarivaara",
     "wof:parent_id":907199409,
     "wof:placetype":"locality",

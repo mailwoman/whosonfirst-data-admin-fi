@@ -9,6 +9,19 @@
     "geom:bbox":"25.17581,64.05255,25.17581,64.05255",
     "geom:latitude":64.05255,
     "geom:longitude":25.17581,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"175",
+    "gn:asciiname":"Loytolanpera",
+    "gn:country_code":"FI",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13225064,
+    "gn:latitude":64.05255,
+    "gn:longitude":25.17581,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"L\u00f6yt\u00f6l\u00e4nper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199471 (Haapavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13225064: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13225064"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026130,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"L\u00f6yt\u00f6l\u00e4nper\u00e4",
     "wof:parent_id":907199471,
     "wof:placetype":"locality",

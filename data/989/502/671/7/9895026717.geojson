@@ -9,6 +9,19 @@
     "geom:bbox":"27.73741,63.51588,27.73741,63.51588",
     "geom:latitude":63.51588,
     "geom:longitude":27.73741,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Rajamaki",
+    "gn:country_code":"FI",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13250850,
+    "gn:latitude":63.51588,
+    "gn:longitude":27.73741,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Rajam\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199331 (Sonkajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13250850: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13250850"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026717,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rajam\u00e4ki",
     "wof:parent_id":907199331,
     "wof:placetype":"locality",

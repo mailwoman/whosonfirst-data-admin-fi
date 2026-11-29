@@ -9,6 +9,19 @@
     "geom:bbox":"25.79002,61.22779,25.79002,61.22779",
     "geom:latitude":61.22779,
     "geom:longitude":25.79002,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Kotkaniemi",
+    "gn:country_code":"FI",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12839262,
+    "gn:latitude":61.22779,
+    "gn:longitude":25.79002,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Kotkaniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198691 (Asikkala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12839262: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12839262"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021818,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kotkaniemi",
     "wof:parent_id":907198691,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.51006,60.61346,21.51006,60.61346",
     "geom:latitude":60.61346,
     "geom:longitude":21.51006,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"024",
+    "gn:asciiname":"Korpi",
+    "gn:country_code":"FI",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13452703,
+    "gn:latitude":60.61346,
+    "gn:longitude":21.51006,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Korpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198635 (Taivassalo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13452703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13452703"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027421,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Korpi",
     "wof:parent_id":907198635,
     "wof:placetype":"locality",

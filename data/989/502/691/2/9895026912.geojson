@@ -9,6 +9,19 @@
     "geom:bbox":"26.01415,64.94965,26.01415,64.94965",
     "geom:latitude":64.94965,
     "geom:longitude":26.01415,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Sanginjoki",
+    "gn:country_code":"FI",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13329586,
+    "gn:latitude":64.94965,
+    "gn:longitude":26.01415,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Sanginjoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199477 (Muhos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13329586: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13329586"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026912,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sanginjoki",
     "wof:parent_id":907199477,
     "wof:placetype":"locality",

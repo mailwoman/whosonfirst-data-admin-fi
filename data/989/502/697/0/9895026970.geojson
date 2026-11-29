@@ -9,6 +9,19 @@
     "geom:bbox":"28.65669,64.07438,28.65669,64.07438",
     "geom:latitude":64.07438,
     "geom:longitude":28.65669,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Tipasjoki",
+    "gn:country_code":"FI",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13333134,
+    "gn:latitude":64.07438,
+    "gn:longitude":28.65669,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Tipasjoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199319 (Sotkamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13333134: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13333134"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026970,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tipasjoki",
     "wof:parent_id":907199319,
     "wof:placetype":"locality",

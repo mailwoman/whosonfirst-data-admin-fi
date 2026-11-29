@@ -9,6 +9,19 @@
     "geom:bbox":"22.0649,62.38704,22.0649,62.38704",
     "geom:latitude":62.38704,
     "geom:longitude":22.0649,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"141",
+    "gn:asciiname":"Hautalanloukko",
+    "gn:country_code":"FI",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12844972,
+    "gn:latitude":62.38704,
+    "gn:longitude":22.0649,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Hautalanloukko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199121 (Kauhajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12844972: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12844972"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021911,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hautalanloukko",
     "wof:parent_id":907199121,
     "wof:placetype":"locality",

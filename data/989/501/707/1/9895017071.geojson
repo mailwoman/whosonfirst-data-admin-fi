@@ -9,6 +9,19 @@
     "geom:bbox":"24.44023,63.20491,24.44023,63.20491",
     "geom:latitude":63.20491,
     "geom:longitude":24.44023,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Koivukoski",
+    "gn:country_code":"FI",
+    "gn:dem":166,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":652091,
+    "gn:latitude":63.20491,
+    "gn:longitude":24.44023,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Koivukoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199111 (Perho), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 652091: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/652091"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017071,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Koivukoski",
     "wof:parent_id":907199111,
     "wof:placetype":"locality",

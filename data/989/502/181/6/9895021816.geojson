@@ -9,6 +9,19 @@
     "geom:bbox":"25.91561,61.06855,25.91561,61.06855",
     "geom:latitude":61.06855,
     "geom:longitude":25.91561,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Parnamaki",
+    "gn:country_code":"FI",
+    "gn:dem":113,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12839212,
+    "gn:latitude":61.06855,
+    "gn:longitude":25.91561,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"P\u00e4rn\u00e4m\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198647 (Lahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12839212: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12839212"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021816,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"P\u00e4rn\u00e4m\u00e4ki",
     "wof:parent_id":907198647,
     "wof:placetype":"locality",

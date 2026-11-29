@@ -9,6 +9,19 @@
     "geom:bbox":"27.85678,61.02147,27.85678,61.02147",
     "geom:latitude":61.02147,
     "geom:longitude":27.85678,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Punkka",
+    "gn:country_code":"FI",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12698611,
+    "gn:latitude":61.02147,
+    "gn:longitude":27.85678,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Punkka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198959 (Lemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12698611: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12698611"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019783,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Punkka",
     "wof:parent_id":907198959,
     "wof:placetype":"locality",

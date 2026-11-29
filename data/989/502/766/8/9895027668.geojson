@@ -9,6 +9,19 @@
     "geom:bbox":"23.95224,66.11058,23.95224,66.11058",
     "geom:latitude":66.11058,
     "geom:longitude":23.95224,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Nivanpaa",
+    "gn:country_code":"FI",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13474740,
+    "gn:latitude":66.11058,
+    "gn:longitude":23.95224,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Nivanp\u00e4\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199557 (Tornio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13474740: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13474740"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027668,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Nivanp\u00e4\u00e4",
     "wof:parent_id":907199557,
     "wof:placetype":"locality",

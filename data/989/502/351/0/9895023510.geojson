@@ -9,6 +9,19 @@
     "geom:bbox":"27.06598,61.54119,27.06598,61.54119",
     "geom:latitude":61.54119,
     "geom:longitude":27.06598,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Tuukkala",
+    "gn:country_code":"FI",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12930639,
+    "gn:latitude":61.54119,
+    "gn:longitude":27.06598,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Tuukkala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198765 (Mikkeli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12930639: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12930639"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023510,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tuukkala",
     "wof:parent_id":907198765,
     "wof:placetype":"locality",

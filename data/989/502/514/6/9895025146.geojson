@@ -9,6 +9,19 @@
     "geom:bbox":"27.84297,63.111,27.84297,63.111",
     "geom:latitude":63.111,
     "geom:longitude":27.84297,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Vaivionniemi",
+    "gn:country_code":"FI",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13170087,
+    "gn:latitude":63.111,
+    "gn:longitude":27.84297,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Vaivionniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199425 (Siilinjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13170087: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13170087"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025146,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vaivionniemi",
     "wof:parent_id":907199425,
     "wof:placetype":"locality",

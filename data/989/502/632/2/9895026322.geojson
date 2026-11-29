@@ -9,6 +9,19 @@
     "geom:bbox":"25.20197,63.63221,25.20197,63.63221",
     "geom:latitude":63.63221,
     "geom:longitude":25.20197,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Jappipera",
+    "gn:country_code":"FI",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13231333,
+    "gn:latitude":63.63221,
+    "gn:longitude":25.20197,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"J\u00e4ppiper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199141 (Reisjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13231333: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13231333"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026322,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"J\u00e4ppiper\u00e4",
     "wof:parent_id":907199141,
     "wof:placetype":"locality",

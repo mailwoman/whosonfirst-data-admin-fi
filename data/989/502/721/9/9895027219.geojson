@@ -9,6 +9,19 @@
     "geom:bbox":"27.86985,65.42789,27.86985,65.42789",
     "geom:latitude":65.42789,
     "geom:longitude":27.86985,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"178",
+    "gn:asciiname":"Parviainen",
+    "gn:country_code":"FI",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13358799,
+    "gn:latitude":65.42789,
+    "gn:longitude":27.86985,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Parviainen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199503 (Taivalkoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13358799: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13358799"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027219,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Parviainen",
     "wof:parent_id":907199503,
     "wof:placetype":"locality",

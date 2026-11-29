@@ -9,6 +9,19 @@
     "geom:bbox":"25.21389,65.58039,25.21389,65.58039",
     "geom:latitude":65.58039,
     "geom:longitude":25.21389,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"173",
+    "gn:asciiname":"Ojala",
+    "gn:country_code":"FI",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13342802,
+    "gn:latitude":65.58039,
+    "gn:longitude":25.21389,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Ojala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199699 (Ii), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13342802: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13342802"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027092,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ojala",
     "wof:parent_id":907199699,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.05183,60.54886,25.05183,60.54886",
     "geom:latitude":60.54886,
     "geom:longitude":25.05183,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Kukkula",
+    "gn:country_code":"FI",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11979609,
+    "gn:latitude":60.54886,
+    "gn:longitude":25.05183,
+    "gn:modification_date":"2018-12-01",
+    "gn:name":"Kukkula",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198631 (Tuusula), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11979609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11979609"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017384,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kukkula",
     "wof:parent_id":907198631,
     "wof:placetype":"locality",

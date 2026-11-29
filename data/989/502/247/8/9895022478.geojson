@@ -9,6 +9,19 @@
     "geom:bbox":"25.0134,62.24182,25.0134,62.24182",
     "geom:latitude":62.24182,
     "geom:longitude":25.0134,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"133",
+    "gn:asciiname":"Huttula",
+    "gn:country_code":"FI",
+    "gn:dem":209,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12871651,
+    "gn:latitude":62.24182,
+    "gn:longitude":25.0134,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Huttula",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199179 (Keuruu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12871651: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12871651"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022478,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Huttula",
     "wof:parent_id":907199179,
     "wof:placetype":"locality",

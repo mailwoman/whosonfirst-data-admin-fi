@@ -9,6 +9,19 @@
     "geom:bbox":"25.57237,64.63324,25.57237,64.63324",
     "geom:latitude":64.63324,
     "geom:longitude":25.57237,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Vanhantienvarsi",
+    "gn:country_code":"FI",
+    "gn:dem":49,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13219075,
+    "gn:latitude":64.63324,
+    "gn:longitude":25.57237,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Vanhantienvarsi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199635 (Liminka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13219075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13219075"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025986,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vanhantienvarsi",
     "wof:parent_id":907199635,
     "wof:placetype":"locality",

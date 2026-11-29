@@ -9,6 +9,19 @@
     "geom:bbox":"30.50808,62.87452,30.50808,62.87452",
     "geom:latitude":62.87452,
     "geom:longitude":30.50808,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Vuotsa",
+    "gn:country_code":"FI",
+    "gn:dem":174,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12767760,
+    "gn:latitude":62.87452,
+    "gn:longitude":30.50808,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Vuotsa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199525 (Ilomantsi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12767760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12767760"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021022,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vuotsa",
     "wof:parent_id":907199525,
     "wof:placetype":"locality",

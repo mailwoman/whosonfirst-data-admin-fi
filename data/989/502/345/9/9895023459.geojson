@@ -9,6 +9,19 @@
     "geom:bbox":"28.40272,61.75805,28.40272,61.75805",
     "geom:latitude":61.75805,
     "geom:longitude":28.40272,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Levalahti",
+    "gn:country_code":"FI",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12928234,
+    "gn:latitude":61.75805,
+    "gn:longitude":28.40272,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Lev\u00e4lahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198787 (Sulkava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12928234: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12928234"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023459,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lev\u00e4lahti",
     "wof:parent_id":907198787,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.49063,61.96403,21.49063,61.96403",
     "geom:latitude":61.96403,
     "geom:longitude":21.49063,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Timmerheidi",
+    "gn:country_code":"FI",
+    "gn:dem":28,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12237794,
+    "gn:latitude":61.96403,
+    "gn:longitude":21.49063,
+    "gn:modification_date":"2021-05-20",
+    "gn:name":"Timmerheidi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198797 (Merikarvia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12237794: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12237794"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017457,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Timmerheidi",
     "wof:parent_id":907198797,
     "wof:placetype":"locality",

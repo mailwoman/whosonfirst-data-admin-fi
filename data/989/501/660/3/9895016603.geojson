@@ -9,6 +9,19 @@
     "geom:bbox":"23.78728,67.50785,23.78728,67.50785",
     "geom:latitude":67.50785,
     "geom:longitude":23.78728,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"196",
+    "gn:asciiname":"Tapojoki",
+    "gn:country_code":"FI",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":634901,
+    "gn:latitude":67.50785,
+    "gn:longitude":23.78728,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Tapojoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199583 (Kolari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 634901: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/634901"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016603,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tapojoki",
     "wof:parent_id":907199583,
     "wof:placetype":"locality",

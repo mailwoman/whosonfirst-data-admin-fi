@@ -9,6 +9,19 @@
     "geom:bbox":"26.76563,64.41993,26.76563,64.41993",
     "geom:latitude":64.41993,
     "geom:longitude":26.76563,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Saarenranta",
+    "gn:country_code":"FI",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13233146,
+    "gn:latitude":64.41993,
+    "gn:longitude":26.76563,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Saarenranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199621 (Vaala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13233146: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13233146"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026385,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Saarenranta",
     "wof:parent_id":907199621,
     "wof:placetype":"locality",

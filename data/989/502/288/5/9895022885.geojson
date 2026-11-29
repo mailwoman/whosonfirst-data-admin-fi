@@ -9,6 +9,19 @@
     "geom:bbox":"23.69803,61.94576,23.69803,61.94576",
     "geom:latitude":61.94576,
     "geom:longitude":23.69803,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Pyydysmaki",
+    "gn:country_code":"FI",
+    "gn:dem":181,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12895572,
+    "gn:latitude":61.94576,
+    "gn:longitude":23.69803,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Pyydysm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199275 (Ylojarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12895572: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12895572"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022885,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pyydysm\u00e4ki",
     "wof:parent_id":907199275,
     "wof:placetype":"locality",

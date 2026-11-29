@@ -9,6 +9,18 @@
     "geom:bbox":"22.68529,60.34859,22.68529,60.34859",
     "geom:latitude":60.34859,
     "geom:longitude":22.68529,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kavalo",
+    "gn:country_code":"FI",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12363340,
+    "gn:latitude":60.34859,
+    "gn:longitude":22.68529,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Kavalo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198941 (Sauvo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12363340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12363340"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017627,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kavalo",
     "wof:parent_id":907198941,
     "wof:placetype":"locality",

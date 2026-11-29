@@ -9,6 +9,19 @@
     "geom:bbox":"24.23685,61.45294,24.23685,61.45294",
     "geom:latitude":61.45294,
     "geom:longitude":24.23685,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Majaalahti",
+    "gn:country_code":"FI",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12825758,
+    "gn:latitude":61.45294,
+    "gn:longitude":24.23685,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Majaalahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199185 (Kangasala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12825758: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12825758"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021613,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Majaalahti",
     "wof:parent_id":907199185,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"30.3885,63.2321,30.3885,63.2321",
     "geom:latitude":63.2321,
     "geom:longitude":30.3885,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Haaravaara",
+    "gn:country_code":"FI",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12763556,
+    "gn:latitude":63.2321,
+    "gn:longitude":30.3885,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Haaravaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199605 (Lieksa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12763556: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12763556"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020933,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Haaravaara",
     "wof:parent_id":907199605,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.64832,64.57797,29.64832,64.57797",
     "geom:latitude":64.57797,
     "geom:longitude":29.64832,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Niemenkyla",
+    "gn:country_code":"FI",
+    "gn:dem":209,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12775177,
+    "gn:latitude":64.57797,
+    "gn:longitude":29.64832,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Niemenkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199507 (Kuhmo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12775177: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12775177"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021080,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Niemenkyl\u00e4",
     "wof:parent_id":907199507,
     "wof:placetype":"locality",

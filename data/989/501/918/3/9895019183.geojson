@@ -9,6 +9,19 @@
     "geom:bbox":"22.45867,60.49385,22.45867,60.49385",
     "geom:latitude":60.49385,
     "geom:longitude":22.45867,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Taatila",
+    "gn:country_code":"FI",
+    "gn:dem":35,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12657819,
+    "gn:latitude":60.49385,
+    "gn:longitude":22.45867,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Taatila",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199011 (Lieto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12657819: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12657819"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019183,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Taatila",
     "wof:parent_id":907199011,
     "wof:placetype":"locality",

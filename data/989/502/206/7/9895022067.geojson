@@ -9,6 +9,19 @@
     "geom:bbox":"22.04839,61.87692,22.04839,61.87692",
     "geom:latitude":61.87692,
     "geom:longitude":22.04839,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Kraankyla",
+    "gn:country_code":"FI",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12852288,
+    "gn:latitude":61.87692,
+    "gn:longitude":22.04839,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Kraankyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198809 (Siikainen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12852288: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12852288"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022067,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kraankyl\u00e4",
     "wof:parent_id":907198809,
     "wof:placetype":"locality",

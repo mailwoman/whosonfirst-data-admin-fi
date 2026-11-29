@@ -9,6 +9,19 @@
     "geom:bbox":"25.60663,64.94983,25.60663,64.94983",
     "geom:latitude":64.94983,
     "geom:longitude":25.60663,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Saaskensuo",
+    "gn:country_code":"FI",
+    "gn:dem":23,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13327812,
+    "gn:latitude":64.94983,
+    "gn:longitude":25.60663,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"S\u00e4\u00e4skensuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199459 (Oulu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13327812: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13327812"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026872,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"S\u00e4\u00e4skensuo",
     "wof:parent_id":907199459,
     "wof:placetype":"locality",

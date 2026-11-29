@@ -9,6 +9,18 @@
     "geom:bbox":"23.53707,60.1068,23.53707,60.1068",
     "geom:latitude":60.1068,
     "geom:longitude":23.53707,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Borgby",
+    "gn:country_code":"FI",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12331352,
+    "gn:latitude":60.1068,
+    "gn:longitude":23.53707,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Borgby",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199747 (Raasepori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12331352: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12331352"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017570,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Borgby",
     "wof:parent_id":907199747,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.86059,60.87386,25.86059,60.87386",
     "geom:latitude":60.87386,
     "geom:longitude":25.86059,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Metsaekulma",
+    "gn:country_code":"FI",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":646148,
+    "gn:latitude":60.87386,
+    "gn:longitude":25.86059,
+    "gn:modification_date":"2023-11-08",
+    "gn:name":"Mets\u00e4kulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198577 (Orimattila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 646148: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/646148"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016895,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mets\u00e4kulma",
     "wof:parent_id":907198577,
     "wof:placetype":"locality",

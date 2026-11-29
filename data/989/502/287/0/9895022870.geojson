@@ -9,6 +9,19 @@
     "geom:bbox":"23.36503,61.82106,23.36503,61.82106",
     "geom:latitude":61.82106,
     "geom:longitude":23.36503,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"061",
+    "gn:asciiname":"Laurilanpera",
+    "gn:country_code":"FI",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12894472,
+    "gn:latitude":61.82106,
+    "gn:longitude":23.36503,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Laurilanper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199297 (Ikaalinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12894472: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12894472"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022870,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Laurilanper\u00e4",
     "wof:parent_id":907199297,
     "wof:placetype":"locality",

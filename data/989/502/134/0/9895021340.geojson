@@ -9,6 +9,19 @@
     "geom:bbox":"23.33518,61.46001,23.33518,61.46001",
     "geom:latitude":61.46001,
     "geom:longitude":23.33518,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Kontaa",
+    "gn:country_code":"FI",
+    "gn:dem":56,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12818668,
+    "gn:latitude":61.46001,
+    "gn:longitude":23.33518,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Kontaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198999 (Nokia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12818668: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12818668"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021340,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kontaa",
     "wof:parent_id":907198999,
     "wof:placetype":"locality",

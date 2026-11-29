@@ -9,6 +9,19 @@
     "geom:bbox":"29.26218,61.93773,29.26218,61.93773",
     "geom:latitude":61.93773,
     "geom:longitude":29.26218,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Karsikkokivi",
+    "gn:country_code":"FI",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12743896,
+    "gn:latitude":61.93773,
+    "gn:longitude":29.26218,
+    "gn:modification_date":"2024-02-11",
+    "gn:name":"Karsikkokivi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198867 (Savonlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12743896: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12743896"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020726,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Karsikkokivi",
     "wof:parent_id":907198867,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"24.4221,60.36016,24.4221,60.36016",
     "geom:latitude":60.36016,
     "geom:longitude":24.4221,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Jattola",
+    "gn:country_code":"FI",
+    "gn:dem":62,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12588262,
+    "gn:latitude":60.36016,
+    "gn:longitude":24.4221,
+    "gn:modification_date":"2025-04-14",
+    "gn:name":"J\u00e4tt\u00f6l\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198595 (Vihti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12588262: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12588262"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018398,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"J\u00e4tt\u00f6l\u00e4",
     "wof:parent_id":907198595,
     "wof:placetype":"locality",

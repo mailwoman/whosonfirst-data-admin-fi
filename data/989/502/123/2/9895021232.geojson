@@ -9,6 +9,19 @@
     "geom:bbox":"27.01745,69.77684,27.01745,69.77684",
     "geom:latitude":69.77684,
     "geom:longitude":27.01745,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Patoniva",
+    "gn:country_code":"FI",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12805411,
+    "gn:latitude":69.77684,
+    "gn:longitude":27.01745,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Patoniva",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199575 (Utsjoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12805411: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12805411"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021232,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Patoniva",
     "wof:parent_id":907199575,
     "wof:placetype":"locality",

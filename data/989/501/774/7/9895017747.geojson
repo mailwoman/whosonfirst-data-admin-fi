@@ -9,6 +9,18 @@
     "geom:bbox":"23.49744,60.29513,23.49744,60.29513",
     "geom:latitude":60.29513,
     "geom:longitude":23.49744,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Torholankulma",
+    "gn:country_code":"FI",
+    "gn:dem":42,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12364531,
+    "gn:latitude":60.29513,
+    "gn:longitude":23.49744,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Torholankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198943 (Salo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12364531: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12364531"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017747,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Torholankulma",
     "wof:parent_id":907198943,
     "wof:placetype":"locality",

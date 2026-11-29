@@ -9,6 +9,19 @@
     "geom:bbox":"21.99373,61.96169,21.99373,61.96169",
     "geom:latitude":61.96169,
     "geom:longitude":21.99373,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Nokkosmaenkulma",
+    "gn:country_code":"FI",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12851535,
+    "gn:latitude":61.96169,
+    "gn:longitude":21.99373,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Nokkosm\u00e4enkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198873 (Honkajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12851535: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12851535"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022050,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Nokkosm\u00e4enkulma",
     "wof:parent_id":907198873,
     "wof:placetype":"locality",

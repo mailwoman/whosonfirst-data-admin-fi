@@ -9,6 +9,19 @@
     "geom:bbox":"26.84673,63.76107,26.84673,63.76107",
     "geom:latitude":63.76107,
     "geom:longitude":26.84673,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Riitalehto",
+    "gn:country_code":"FI",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13251745,
+    "gn:latitude":63.76107,
+    "gn:longitude":26.84673,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Riitalehto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199359 (Vierema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13251745: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13251745"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026745,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Riitalehto",
     "wof:parent_id":907199359,
     "wof:placetype":"locality",

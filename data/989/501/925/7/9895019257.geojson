@@ -9,6 +9,19 @@
     "geom:bbox":"25.03851,60.79274,25.03851,60.79274",
     "geom:latitude":60.79274,
     "geom:longitude":25.03851,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"052",
+    "gn:asciiname":"Kylainvali",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12665524,
+    "gn:latitude":60.79274,
+    "gn:longitude":25.03851,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Kyl\u00e4inv\u00e4li",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198561 (Hausjarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12665524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12665524"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019257,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kyl\u00e4inv\u00e4li",
     "wof:parent_id":907198561,
     "wof:placetype":"locality",

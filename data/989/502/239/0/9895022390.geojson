@@ -9,6 +9,19 @@
     "geom:bbox":"24.00157,62.10484,24.00157,62.10484",
     "geom:latitude":62.10484,
     "geom:longitude":24.00157,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"069",
+    "gn:asciiname":"Penkuranmaki",
+    "gn:country_code":"FI",
+    "gn:dem":137,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12866602,
+    "gn:latitude":62.10484,
+    "gn:longitude":24.00157,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Penkuranm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199295 (Ruovesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12866602: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12866602"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022390,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Penkuranm\u00e4ki",
     "wof:parent_id":907199295,
     "wof:placetype":"locality",

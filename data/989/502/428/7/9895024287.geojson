@@ -9,6 +9,19 @@
     "geom:bbox":"22.58366,62.76031,22.58366,62.76031",
     "geom:latitude":62.76031,
     "geom:longitude":22.58366,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Sihtola",
+    "gn:country_code":"FI",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13054341,
+    "gn:latitude":62.76031,
+    "gn:longitude":22.58366,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Sihtola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199003 (Ilmajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13054341: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13054341"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024287,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sihtola",
     "wof:parent_id":907199003,
     "wof:placetype":"locality",

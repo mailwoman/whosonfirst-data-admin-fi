@@ -9,6 +9,19 @@
     "geom:bbox":"22.76265,61.0998,22.76265,61.0998",
     "geom:latitude":61.0998,
     "geom:longitude":22.76265,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Ritakallionmaa",
+    "gn:country_code":"FI",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12820875,
+    "gn:latitude":61.0998,
+    "gn:longitude":22.76265,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Ritakallionmaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198933 (Huittinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12820875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12820875"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021421,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ritakallionmaa",
     "wof:parent_id":907198933,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"27.66098,61.2699,27.66098,61.2699",
     "geom:latitude":61.2699,
     "geom:longitude":27.66098,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Parranniemi",
+    "gn:country_code":"FI",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12836761,
+    "gn:latitude":61.2699,
+    "gn:longitude":27.66098,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Parranniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198759 (Savitaipale), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12836761: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12836761"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021786,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Parranniemi",
     "wof:parent_id":907198759,
     "wof:placetype":"locality",

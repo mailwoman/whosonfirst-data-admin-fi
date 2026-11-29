@@ -9,6 +9,19 @@
     "geom:bbox":"23.60809,63.44227,23.60809,63.44227",
     "geom:latitude":63.44227,
     "geom:longitude":23.60809,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Furu",
+    "gn:country_code":"FI",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":659906,
+    "gn:latitude":63.44227,
+    "gn:longitude":23.60809,
+    "gn:modification_date":"2024-07-10",
+    "gn:name":"Furu",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199669 (Kruunupyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 659906: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/659906"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017271,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Furu",
     "wof:parent_id":907199669,
     "wof:placetype":"locality",

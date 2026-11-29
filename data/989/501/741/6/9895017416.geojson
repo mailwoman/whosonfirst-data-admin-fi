@@ -9,6 +9,19 @@
     "geom:bbox":"22.68668,61.16437,22.68668,61.16437",
     "geom:latitude":61.16437,
     "geom:longitude":22.68668,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Vanhakoski",
+    "gn:country_code":"FI",
+    "gn:dem":54,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12225405,
+    "gn:latitude":61.16437,
+    "gn:longitude":22.68668,
+    "gn:modification_date":"2021-03-31",
+    "gn:name":"Vanhakoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198933 (Huittinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12225405: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12225405"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017416,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vanhakoski",
     "wof:parent_id":907198933,
     "wof:placetype":"locality",

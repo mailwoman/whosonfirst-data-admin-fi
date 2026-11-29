@@ -9,6 +9,19 @@
     "geom:bbox":"28.321,65.56655,28.321,65.56655",
     "geom:latitude":65.56655,
     "geom:longitude":28.321,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"178",
+    "gn:asciiname":"Haapovaara",
+    "gn:country_code":"FI",
+    "gn:dem":268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13391453,
+    "gn:latitude":65.56655,
+    "gn:longitude":28.321,
+    "gn:modification_date":"2025-06-14",
+    "gn:name":"Haapovaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199503 (Taivalkoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13391453: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13391453"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027404,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Haapovaara",
     "wof:parent_id":907199503,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.80754,61.28263,28.80754,61.28263",
     "geom:latitude":61.28263,
     "geom:longitude":28.80754,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"093",
+    "gn:asciiname":"Ukonsalmi",
+    "gn:country_code":"FI",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12715057,
+    "gn:latitude":61.28263,
+    "gn:longitude":28.80754,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Ukonsalmi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198791 (Ruokolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12715057: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12715057"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020076,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ukonsalmi",
     "wof:parent_id":907198791,
     "wof:placetype":"locality",

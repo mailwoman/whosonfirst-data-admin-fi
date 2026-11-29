@@ -9,6 +9,19 @@
     "geom:bbox":"21.90481,60.60435,21.90481,60.60435",
     "geom:latitude":60.60435,
     "geom:longitude":21.90481,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Orko-Vakkinen",
+    "gn:country_code":"FI",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12656304,
+    "gn:latitude":60.60435,
+    "gn:longitude":21.90481,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Orko-Vakkinen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198907 (Mynamaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12656304: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12656304"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019125,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Orko-Vakkinen",
     "wof:parent_id":907198907,
     "wof:placetype":"locality",

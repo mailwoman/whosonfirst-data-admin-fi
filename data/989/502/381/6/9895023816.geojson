@@ -9,6 +9,19 @@
     "geom:bbox":"23.93338,63.21712,23.93338,63.21712",
     "geom:latitude":63.21712,
     "geom:longitude":23.93338,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"146",
+    "gn:asciiname":"Puunappa",
+    "gn:country_code":"FI",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12944367,
+    "gn:latitude":63.21712,
+    "gn:longitude":23.93338,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Puunappa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199273 (Vimpeli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12944367: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12944367"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023816,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Puunappa",
     "wof:parent_id":907199273,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.04631,64.29502,25.04631,64.29502",
     "geom:latitude":64.29502,
     "geom:longitude":25.04631,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Hietalanpera",
+    "gn:country_code":"FI",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13220923,
+    "gn:latitude":64.29502,
+    "gn:longitude":25.04631,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Hietalanper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199517 (Oulainen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13220923: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13220923"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026039,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hietalanper\u00e4",
     "wof:parent_id":907199517,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.05125,64.00025,25.05125,64.00025",
     "geom:latitude":64.00025,
     "geom:longitude":25.05125,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Toppipuhto",
+    "gn:country_code":"FI",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13224885,
+    "gn:latitude":64.00025,
+    "gn:longitude":25.05125,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Toppipuhto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199629 (Nivala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13224885: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13224885"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026118,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Toppipuhto",
     "wof:parent_id":907199629,
     "wof:placetype":"locality",

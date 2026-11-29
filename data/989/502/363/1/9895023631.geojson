@@ -9,6 +9,19 @@
     "geom:bbox":"23.15313,63.39292,23.15313,63.39292",
     "geom:latitude":63.39292,
     "geom:longitude":23.15313,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Martensbacka",
+    "gn:country_code":"FI",
+    "gn:dem":61,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12937852,
+    "gn:latitude":63.39292,
+    "gn:longitude":23.15313,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"M\u00e5rtensbacka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199161 (Pedersoren kunta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12937852: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12937852"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023631,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00e5rtensbacka",
     "wof:parent_id":907199161,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.46028,61.47374,26.46028,61.47374",
     "geom:latitude":61.47374,
     "geom:longitude":26.46028,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Petaejaetorpat",
+    "gn:country_code":"FI",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12832144,
+    "gn:latitude":61.47374,
+    "gn:longitude":26.46028,
+    "gn:modification_date":"2025-02-14",
+    "gn:name":"Pet\u00e4j\u00e4torpat",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198743 (Pertunmaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12832144: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12832144"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021732,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pet\u00e4j\u00e4torpat",
     "wof:parent_id":907198743,
     "wof:placetype":"locality",

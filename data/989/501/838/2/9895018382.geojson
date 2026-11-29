@@ -9,6 +9,18 @@
     "geom:bbox":"24.40177,60.37422,24.40177,60.37422",
     "geom:latitude":60.37422,
     "geom:longitude":24.40177,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Lahti",
+    "gn:country_code":"FI",
+    "gn:dem":70,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12587907,
+    "gn:latitude":60.37422,
+    "gn:longitude":24.40177,
+    "gn:modification_date":"2025-04-14",
+    "gn:name":"Lahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198595 (Vihti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12587907: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12587907"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018382,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lahti",
     "wof:parent_id":907198595,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.5795,66.46278,26.5795,66.46278",
     "geom:latitude":66.46278,
     "geom:longitude":26.5795,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"191",
+    "gn:asciiname":"Vanttausjarvi",
+    "gn:country_code":"FI",
+    "gn:dem":163,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":632444,
+    "gn:latitude":66.46278,
+    "gn:longitude":26.5795,
+    "gn:modification_date":"2025-06-12",
+    "gn:name":"Vanttausj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199591 (Rovaniemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 632444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/632444"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016534,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vanttausj\u00e4rvi",
     "wof:parent_id":907199591,
     "wof:placetype":"locality",

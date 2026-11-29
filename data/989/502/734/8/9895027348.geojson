@@ -9,6 +9,19 @@
     "geom:bbox":"27.90665,66.58137,27.90665,66.58137",
     "geom:latitude":66.58137,
     "geom:longitude":27.90665,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Haaparanta",
+    "gn:country_code":"FI",
+    "gn:dem":155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13380017,
+    "gn:latitude":66.58137,
+    "gn:longitude":27.90665,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Haaparanta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199539 (Kemijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13380017: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13380017"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027348,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Haaparanta",
     "wof:parent_id":907199539,
     "wof:placetype":"locality",

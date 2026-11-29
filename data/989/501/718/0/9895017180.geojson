@@ -9,6 +9,19 @@
     "geom:bbox":"28.35711,62.55378,28.35711,62.55378",
     "geom:latitude":62.55378,
     "geom:longitude":28.35711,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"114",
+    "gn:asciiname":"Jaervenpaeae",
+    "gn:country_code":"FI",
+    "gn:dem":113,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":655974,
+    "gn:latitude":62.55378,
+    "gn:longitude":28.35711,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"J\u00e4rvenp\u00e4\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198899 (Leppavirta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 655974: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/655974"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017180,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"J\u00e4rvenp\u00e4\u00e4",
     "wof:parent_id":907198899,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.96247,64.08876,28.96247,64.08876",
     "geom:latitude":64.08876,
     "geom:longitude":28.96247,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Ojituspera",
+    "gn:country_code":"FI",
+    "gn:dem":172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13348821,
+    "gn:latitude":64.08876,
+    "gn:longitude":28.96247,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Ojitusper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199507 (Kuhmo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13348821: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13348821"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027189,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ojitusper\u00e4",
     "wof:parent_id":907199507,
     "wof:placetype":"locality",

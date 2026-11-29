@@ -9,6 +9,19 @@
     "geom:bbox":"28.57765,66.08958,28.57765,66.08958",
     "geom:latitude":66.08958,
     "geom:longitude":28.57765,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Puromaki",
+    "gn:country_code":"FI",
+    "gn:dem":255,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12797451,
+    "gn:latitude":66.08958,
+    "gn:longitude":28.57765,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Purom\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199533 (Posio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12797451: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12797451"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021168,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Purom\u00e4ki",
     "wof:parent_id":907199533,
     "wof:placetype":"locality",

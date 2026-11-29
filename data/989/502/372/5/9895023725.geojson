@@ -9,6 +9,19 @@
     "geom:bbox":"23.8227,63.4242,23.8227,63.4242",
     "geom:latitude":63.4242,
     "geom:longitude":23.8227,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Siponkoski",
+    "gn:country_code":"FI",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12941464,
+    "gn:latitude":63.4242,
+    "gn:longitude":23.8227,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Siponkoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199293 (Veteli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12941464: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12941464"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023725,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Siponkoski",
     "wof:parent_id":907199293,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"30.09731,61.95833,30.09731,61.95833",
     "geom:latitude":61.95833,
     "geom:longitude":30.09731,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"124",
+    "gn:asciiname":"Muserikko",
+    "gn:country_code":"FI",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12746048,
+    "gn:latitude":61.95833,
+    "gn:longitude":30.09731,
+    "gn:modification_date":"2024-02-11",
+    "gn:name":"Muserikko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198727 (Kitee), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12746048: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12746048"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020787,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Muserikko",
     "wof:parent_id":907198727,
     "wof:placetype":"locality",

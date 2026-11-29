@@ -9,6 +9,19 @@
     "geom:bbox":"22.51307,63.11201,22.51307,63.11201",
     "geom:latitude":63.11201,
     "geom:longitude":22.51307,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"152",
+    "gn:asciiname":"Ljudrabacken",
+    "gn:country_code":"FI",
+    "gn:dem":49,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13049774,
+    "gn:latitude":63.11201,
+    "gn:longitude":22.51307,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Ljudrabacken",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199763 (Voyri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13049774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13049774"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024212,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ljudrabacken",
     "wof:parent_id":907199763,
     "wof:placetype":"locality",

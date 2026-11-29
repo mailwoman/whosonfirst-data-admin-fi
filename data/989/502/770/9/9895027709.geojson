@@ -9,6 +9,19 @@
     "geom:bbox":"26.19781,67.40007,26.19781,67.40007",
     "geom:latitude":67.40007,
     "geom:longitude":26.19781,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Kuusikonkumpu",
+    "gn:country_code":"FI",
+    "gn:dem":210,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13482167,
+    "gn:latitude":67.40007,
+    "gn:longitude":26.19781,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Kuusikonkumpu",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199561 (Sodankyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13482167: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13482167"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027709,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kuusikonkumpu",
     "wof:parent_id":907199561,
     "wof:placetype":"locality",

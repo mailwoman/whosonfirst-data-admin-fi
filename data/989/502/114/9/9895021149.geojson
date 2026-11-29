@@ -9,6 +9,19 @@
     "geom:bbox":"28.74622,66.52634,28.74622,66.52634",
     "geom:latitude":66.52634,
     "geom:longitude":28.74622,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Jokiaho",
+    "gn:country_code":"FI",
+    "gn:dem":250,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12793894,
+    "gn:latitude":66.52634,
+    "gn:longitude":28.74622,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Jokiaho",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199555 (Salla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12793894: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12793894"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021149,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jokiaho",
     "wof:parent_id":907199555,
     "wof:placetype":"locality",

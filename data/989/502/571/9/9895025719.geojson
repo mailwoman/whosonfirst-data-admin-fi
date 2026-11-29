@@ -9,6 +9,19 @@
     "geom:bbox":"29.05219,63.40897,29.05219,63.40897",
     "geom:latitude":63.40897,
     "geom:longitude":29.05219,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Pelkolanvaara",
+    "gn:country_code":"FI",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13205323,
+    "gn:latitude":63.40897,
+    "gn:longitude":29.05219,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Pelkolanvaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199389 (Juuka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13205323: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13205323"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025719,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pelkolanvaara",
     "wof:parent_id":907199389,
     "wof:placetype":"locality",

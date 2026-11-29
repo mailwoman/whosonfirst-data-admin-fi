@@ -9,6 +9,19 @@
     "geom:bbox":"24.25901,63.43587,24.25901,63.43587",
     "geom:latitude":63.43587,
     "geom:longitude":24.25901,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Karhukorpi",
+    "gn:country_code":"FI",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13064113,
+    "gn:latitude":63.43587,
+    "gn:longitude":24.25901,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Karhukorpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199301 (Halsua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13064113: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13064113"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024426,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Karhukorpi",
     "wof:parent_id":907199301,
     "wof:placetype":"locality",

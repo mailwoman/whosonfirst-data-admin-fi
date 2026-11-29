@@ -9,6 +9,19 @@
     "geom:bbox":"25.99977,61.54337,25.99977,61.54337",
     "geom:latitude":61.54337,
     "geom:longitude":25.99977,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Metsakoski",
+    "gn:country_code":"FI",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12890823,
+    "gn:latitude":61.54337,
+    "gn:longitude":25.99977,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Mets\u00e4koski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198739 (Hartola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12890823: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12890823"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022799,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mets\u00e4koski",
     "wof:parent_id":907198739,
     "wof:placetype":"locality",

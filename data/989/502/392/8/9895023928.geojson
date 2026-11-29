@@ -9,6 +9,19 @@
     "geom:bbox":"23.64256,62.7721,23.64256,62.7721",
     "geom:latitude":62.7721,
     "geom:longitude":23.64256,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"144",
+    "gn:asciiname":"Uitonnurkka",
+    "gn:country_code":"FI",
+    "gn:dem":124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12947944,
+    "gn:latitude":62.7721,
+    "gn:longitude":23.64256,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Uitonnurkka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199291 (Kuortane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12947944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12947944"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023928,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Uitonnurkka",
     "wof:parent_id":907199291,
     "wof:placetype":"locality",

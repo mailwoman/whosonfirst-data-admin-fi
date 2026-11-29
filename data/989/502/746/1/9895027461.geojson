@@ -9,6 +9,19 @@
     "geom:bbox":"27.14537,63.21157,27.14537,63.21157",
     "geom:latitude":63.21157,
     "geom:longitude":27.14537,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Pohjois-Haatala",
+    "gn:country_code":"FI",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13457070,
+    "gn:latitude":63.21157,
+    "gn:longitude":27.14537,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Pohjois-Haatala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13457070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13457070"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027461,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pohjois-Haatala",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.2659,60.7771,26.2659,60.7771",
     "geom:latitude":60.7771,
     "geom:longitude":26.2659,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Anttila",
+    "gn:country_code":"FI",
+    "gn:dem":47,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":661113,
+    "gn:latitude":60.7771,
+    "gn:longitude":26.2659,
+    "gn:modification_date":"2022-07-30",
+    "gn:name":"Anttila",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198619 (Iitti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 661113: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/661113"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017291,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Anttila",
     "wof:parent_id":907198619,
     "wof:placetype":"locality",

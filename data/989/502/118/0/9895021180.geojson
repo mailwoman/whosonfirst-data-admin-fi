@@ -9,6 +9,19 @@
     "geom:bbox":"29.2056,66.09618,29.2056,66.09618",
     "geom:latitude":66.09618,
     "geom:longitude":29.2056,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"178",
+    "gn:asciiname":"Reposuo",
+    "gn:country_code":"FI",
+    "gn:dem":291,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12798470,
+    "gn:latitude":66.09618,
+    "gn:longitude":29.2056,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Reposuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199519 (Kuusamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12798470: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12798470"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021180,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Reposuo",
     "wof:parent_id":907199519,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.80588,63.91582,24.80588,63.91582",
     "geom:latitude":63.91582,
     "geom:longitude":24.80588,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Rajapera",
+    "gn:country_code":"FI",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":640047,
+    "gn:latitude":63.91582,
+    "gn:longitude":24.80588,
+    "gn:modification_date":"2025-02-18",
+    "gn:name":"Rajaper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199629 (Nivala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 640047: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/640047"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016745,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rajaper\u00e4",
     "wof:parent_id":907199629,
     "wof:placetype":"locality",

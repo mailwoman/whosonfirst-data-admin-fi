@@ -9,6 +9,19 @@
     "geom:bbox":"25.12231,61.47356,25.12231,61.47356",
     "geom:latitude":61.47356,
     "geom:longitude":25.12231,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Pippuri",
+    "gn:country_code":"FI",
+    "gn:dem":131,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12815197,
+    "gn:latitude":61.47356,
+    "gn:longitude":25.12231,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Pippuri",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198799 (Kuhmoinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12815197: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12815197"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021250,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pippuri",
     "wof:parent_id":907198799,
     "wof:placetype":"locality",

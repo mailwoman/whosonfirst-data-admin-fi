@@ -9,6 +9,19 @@
     "geom:bbox":"24.86288,63.33051,24.86288,63.33051",
     "geom:latitude":63.33051,
     "geom:longitude":24.86288,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"138",
+    "gn:asciiname":"Matkusjoki",
+    "gn:country_code":"FI",
+    "gn:dem":166,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13066103,
+    "gn:latitude":63.33051,
+    "gn:longitude":24.86288,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Matkusjoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199139 (Kinnula), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13066103: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13066103"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024445,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Matkusjoki",
     "wof:parent_id":907199139,
     "wof:placetype":"locality",

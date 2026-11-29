@@ -9,6 +9,19 @@
     "geom:bbox":"29.13681,61.42074,29.13681,61.42074",
     "geom:latitude":61.42074,
     "geom:longitude":29.13681,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"093",
+    "gn:asciiname":"Pekanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12716412,
+    "gn:latitude":61.42074,
+    "gn:longitude":29.13681,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Pekanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198791 (Ruokolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12716412: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12716412"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020103,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pekanm\u00e4ki",
     "wof:parent_id":907198791,
     "wof:placetype":"locality",

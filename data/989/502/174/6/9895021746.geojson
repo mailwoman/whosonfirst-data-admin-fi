@@ -9,6 +9,19 @@
     "geom:bbox":"26.95793,61.44291,26.95793,61.44291",
     "geom:latitude":61.44291,
     "geom:longitude":26.95793,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Vitikkamaki",
+    "gn:country_code":"FI",
+    "gn:dem":128,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12833948,
+    "gn:latitude":61.44291,
+    "gn:longitude":26.95793,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Vitikkam\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198721 (Mantyharju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12833948: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12833948"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021746,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vitikkam\u00e4ki",
     "wof:parent_id":907198721,
     "wof:placetype":"locality",

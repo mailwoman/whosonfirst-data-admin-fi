@@ -9,6 +9,19 @@
     "geom:bbox":"29.79297,61.73073,29.79297,61.73073",
     "geom:latitude":61.73073,
     "geom:longitude":29.79297,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"093",
+    "gn:asciiname":"Lamminahonsalo",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12712992,
+    "gn:latitude":61.73073,
+    "gn:longitude":29.79297,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Lamminahonsalo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198853 (Parikkala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12712992: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12712992"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020059,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lamminahonsalo",
     "wof:parent_id":907198853,
     "wof:placetype":"locality",

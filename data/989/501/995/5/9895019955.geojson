@@ -9,6 +9,19 @@
     "geom:bbox":"27.0539,60.55373,27.0539,60.55373",
     "geom:latitude":60.55373,
     "geom:longitude":27.0539,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"082",
+    "gn:asciiname":"Muuraskallio",
+    "gn:country_code":"FI",
+    "gn:dem":2,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12705472,
+    "gn:latitude":60.55373,
+    "gn:longitude":27.0539,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Muuraskallio",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199723 (Hamina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12705472: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12705472"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019955,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Muuraskallio",
     "wof:parent_id":907199723,
     "wof:placetype":"locality",

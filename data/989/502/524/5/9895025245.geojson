@@ -9,6 +9,19 @@
     "geom:bbox":"28.09765,62.91724,28.09765,62.91724",
     "geom:latitude":62.91724,
     "geom:longitude":28.09765,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Keihasniemi",
+    "gn:country_code":"FI",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13174310,
+    "gn:latitude":62.91724,
+    "gn:longitude":28.09765,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Keih\u00e4sniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13174310: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13174310"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025245,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Keih\u00e4sniemi",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

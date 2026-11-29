@@ -9,6 +9,19 @@
     "geom:bbox":"24.01242,60.29131,24.01242,60.29131",
     "geom:latitude":60.29131,
     "geom:longitude":24.01242,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Jantoniemi",
+    "gn:country_code":"FI",
+    "gn:dem":34,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12668177,
+    "gn:latitude":60.29131,
+    "gn:longitude":24.01242,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Jantoniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198655 (Lohja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12668177: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12668177"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019356,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jantoniemi",
     "wof:parent_id":907198655,
     "wof:placetype":"locality",

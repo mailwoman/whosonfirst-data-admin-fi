@@ -9,6 +9,19 @@
     "geom:bbox":"25.33349,64.11613,25.33349,64.11613",
     "geom:latitude":64.11613,
     "geom:longitude":25.33349,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"175",
+    "gn:asciiname":"Ryyppymaki",
+    "gn:country_code":"FI",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13225307,
+    "gn:latitude":64.11613,
+    "gn:longitude":25.33349,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Ryyppym\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199471 (Haapavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13225307: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13225307"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026135,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ryyppym\u00e4ki",
     "wof:parent_id":907199471,
     "wof:placetype":"locality",

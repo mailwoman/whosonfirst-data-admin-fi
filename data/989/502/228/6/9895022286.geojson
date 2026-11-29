@@ -9,6 +9,19 @@
     "geom:bbox":"23.591,62.30299,23.591,62.30299",
     "geom:latitude":62.30299,
     "geom:longitude":23.591,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"069",
+    "gn:asciiname":"Kummunmaki",
+    "gn:country_code":"FI",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12859286,
+    "gn:latitude":62.30299,
+    "gn:longitude":23.591,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Kummunm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199171 (Virrat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12859286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12859286"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022286,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kummunm\u00e4ki",
     "wof:parent_id":907199171,
     "wof:placetype":"locality",

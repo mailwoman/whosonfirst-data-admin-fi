@@ -9,6 +9,19 @@
     "geom:bbox":"28.81132,64.01486,28.81132,64.01486",
     "geom:latitude":64.01486,
     "geom:longitude":28.81132,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Herttuankyla",
+    "gn:country_code":"FI",
+    "gn:dem":161,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13348711,
+    "gn:latitude":64.01486,
+    "gn:longitude":28.81132,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Herttuankyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199319 (Sotkamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13348711: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13348711"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027187,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Herttuankyl\u00e4",
     "wof:parent_id":907199319,
     "wof:placetype":"locality",

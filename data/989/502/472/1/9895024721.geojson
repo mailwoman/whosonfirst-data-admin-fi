@@ -9,6 +9,19 @@
     "geom:bbox":"26.78546,63.30191,26.78546,63.30191",
     "geom:latitude":63.30191,
     "geom:longitude":26.78546,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Pitkakoski",
+    "gn:country_code":"FI",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13083916,
+    "gn:latitude":63.30191,
+    "gn:longitude":26.78546,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Pitk\u00e4koski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199287 (Pielavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13083916: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13083916"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024721,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pitk\u00e4koski",
     "wof:parent_id":907199287,
     "wof:placetype":"locality",

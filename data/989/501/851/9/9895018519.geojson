@@ -9,6 +9,18 @@
     "geom:bbox":"24.21042,60.5697,24.21042,60.5697",
     "geom:latitude":60.5697,
     "geom:longitude":24.21042,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Porhola",
+    "gn:country_code":"FI",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12592821,
+    "gn:latitude":60.5697,
+    "gn:longitude":24.21042,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"P\u00f6rh\u00f6l\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198539 (Karkkila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12592821: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12592821"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018519,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"P\u00f6rh\u00f6l\u00e4",
     "wof:parent_id":907198539,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"28.30873,64.13042,28.30873,64.13042",
     "geom:latitude":64.13042,
     "geom:longitude":28.30873,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"182",
+    "gn:asciiname":"Haapalanlahti",
+    "gn:country_code":"FI",
+    "gn:dem":164,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13332138,
+    "gn:latitude":64.13042,
+    "gn:longitude":28.30873,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Haapalanlahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199319 (Sotkamo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13332138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13332138"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026954,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Haapalanlahti",
     "wof:parent_id":907199319,
     "wof:placetype":"locality",

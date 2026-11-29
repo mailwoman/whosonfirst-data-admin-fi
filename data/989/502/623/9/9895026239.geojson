@@ -9,6 +9,19 @@
     "geom:bbox":"25.1971,63.95424,25.1971,63.95424",
     "geom:latitude":63.95424,
     "geom:longitude":25.1971,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Hernepuhto",
+    "gn:country_code":"FI",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13228937,
+    "gn:latitude":63.95424,
+    "gn:longitude":25.1971,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Hernepuhto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199629 (Nivala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13228937: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13228937"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026239,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hernepuhto",
     "wof:parent_id":907199629,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.47861,61.89488,21.47861,61.89488",
     "geom:latitude":61.89488,
     "geom:longitude":21.47861,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Praennaeinen",
+    "gn:country_code":"FI",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12237799,
+    "gn:latitude":61.89488,
+    "gn:longitude":21.47861,
+    "gn:modification_date":"2021-05-18",
+    "gn:name":"Pr\u00e4nn\u00e4inen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198797 (Merikarvia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12237799: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12237799"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017459,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pr\u00e4nn\u00e4inen",
     "wof:parent_id":907198797,
     "wof:placetype":"locality",

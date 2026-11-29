@@ -9,6 +9,19 @@
     "geom:bbox":"29.20159,64.54915,29.20159,64.54915",
     "geom:latitude":64.54915,
     "geom:longitude":29.20159,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Mantyvaara",
+    "gn:country_code":"FI",
+    "gn:dem":194,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13327365,
+    "gn:latitude":64.54915,
+    "gn:longitude":29.20159,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"M\u00e4ntyvaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199531 (Hyrynsalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13327365: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13327365"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026862,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00e4ntyvaara",
     "wof:parent_id":907199531,
     "wof:placetype":"locality",

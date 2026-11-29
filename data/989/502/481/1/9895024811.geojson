@@ -9,6 +9,19 @@
     "geom:bbox":"26.29689,62.94212,26.29689,62.94212",
     "geom:latitude":62.94212,
     "geom:longitude":26.29689,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"115",
+    "gn:asciiname":"Sydanmaa",
+    "gn:country_code":"FI",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13088701,
+    "gn:latitude":62.94212,
+    "gn:longitude":26.29689,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Syd\u00e4nmaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199263 (Vesanto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13088701: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13088701"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024811,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Syd\u00e4nmaa",
     "wof:parent_id":907199263,
     "wof:placetype":"locality",

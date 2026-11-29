@@ -9,6 +9,18 @@
     "geom:bbox":"23.28953,60.33274,23.28953,60.33274",
     "geom:latitude":60.33274,
     "geom:longitude":23.28953,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kiilianpaltta",
+    "gn:country_code":"FI",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12364643,
+    "gn:latitude":60.33274,
+    "gn:longitude":23.28953,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Kiili\u00e4npaltta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198943 (Salo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12364643: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12364643"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017752,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kiili\u00e4npaltta",
     "wof:parent_id":907198943,
     "wof:placetype":"locality",

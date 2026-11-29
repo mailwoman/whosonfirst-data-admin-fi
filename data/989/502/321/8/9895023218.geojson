@@ -9,6 +9,19 @@
     "geom:bbox":"29.0511,62.43139,29.0511,62.43139",
     "geom:latitude":62.43139,
     "geom:longitude":29.0511,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Lampu",
+    "gn:country_code":"FI",
+    "gn:dem":128,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12919642,
+    "gn:latitude":62.43139,
+    "gn:longitude":29.0511,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Lampu",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199027 (Heinavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12919642: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12919642"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023218,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lampu",
     "wof:parent_id":907199027,
     "wof:placetype":"locality",

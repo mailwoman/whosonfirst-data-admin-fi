@@ -9,6 +9,19 @@
     "geom:bbox":"23.07279,61.18425,23.07279,61.18425",
     "geom:latitude":61.18425,
     "geom:longitude":23.07279,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"068",
+    "gn:asciiname":"Kestilankulma",
+    "gn:country_code":"FI",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12821022,
+    "gn:latitude":61.18425,
+    "gn:longitude":23.07279,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Kestil\u00e4nkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198835 (Punkalaidun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12821022: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12821022"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021428,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kestil\u00e4nkulma",
     "wof:parent_id":907198835,
     "wof:placetype":"locality",

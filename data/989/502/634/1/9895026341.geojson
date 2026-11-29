@@ -9,6 +9,19 @@
     "geom:bbox":"25.46383,63.74772,25.46383,63.74772",
     "geom:latitude":63.74772,
     "geom:longitude":25.46383,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Valipuhto",
+    "gn:country_code":"FI",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13231892,
+    "gn:latitude":63.74772,
+    "gn:longitude":25.46383,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"V\u00e4lipuhto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199639 (Haapajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13231892: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13231892"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026341,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"V\u00e4lipuhto",
     "wof:parent_id":907199639,
     "wof:placetype":"locality",

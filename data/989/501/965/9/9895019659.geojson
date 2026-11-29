@@ -9,6 +9,19 @@
     "geom:bbox":"23.99842,61.27619,23.99842,61.27619",
     "geom:latitude":61.27619,
     "geom:longitude":23.99842,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"063",
+    "gn:asciiname":"Lotila",
+    "gn:country_code":"FI",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687272,
+    "gn:latitude":61.27619,
+    "gn:longitude":23.99842,
+    "gn:modification_date":"2023-12-20",
+    "gn:name":"Lotila",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199063 (Valkeakoski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687272: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687272"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019659,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lotila",
     "wof:parent_id":907199063,
     "wof:placetype":"locality",

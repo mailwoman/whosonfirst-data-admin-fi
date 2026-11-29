@@ -9,6 +9,19 @@
     "geom:bbox":"25.98257,60.62442,25.98257,60.62442",
     "geom:latitude":60.62442,
     "geom:longitude":25.98257,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"015",
+    "gn:asciiname":"Kreivila",
+    "gn:country_code":"FI",
+    "gn:dem":25,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12677412,
+    "gn:latitude":60.62442,
+    "gn:longitude":25.98257,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Kreivil\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198681 (Myrskyla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12677412: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12677412"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019541,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kreivil\u00e4",
     "wof:parent_id":907198681,
     "wof:placetype":"locality",

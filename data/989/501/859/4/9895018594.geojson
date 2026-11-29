@@ -9,6 +9,18 @@
     "geom:bbox":"22.67485,60.49374,22.67485,60.49374",
     "geom:latitude":60.49374,
     "geom:longitude":22.67485,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Siilila",
+    "gn:country_code":"FI",
+    "gn:dem":25,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12596602,
+    "gn:latitude":60.49374,
+    "gn:longitude":22.67485,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Siilil\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199209 (Paimio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12596602: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12596602"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018594,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Siilil\u00e4",
     "wof:parent_id":907199209,
     "wof:placetype":"locality",

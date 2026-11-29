@@ -9,6 +9,19 @@
     "geom:bbox":"28.89911,62.3911,28.89911,62.3911",
     "geom:latitude":62.3911,
     "geom:longitude":28.89911,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Lehtomaeki",
+    "gn:country_code":"FI",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":648490,
+    "gn:latitude":62.3911,
+    "gn:longitude":28.89911,
+    "gn:modification_date":"2024-07-10",
+    "gn:name":"Lehtom\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199027 (Heinavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 648490: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/648490"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016975,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lehtom\u00e4ki",
     "wof:parent_id":907199027,
     "wof:placetype":"locality",

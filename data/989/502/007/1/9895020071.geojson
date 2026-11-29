@@ -9,6 +9,19 @@
     "geom:bbox":"28.63378,61.25404,28.63378,61.25404",
     "geom:latitude":61.25404,
     "geom:longitude":28.63378,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"093",
+    "gn:asciiname":"Raikaanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":83,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12714575,
+    "gn:latitude":61.25404,
+    "gn:longitude":28.63378,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Raikaanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198791 (Ruokolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12714575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12714575"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020071,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Raikaanm\u00e4ki",
     "wof:parent_id":907198791,
     "wof:placetype":"locality",

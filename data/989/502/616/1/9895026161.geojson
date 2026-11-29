@@ -9,6 +9,19 @@
     "geom:bbox":"25.55024,64.13956,25.55024,64.13956",
     "geom:latitude":64.13956,
     "geom:longitude":25.55024,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"175",
+    "gn:asciiname":"Lehonsaari",
+    "gn:country_code":"FI",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13225985,
+    "gn:latitude":64.13956,
+    "gn:longitude":25.55024,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Lehonsaari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199471 (Haapavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13225985: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13225985"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026161,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lehonsaari",
     "wof:parent_id":907199471,
     "wof:placetype":"locality",

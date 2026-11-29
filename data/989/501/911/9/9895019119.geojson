@@ -9,6 +9,19 @@
     "geom:bbox":"25.51672,60.9306,25.51672,60.9306",
     "geom:latitude":60.9306,
     "geom:longitude":25.51672,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Hakosilta",
+    "gn:country_code":"FI",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12652324,
+    "gn:latitude":60.9306,
+    "gn:longitude":25.51672,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Hakosilta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198585 (Hollola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12652324: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12652324"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019119,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hakosilta",
     "wof:parent_id":907198585,
     "wof:placetype":"locality",

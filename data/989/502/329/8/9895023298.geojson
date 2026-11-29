@@ -9,6 +9,19 @@
     "geom:bbox":"27.55886,62.01839,27.55886,62.01839",
     "geom:latitude":62.01839,
     "geom:longitude":27.55886,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Kaarisuo",
+    "gn:country_code":"FI",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12922345,
+    "gn:latitude":62.01839,
+    "gn:longitude":27.55886,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Kaarisuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198761 (Juva), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12922345: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12922345"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023298,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kaarisuo",
     "wof:parent_id":907198761,
     "wof:placetype":"locality",

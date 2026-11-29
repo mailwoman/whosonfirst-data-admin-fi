@@ -9,6 +9,19 @@
     "geom:bbox":"24.4582,61.82397,24.4582,61.82397",
     "geom:latitude":61.82397,
     "geom:longitude":24.4582,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"069",
+    "gn:asciiname":"Koppelojarvi",
+    "gn:country_code":"FI",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12872906,
+    "gn:latitude":61.82397,
+    "gn:longitude":24.4582,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Koppeloj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199385 (Juupajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12872906: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12872906"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022491,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Koppeloj\u00e4rvi",
     "wof:parent_id":907199385,
     "wof:placetype":"locality",

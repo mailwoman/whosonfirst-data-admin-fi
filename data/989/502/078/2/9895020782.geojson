@@ -9,6 +9,19 @@
     "geom:bbox":"30.16205,61.99916,30.16205,61.99916",
     "geom:latitude":61.99916,
     "geom:longitude":30.16205,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"124",
+    "gn:asciiname":"Repola",
+    "gn:country_code":"FI",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12745987,
+    "gn:latitude":61.99916,
+    "gn:longitude":30.16205,
+    "gn:modification_date":"2024-02-11",
+    "gn:name":"Repola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198727 (Kitee), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12745987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12745987"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020782,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Repola",
     "wof:parent_id":907198727,
     "wof:placetype":"locality",

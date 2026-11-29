@@ -9,6 +9,19 @@
     "geom:bbox":"23.31471,61.44433,23.31471,61.44433",
     "geom:latitude":61.44433,
     "geom:longitude":23.31471,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Karjenmaa",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12818981,
+    "gn:latitude":61.44433,
+    "gn:longitude":23.31471,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"K\u00e4rjenmaa",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198999 (Nokia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12818981: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12818981"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021348,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00e4rjenmaa",
     "wof:parent_id":907198999,
     "wof:placetype":"locality",

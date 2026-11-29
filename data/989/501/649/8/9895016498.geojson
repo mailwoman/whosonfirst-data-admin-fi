@@ -9,6 +9,19 @@
     "geom:bbox":"22.62526,60.41969,22.62526,60.41969",
     "geom:latitude":60.41969,
     "geom:longitude":22.62526,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Viksberg",
+    "gn:country_code":"FI",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":631525,
+    "gn:latitude":60.41969,
+    "gn:longitude":22.62526,
+    "gn:modification_date":"2023-10-06",
+    "gn:name":"Viksberg",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199209 (Paimio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 631525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/631525"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016498,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Viksberg",
     "wof:parent_id":907199209,
     "wof:placetype":"locality",

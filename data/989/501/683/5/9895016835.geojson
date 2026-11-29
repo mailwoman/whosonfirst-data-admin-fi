@@ -9,6 +9,19 @@
     "geom:bbox":"29.29395,62.50275,29.29395,62.50275",
     "geom:latitude":62.50275,
     "geom:longitude":29.29395,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Ojalahti",
+    "gn:country_code":"FI",
+    "gn:dem":61,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":643924,
+    "gn:latitude":62.50275,
+    "gn:longitude":29.29395,
+    "gn:modification_date":"2024-02-08",
+    "gn:name":"Ojalahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198863 (Liperi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 643924: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/643924"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016835,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ojalahti",
     "wof:parent_id":907198863,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"30.76422,62.47086,30.76422,62.47086",
     "geom:latitude":62.47086,
     "geom:longitude":30.76422,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Louhivaara",
+    "gn:country_code":"FI",
+    "gn:dem":186,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12739822,
+    "gn:latitude":62.47086,
+    "gn:longitude":30.76422,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Louhivaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199609 (Joensuu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12739822: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12739822"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020593,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Louhivaara",
     "wof:parent_id":907199609,
     "wof:placetype":"locality",

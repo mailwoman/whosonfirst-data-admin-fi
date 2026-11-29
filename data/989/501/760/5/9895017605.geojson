@@ -9,6 +9,18 @@
     "geom:bbox":"23.10608,60.36418,23.10608,60.36418",
     "geom:latitude":60.36418,
     "geom:longitude":23.10608,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Karkka",
+    "gn:country_code":"FI",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12363186,
+    "gn:latitude":60.36418,
+    "gn:longitude":23.10608,
+    "gn:modification_date":"2022-01-20",
+    "gn:name":"K\u00e4rkk\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198943 (Salo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12363186: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12363186"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017605,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00e4rkk\u00e4",
     "wof:parent_id":907198943,
     "wof:placetype":"locality",

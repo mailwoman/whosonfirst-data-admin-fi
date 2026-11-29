@@ -9,6 +9,19 @@
     "geom:bbox":"29.96475,62.75104,29.96475,62.75104",
     "geom:latitude":62.75104,
     "geom:longitude":29.96475,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Ohonvaara",
+    "gn:country_code":"FI",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12765886,
+    "gn:latitude":62.75104,
+    "gn:longitude":29.96475,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Ohonvaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199445 (Kontiolahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12765886: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12765886"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020982,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ohonvaara",
     "wof:parent_id":907199445,
     "wof:placetype":"locality",

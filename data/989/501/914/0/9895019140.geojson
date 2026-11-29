@@ -9,6 +9,19 @@
     "geom:bbox":"21.76321,60.69304,21.76321,60.69304",
     "geom:latitude":60.69304,
     "geom:longitude":21.76321,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"024",
+    "gn:asciiname":"Tuomoinen",
+    "gn:country_code":"FI",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12656600,
+    "gn:latitude":60.69304,
+    "gn:longitude":21.76321,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Tuomoinen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198643 (Vehmaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12656600: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12656600"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019140,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tuomoinen",
     "wof:parent_id":907198643,
     "wof:placetype":"locality",

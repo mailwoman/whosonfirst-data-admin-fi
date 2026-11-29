@@ -9,6 +9,19 @@
     "geom:bbox":"21.37286,60.38165,21.37286,60.38165",
     "geom:latitude":60.38165,
     "geom:longitude":21.37286,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"021",
+    "gn:asciiname":"Dalen",
+    "gn:country_code":"FI",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12636660,
+    "gn:latitude":60.38165,
+    "gn:longitude":21.37286,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Dalen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199741 (Parainen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12636660: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12636660"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019050,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Dalen",
     "wof:parent_id":907199741,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.50525,62.88235,26.50525,62.88235",
     "geom:latitude":62.88235,
     "geom:longitude":26.50525,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"115",
+    "gn:asciiname":"Korholankyla",
+    "gn:country_code":"FI",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13089209,
+    "gn:latitude":62.88235,
+    "gn:longitude":26.50525,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Korholankyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199263 (Vesanto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13089209: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13089209"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024823,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Korholankyl\u00e4",
     "wof:parent_id":907199263,
     "wof:placetype":"locality",

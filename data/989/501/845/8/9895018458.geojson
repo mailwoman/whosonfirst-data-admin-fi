@@ -9,6 +9,18 @@
     "geom:bbox":"21.71348,61.11218,21.71348,61.11218",
     "geom:latitude":61.11218,
     "geom:longitude":21.71348,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Kylmakorpi",
+    "gn:country_code":"FI",
+    "gn:dem":34,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12590803,
+    "gn:latitude":61.11218,
+    "gn:longitude":21.71348,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Kylm\u00e4korpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198665 (Rauma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12590803: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12590803"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018458,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kylm\u00e4korpi",
     "wof:parent_id":907198665,
     "wof:placetype":"locality",

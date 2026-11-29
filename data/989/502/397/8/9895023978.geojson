@@ -9,6 +9,19 @@
     "geom:bbox":"23.15341,62.50305,23.15341,62.50305",
     "geom:latitude":62.50305,
     "geom:longitude":23.15341,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Korkiamaenloukko",
+    "gn:country_code":"FI",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12949931,
+    "gn:latitude":62.50305,
+    "gn:longitude":23.15341,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Korkiam\u00e4enloukko",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199285 (Seinajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12949931: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12949931"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023978,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Korkiam\u00e4enloukko",
     "wof:parent_id":907199285,
     "wof:placetype":"locality",

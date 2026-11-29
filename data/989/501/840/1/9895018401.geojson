@@ -9,6 +9,18 @@
     "geom:bbox":"24.37627,60.40079,24.37627,60.40079",
     "geom:latitude":60.40079,
     "geom:longitude":24.37627,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Metsakulma",
+    "gn:country_code":"FI",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12588329,
+    "gn:latitude":60.40079,
+    "gn:longitude":24.37627,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Mets\u00e4kulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198595 (Vihti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12588329: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12588329"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018401,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mets\u00e4kulma",
     "wof:parent_id":907198595,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.90659,63.06698,26.90659,63.06698",
     "geom:latitude":63.06698,
     "geom:longitude":26.90659,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"115",
+    "gn:asciiname":"Lummekangas",
+    "gn:country_code":"FI",
+    "gn:dem":112,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13087111,
+    "gn:latitude":63.06698,
+    "gn:longitude":26.90659,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Lummekangas",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199369 (Tervo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13087111: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13087111"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024779,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lummekangas",
     "wof:parent_id":907199369,
     "wof:placetype":"locality",

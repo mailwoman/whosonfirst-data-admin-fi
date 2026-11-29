@@ -9,6 +9,19 @@
     "geom:bbox":"29.62927,62.42466,29.62927,62.42466",
     "geom:latitude":62.42466,
     "geom:longitude":29.62927,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Paernaevaara",
+    "gn:country_code":"FI",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":642627,
+    "gn:latitude":62.42466,
+    "gn:longitude":29.62927,
+    "gn:modification_date":"2024-02-08",
+    "gn:name":"P\u00e4rn\u00e4vaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198863 (Liperi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 642627: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/642627"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016809,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"P\u00e4rn\u00e4vaara",
     "wof:parent_id":907198863,
     "wof:placetype":"locality",

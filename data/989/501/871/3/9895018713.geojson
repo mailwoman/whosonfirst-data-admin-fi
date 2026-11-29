@@ -9,6 +9,18 @@
     "geom:bbox":"23.15103,60.6223,23.15103,60.6223",
     "geom:latitude":60.6223,
     "geom:longitude":23.15103,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Hongisto",
+    "gn:country_code":"FI",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12602149,
+    "gn:latitude":60.6223,
+    "gn:longitude":23.15103,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Hongisto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199647 (Koski Tl), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12602149: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12602149"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018713,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hongisto",
     "wof:parent_id":907199647,
     "wof:placetype":"locality",

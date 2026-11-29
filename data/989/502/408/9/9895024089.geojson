@@ -9,6 +9,19 @@
     "geom:bbox":"22.60472,63.56212,22.60472,63.56212",
     "geom:latitude":63.56212,
     "geom:longitude":22.60472,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Vastantrask",
+    "gn:country_code":"FI",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13038320,
+    "gn:latitude":63.56212,
+    "gn:longitude":22.60472,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"V\u00e4stantr\u00e4sk",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199045 (Uusikaarlepyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13038320: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13038320"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024089,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"V\u00e4stantr\u00e4sk",
     "wof:parent_id":907199045,
     "wof:placetype":"locality",

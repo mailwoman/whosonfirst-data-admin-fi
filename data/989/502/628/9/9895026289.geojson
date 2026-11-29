@@ -9,6 +9,19 @@
     "geom:bbox":"24.68839,63.50961,24.68839,63.50961",
     "geom:latitude":63.50961,
     "geom:longitude":24.68839,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"161",
+    "gn:asciiname":"Pikku-Kannus",
+    "gn:country_code":"FI",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13230271,
+    "gn:latitude":63.50961,
+    "gn:longitude":24.68839,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Pikku-Kannus",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199175 (Lestijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13230271: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13230271"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026289,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pikku-Kannus",
     "wof:parent_id":907199175,
     "wof:placetype":"locality",

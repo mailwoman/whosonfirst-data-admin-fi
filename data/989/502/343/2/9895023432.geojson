@@ -9,6 +9,19 @@
     "geom:bbox":"28.13472,61.92249,28.13472,61.92249",
     "geom:latitude":61.92249,
     "geom:longitude":28.13472,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Myllymaki",
+    "gn:country_code":"FI",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12927411,
+    "gn:latitude":61.92249,
+    "gn:longitude":28.13472,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Myllym\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198761 (Juva), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12927411: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12927411"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023432,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Myllym\u00e4ki",
     "wof:parent_id":907198761,
     "wof:placetype":"locality",

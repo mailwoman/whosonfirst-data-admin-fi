@@ -9,6 +9,18 @@
     "geom:bbox":"22.69042,61.18594,22.69042,61.18594",
     "geom:latitude":61.18594,
     "geom:longitude":22.69042,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Huhkola",
+    "gn:country_code":"FI",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12595230,
+    "gn:latitude":61.18594,
+    "gn:longitude":22.69042,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Huhkola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198933 (Huittinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12595230: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12595230"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018559,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Huhkola",
     "wof:parent_id":907198933,
     "wof:placetype":"locality",

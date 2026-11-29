@@ -9,6 +9,19 @@
     "geom:bbox":"25.54434,64.87237,25.54434,64.87237",
     "geom:latitude":64.87237,
     "geom:longitude":25.54434,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Rajakorpi",
+    "gn:country_code":"FI",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13327919,
+    "gn:latitude":64.87237,
+    "gn:longitude":25.54434,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Rajakorpi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199479 (Kempele), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13327919: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13327919"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026875,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rajakorpi",
     "wof:parent_id":907199479,
     "wof:placetype":"locality",

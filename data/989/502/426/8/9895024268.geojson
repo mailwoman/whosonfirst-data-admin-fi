@@ -9,6 +9,19 @@
     "geom:bbox":"22.6462,62.92015,22.6462,62.92015",
     "geom:latitude":62.92015,
     "geom:longitude":22.6462,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Linna",
+    "gn:country_code":"FI",
+    "gn:dem":53,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13053998,
+    "gn:latitude":62.92015,
+    "gn:longitude":22.6462,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Linna",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199285 (Seinajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13053998: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13053998"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024268,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Linna",
     "wof:parent_id":907199285,
     "wof:placetype":"locality",

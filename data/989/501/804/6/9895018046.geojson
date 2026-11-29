@@ -9,6 +9,18 @@
     "geom:bbox":"22.85511,60.62247,22.85511,60.62247",
     "geom:latitude":60.62247,
     "geom:longitude":22.85511,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Riitsuo",
+    "gn:country_code":"FI",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12571083,
+    "gn:latitude":60.62247,
+    "gn:longitude":22.85511,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Riitsuo",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199259 (Marttila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12571083: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12571083"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018046,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Riitsuo",
     "wof:parent_id":907199259,
     "wof:placetype":"locality",

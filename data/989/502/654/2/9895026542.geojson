@@ -9,6 +9,19 @@
     "geom:bbox":"26.0023,63.73238,26.0023,63.73238",
     "geom:latitude":63.73238,
     "geom:longitude":26.0023,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Kaakkuri",
+    "gn:country_code":"FI",
+    "gn:dem":158,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13245603,
+    "gn:latitude":63.73238,
+    "gn:longitude":26.0023,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Kaakkuri",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199151 (Pyhajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13245603: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13245603"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026542,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kaakkuri",
     "wof:parent_id":907199151,
     "wof:placetype":"locality",

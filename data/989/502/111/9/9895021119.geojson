@@ -9,6 +9,19 @@
     "geom:bbox":"29.88619,64.21795,29.88619,64.21795",
     "geom:latitude":64.21795,
     "geom:longitude":29.88619,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Pitamavaara",
+    "gn:country_code":"FI",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12781960,
+    "gn:latitude":64.21795,
+    "gn:longitude":29.88619,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Pit\u00e4m\u00e4vaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199507 (Kuhmo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12781960: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12781960"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021119,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pit\u00e4m\u00e4vaara",
     "wof:parent_id":907199507,
     "wof:placetype":"locality",

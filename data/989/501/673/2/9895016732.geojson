@@ -9,6 +9,19 @@
     "geom:bbox":"28.31844,65.0104,28.31844,65.0104",
     "geom:latitude":65.0104,
     "geom:longitude":28.31844,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Rekelanvaara",
+    "gn:country_code":"FI",
+    "gn:dem":228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":639564,
+    "gn:latitude":65.0104,
+    "gn:longitude":28.31844,
+    "gn:modification_date":"2025-06-12",
+    "gn:name":"Rekel\u00e4nvaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199501 (Suomussalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 639564: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/639564"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016732,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rekel\u00e4nvaara",
     "wof:parent_id":907199501,
     "wof:placetype":"locality",

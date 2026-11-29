@@ -9,6 +9,19 @@
     "geom:bbox":"26.8598,62.50789,26.8598,62.50789",
     "geom:latitude":62.50789,
     "geom:longitude":26.8598,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"115",
+    "gn:asciiname":"Ihalaiskylae",
+    "gn:country_code":"FI",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493788,
+    "gn:latitude":62.50789,
+    "gn:longitude":26.8598,
+    "gn:modification_date":"2022-09-07",
+    "gn:name":"Ihalaiskyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198897 (Rautalampi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493788: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493788"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017783,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ihalaiskyl\u00e4",
     "wof:parent_id":907198897,
     "wof:placetype":"locality",

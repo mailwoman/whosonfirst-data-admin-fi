@@ -9,6 +9,19 @@
     "geom:bbox":"29.05217,63.49515,29.05217,63.49515",
     "geom:latitude":63.49515,
     "geom:longitude":29.05217,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Lukanpuro",
+    "gn:country_code":"FI",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13205366,
+    "gn:latitude":63.49515,
+    "gn:longitude":29.05217,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Lukanpuro",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199409 (Nurmes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13205366: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13205366"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025720,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lukanpuro",
     "wof:parent_id":907199409,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.42666,60.51019,21.42666,60.51019",
     "geom:latitude":60.51019,
     "geom:longitude":21.42666,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"024",
+    "gn:asciiname":"Laensikylae",
+    "gn:country_code":"FI",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12954387,
+    "gn:latitude":60.51019,
+    "gn:longitude":21.42666,
+    "gn:modification_date":"2024-08-07",
+    "gn:name":"L\u00e4nsikyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198611 (Kustavi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12954387: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12954387"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024088,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"L\u00e4nsikyl\u00e4",
     "wof:parent_id":907198611,
     "wof:placetype":"locality",

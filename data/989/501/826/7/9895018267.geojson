@@ -9,6 +9,18 @@
     "geom:bbox":"22.59211,60.59684,22.59211,60.59684",
     "geom:latitude":60.59684,
     "geom:longitude":22.59211,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Rahkalankulma",
+    "gn:country_code":"FI",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12582926,
+    "gn:latitude":60.59684,
+    "gn:longitude":22.59211,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Rahkalankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199011 (Lieto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12582926: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12582926"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018267,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rahkalankulma",
     "wof:parent_id":907199011,
     "wof:placetype":"locality",

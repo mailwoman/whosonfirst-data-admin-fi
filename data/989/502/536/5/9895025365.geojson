@@ -9,6 +9,19 @@
     "geom:bbox":"24.22556,64.27046,24.22556,64.27046",
     "geom:latitude":64.27046,
     "geom:longitude":24.22556,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"177",
+    "gn:asciiname":"Tammelanpera",
+    "gn:country_code":"FI",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13180702,
+    "gn:latitude":64.27046,
+    "gn:longitude":24.22556,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Tammelanper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199617 (Kalajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13180702: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13180702"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025365,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Tammelanper\u00e4",
     "wof:parent_id":907199617,
     "wof:placetype":"locality",

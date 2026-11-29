@@ -9,6 +9,19 @@
     "geom:bbox":"27.59137,60.95084,27.59137,60.95084",
     "geom:latitude":60.95084,
     "geom:longitude":27.59137,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"091",
+    "gn:asciiname":"Perala",
+    "gn:country_code":"FI",
+    "gn:dem":62,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12701851,
+    "gn:latitude":60.95084,
+    "gn:longitude":27.59137,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Per\u00e4l\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198953 (Luumaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12701851: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12701851"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019868,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Per\u00e4l\u00e4",
     "wof:parent_id":907198953,
     "wof:placetype":"locality",

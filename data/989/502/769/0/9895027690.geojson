@@ -9,6 +9,19 @@
     "geom:bbox":"25.20108,67.69393,25.20108,67.69393",
     "geom:latitude":67.69393,
     "geom:longitude":25.20108,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"196",
+    "gn:asciiname":"Siitonen",
+    "gn:country_code":"FI",
+    "gn:dem":202,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13479021,
+    "gn:latitude":67.69393,
+    "gn:longitude":25.20108,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Siitonen",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199565 (Kittila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13479021: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13479021"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027690,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Siitonen",
     "wof:parent_id":907199565,
     "wof:placetype":"locality",

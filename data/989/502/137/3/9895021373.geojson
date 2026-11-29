@@ -9,6 +9,19 @@
     "geom:bbox":"23.68115,61.27131,23.68115,61.27131",
     "geom:latitude":61.27131,
     "geom:longitude":23.68115,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Hakkila",
+    "gn:country_code":"FI",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12819753,
+    "gn:latitude":61.27131,
+    "gn:longitude":23.68115,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Hakkila",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198735 (Vesilahti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12819753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12819753"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021373,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hakkila",
     "wof:parent_id":907198735,
     "wof:placetype":"locality",

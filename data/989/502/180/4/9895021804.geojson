@@ -9,6 +9,19 @@
     "geom:bbox":"25.72592,61.23946,25.72592,61.23946",
     "geom:latitude":61.23946,
     "geom:longitude":25.72592,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Mustjarvi",
+    "gn:country_code":"FI",
+    "gn:dem":94,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12838641,
+    "gn:latitude":61.23946,
+    "gn:longitude":25.72592,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Mustj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198691 (Asikkala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12838641: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12838641"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021804,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mustj\u00e4rvi",
     "wof:parent_id":907198691,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.69234,61.60179,26.69234,61.60179",
     "geom:latitude":61.60179,
     "geom:longitude":26.69234,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Paavola",
+    "gn:country_code":"FI",
+    "gn:dem":128,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12892652,
+    "gn:latitude":61.60179,
+    "gn:longitude":26.69234,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Paavola",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198755 (Hirvensalmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12892652: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12892652"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022837,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Paavola",
     "wof:parent_id":907198755,
     "wof:placetype":"locality",

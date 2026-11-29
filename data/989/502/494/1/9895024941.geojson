@@ -9,6 +9,19 @@
     "geom:bbox":"26.6639,62.73583,26.6639,62.73583",
     "geom:latitude":62.73583,
     "geom:longitude":26.6639,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"115",
+    "gn:asciiname":"Kangaskyla",
+    "gn:country_code":"FI",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13094109,
+    "gn:latitude":62.73583,
+    "gn:longitude":26.6639,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Kangaskyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198897 (Rautalampi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13094109: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13094109"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024941,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kangaskyl\u00e4",
     "wof:parent_id":907198897,
     "wof:placetype":"locality",

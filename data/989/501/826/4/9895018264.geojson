@@ -9,6 +9,18 @@
     "geom:bbox":"22.67263,60.54689,22.67263,60.54689",
     "geom:latitude":60.54689,
     "geom:longitude":22.67263,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Hihna",
+    "gn:country_code":"FI",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12582916,
+    "gn:latitude":60.54689,
+    "gn:longitude":22.67263,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Hihna",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199011 (Lieto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12582916: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12582916"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018264,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hihna",
     "wof:parent_id":907199011,
     "wof:placetype":"locality",

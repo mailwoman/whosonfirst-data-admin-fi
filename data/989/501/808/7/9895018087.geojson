@@ -9,6 +9,18 @@
     "geom:bbox":"23.48014,60.58833,23.48014,60.58833",
     "geom:latitude":60.58833,
     "geom:longitude":23.48014,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Niinimaenkulma",
+    "gn:country_code":"FI",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12571814,
+    "gn:latitude":60.58833,
+    "gn:longitude":23.48014,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Niinim\u00e4enkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198549 (Somero), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12571814: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12571814"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018087,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Niinim\u00e4enkulma",
     "wof:parent_id":907198549,
     "wof:placetype":"locality",

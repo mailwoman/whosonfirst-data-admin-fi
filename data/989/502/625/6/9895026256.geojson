@@ -9,6 +9,19 @@
     "geom:bbox":"25.19421,63.82479,25.19421,63.82479",
     "geom:latitude":63.82479,
     "geom:longitude":25.19421,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Mokkipera",
+    "gn:country_code":"FI",
+    "gn:dem":73,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13229078,
+    "gn:latitude":63.82479,
+    "gn:longitude":25.19421,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"M\u00f6kkiper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199639 (Haapajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13229078: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13229078"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026256,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00f6kkiper\u00e4",
     "wof:parent_id":907199639,
     "wof:placetype":"locality",

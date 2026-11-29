@@ -9,6 +9,18 @@
     "geom:bbox":"23.84993,60.08805,23.84993,60.08805",
     "geom:latitude":60.08805,
     "geom:longitude":23.84993,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Finnbole",
+    "gn:country_code":"FI",
+    "gn:dem":42,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12590279,
+    "gn:latitude":60.08805,
+    "gn:longitude":23.84993,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Finnb\u00f6le",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198509 (Inkoo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12590279: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12590279"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018443,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Finnb\u00f6le",
     "wof:parent_id":907198509,
     "wof:placetype":"locality",

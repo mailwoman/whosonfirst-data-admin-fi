@@ -9,6 +9,19 @@
     "geom:bbox":"30.75227,62.85092,30.75227,62.85092",
     "geom:latitude":62.85092,
     "geom:longitude":30.75227,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Lampila",
+    "gn:country_code":"FI",
+    "gn:dem":176,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12768475,
+    "gn:latitude":62.85092,
+    "gn:longitude":30.75227,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Lampila",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199525 (Ilomantsi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12768475: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12768475"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021036,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lampila",
     "wof:parent_id":907199525,
     "wof:placetype":"locality",

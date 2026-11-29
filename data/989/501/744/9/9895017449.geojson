@@ -9,6 +9,19 @@
     "geom:bbox":"23.7583,60.28542,23.7583,60.28542",
     "geom:latitude":60.28542,
     "geom:longitude":23.7583,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Makkarjoki",
+    "gn:country_code":"FI",
+    "gn:dem":56,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12232543,
+    "gn:latitude":60.28542,
+    "gn:longitude":23.7583,
+    "gn:modification_date":"2021-04-17",
+    "gn:name":"Makkarjoki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198655 (Lohja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12232543: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12232543"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017449,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Makkarjoki",
     "wof:parent_id":907198655,
     "wof:placetype":"locality",

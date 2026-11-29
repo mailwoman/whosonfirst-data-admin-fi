@@ -9,6 +9,18 @@
     "geom:bbox":"22.64991,60.32736,22.64991,60.32736",
     "geom:latitude":60.32736,
     "geom:longitude":22.64991,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Vartsala",
+    "gn:country_code":"FI",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12596419,
+    "gn:latitude":60.32736,
+    "gn:longitude":22.64991,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Vartsala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198941 (Sauvo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12596419: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12596419"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018581,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vartsala",
     "wof:parent_id":907198941,
     "wof:placetype":"locality",

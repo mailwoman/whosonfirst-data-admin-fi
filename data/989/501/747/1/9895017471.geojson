@@ -9,6 +9,19 @@
     "geom:bbox":"21.38596,61.9641,21.38596,61.9641",
     "geom:latitude":61.9641,
     "geom:longitude":21.38596,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"043",
+    "gn:asciiname":"Mickasaendan",
+    "gn:country_code":"FI",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12238095,
+    "gn:latitude":61.9641,
+    "gn:longitude":21.38596,
+    "gn:modification_date":"2021-05-28",
+    "gn:name":"Mickas\u00e4ndan",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198797 (Merikarvia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12238095: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12238095"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017471,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Mickas\u00e4ndan",
     "wof:parent_id":907198797,
     "wof:placetype":"locality",

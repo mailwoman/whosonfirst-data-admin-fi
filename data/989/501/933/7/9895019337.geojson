@@ -9,6 +9,19 @@
     "geom:bbox":"24.22918,60.34133,24.22918,60.34133",
     "geom:latitude":60.34133,
     "geom:longitude":24.22918,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Koykkala",
+    "gn:country_code":"FI",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12667658,
+    "gn:latitude":60.34133,
+    "gn:longitude":24.22918,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"K\u00f6ykk\u00e4l\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198595 (Vihti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12667658: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12667658"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019337,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"K\u00f6ykk\u00e4l\u00e4",
     "wof:parent_id":907198595,
     "wof:placetype":"locality",

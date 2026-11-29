@@ -9,6 +9,19 @@
     "geom:bbox":"23.18127,61.81314,23.18127,61.81314",
     "geom:latitude":61.81314,
     "geom:longitude":23.18127,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"061",
+    "gn:asciiname":"Saukonpera",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12893912,
+    "gn:latitude":61.81314,
+    "gn:longitude":23.18127,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Saukonper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199297 (Ikaalinen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12893912: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12893912"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022862,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Saukonper\u00e4",
     "wof:parent_id":907199297,
     "wof:placetype":"locality",

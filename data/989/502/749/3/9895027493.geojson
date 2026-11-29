@@ -9,6 +9,19 @@
     "geom:bbox":"24.42842,66.64603,24.42842,66.64603",
     "geom:latitude":66.64603,
     "geom:longitude":24.42842,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"193",
+    "gn:asciiname":"Kaaraneskoski",
+    "gn:country_code":"FI",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13462883,
+    "gn:latitude":66.64603,
+    "gn:longitude":24.42842,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Kaaraneskoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199553 (Pello), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13462883: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13462883"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027493,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kaaraneskoski",
     "wof:parent_id":907199553,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.14052,60.29198,24.14052,60.29198",
     "geom:latitude":60.29198,
     "geom:longitude":24.14052,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Lehmijarvi",
+    "gn:country_code":"FI",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12667963,
+    "gn:latitude":60.29198,
+    "gn:longitude":24.14052,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Lehmij\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198655 (Lohja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12667963: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12667963"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019347,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lehmij\u00e4rvi",
     "wof:parent_id":907198655,
     "wof:placetype":"locality",

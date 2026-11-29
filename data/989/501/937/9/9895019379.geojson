@@ -9,6 +9,19 @@
     "geom:bbox":"24.27773,60.24121,24.27773,60.24121",
     "geom:latitude":60.24121,
     "geom:longitude":24.27773,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Niemenkyla",
+    "gn:country_code":"FI",
+    "gn:dem":37,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12669784,
+    "gn:latitude":60.24121,
+    "gn:longitude":24.27773,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Niemenkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198709 (Siuntio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12669784: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12669784"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019379,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Niemenkyl\u00e4",
     "wof:parent_id":907198709,
     "wof:placetype":"locality",

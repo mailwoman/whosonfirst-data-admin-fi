@@ -9,6 +9,18 @@
     "geom:bbox":"23.53471,60.62263,23.53471,60.62263",
     "geom:latitude":60.62263,
     "geom:longitude":23.53471,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kaislaranta",
+    "gn:country_code":"FI",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12602924,
+    "gn:latitude":60.62263,
+    "gn:longitude":23.53471,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Kaislaranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198549 (Somero), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12602924: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12602924"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018751,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kaislaranta",
     "wof:parent_id":907198549,
     "wof:placetype":"locality",

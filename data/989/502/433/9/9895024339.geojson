@@ -9,6 +9,19 @@
     "geom:bbox":"21.99378,62.56894,21.99378,62.56894",
     "geom:latitude":62.56894,
     "geom:longitude":21.99378,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"141",
+    "gn:asciiname":"Ojalanpaa",
+    "gn:country_code":"FI",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13055954,
+    "gn:latitude":62.56894,
+    "gn:longitude":21.99378,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Ojalanp\u00e4\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199665 (Teuva), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13055954: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13055954"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024339,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ojalanp\u00e4\u00e4",
     "wof:parent_id":907199665,
     "wof:placetype":"locality",

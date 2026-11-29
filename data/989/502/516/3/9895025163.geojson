@@ -9,6 +9,19 @@
     "geom:bbox":"28.02232,63.17646,28.02232,63.17646",
     "geom:latitude":63.17646,
     "geom:longitude":28.02232,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Laitisenmaki",
+    "gn:country_code":"FI",
+    "gn:dem":208,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13170677,
+    "gn:latitude":63.17646,
+    "gn:longitude":28.02232,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Laitisenm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13170677: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13170677"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025163,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Laitisenm\u00e4ki",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

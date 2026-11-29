@@ -9,6 +9,18 @@
     "geom:bbox":"22.91299,60.59157,22.91299,60.59157",
     "geom:latitude":60.59157,
     "geom:longitude":22.91299,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mantsala",
+    "gn:country_code":"FI",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12571263,
+    "gn:latitude":60.59157,
+    "gn:longitude":22.91299,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"M\u00e4nts\u00e4l\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199259 (Marttila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12571263: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12571263"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018059,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00e4nts\u00e4l\u00e4",
     "wof:parent_id":907199259,
     "wof:placetype":"locality",

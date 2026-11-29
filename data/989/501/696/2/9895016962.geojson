@@ -9,6 +9,19 @@
     "geom:bbox":"26.72965,63.32182,26.72965,63.32182",
     "geom:latitude":63.32182,
     "geom:longitude":26.72965,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Levaejaervi",
+    "gn:country_code":"FI",
+    "gn:dem":123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":648152,
+    "gn:latitude":63.32182,
+    "gn:longitude":26.72965,
+    "gn:modification_date":"2024-09-12",
+    "gn:name":"Lev\u00e4j\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199287 (Pielavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 648152: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/648152"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016962,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lev\u00e4j\u00e4rvi",
     "wof:parent_id":907199287,
     "wof:placetype":"locality",

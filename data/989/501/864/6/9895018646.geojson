@@ -9,7 +9,19 @@
     "geom:bbox":"25.13682,60.19289,25.13682,60.19289",
     "geom:latitude":60.19289,
     "geom:longitude":25.13682,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Kallahti",
+    "gn:country_code":"FI",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12599638,
+    "gn:latitude":60.19289,
+    "gn:longitude":25.13682,
+    "gn:modification_date":"2024-11-11",
+    "gn:name":"Kallahti",
     "gn:population":6854,
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1159321633 (Helsinki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12599638: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12599638"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +77,7 @@
         }
     ],
     "wof:id":9895018646,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kallahti",
     "wof:parent_id":1159321633,
     "wof:placetype":"locality",

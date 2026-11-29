@@ -9,6 +9,19 @@
     "geom:bbox":"21.97411,60.52717,21.97411,60.52717",
     "geom:latitude":60.52717,
     "geom:longitude":21.97411,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"023",
+    "gn:asciiname":"Ohensaari",
+    "gn:country_code":"FI",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":644068,
+    "gn:latitude":60.52717,
+    "gn:longitude":21.97411,
+    "gn:modification_date":"2026-03-22",
+    "gn:name":"Ohensaari",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198919 (Masku), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 644068: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/644068"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016839,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ohensaari",
     "wof:parent_id":907198919,
     "wof:placetype":"locality",

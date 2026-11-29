@@ -9,6 +9,19 @@
     "geom:bbox":"28.18336,61.57285,28.18336,61.57285",
     "geom:latitude":61.57285,
     "geom:longitude":28.18336,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Luukkosenkylae",
+    "gn:country_code":"FI",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":647294,
+    "gn:latitude":61.57285,
+    "gn:longitude":28.18336,
+    "gn:modification_date":"2024-07-10",
+    "gn:name":"Luukkosenkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198757 (Puumala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 647294: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/647294"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016934,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Luukkosenkyl\u00e4",
     "wof:parent_id":907198757,
     "wof:placetype":"locality",

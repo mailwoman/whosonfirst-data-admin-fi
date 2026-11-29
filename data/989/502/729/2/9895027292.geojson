@@ -9,6 +9,19 @@
     "geom:bbox":"27.66122,64.80073,27.66122,64.80073",
     "geom:latitude":64.80073,
     "geom:longitude":27.66122,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"181",
+    "gn:asciiname":"Vihajarvi",
+    "gn:country_code":"FI",
+    "gn:dem":160,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13369570,
+    "gn:latitude":64.80073,
+    "gn:longitude":27.66122,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Vihaj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199513 (Puolanka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13369570: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13369570"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027292,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Vihaj\u00e4rvi",
     "wof:parent_id":907199513,
     "wof:placetype":"locality",

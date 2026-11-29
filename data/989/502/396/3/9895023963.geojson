@@ -9,6 +9,19 @@
     "geom:bbox":"22.75989,62.669,22.75989,62.669",
     "geom:latitude":62.669,
     "geom:longitude":22.75989,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Sudenkyla",
+    "gn:country_code":"FI",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12949186,
+    "gn:latitude":62.669,
+    "gn:longitude":22.75989,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Sudenkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199003 (Ilmajoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12949186: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12949186"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023963,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sudenkyl\u00e4",
     "wof:parent_id":907199003,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.09048,61.41886,24.09048,61.41886",
     "geom:latitude":61.41886,
     "geom:longitude":24.09048,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Vietava",
+    "gn:country_code":"FI",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12825690,
+    "gn:latitude":61.41886,
+    "gn:longitude":24.09048,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Viet\u00e4v\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199185 (Kangasala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12825690: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12825690"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021611,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Viet\u00e4v\u00e4",
     "wof:parent_id":907199185,
     "wof:placetype":"locality",

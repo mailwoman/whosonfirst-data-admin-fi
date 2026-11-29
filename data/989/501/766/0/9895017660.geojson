@@ -9,6 +9,18 @@
     "geom:bbox":"22.7144,60.47191,22.7144,60.47191",
     "geom:latitude":60.47191,
     "geom:longitude":22.7144,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Seppala",
+    "gn:country_code":"FI",
+    "gn:dem":19,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12363458,
+    "gn:latitude":60.47191,
+    "gn:longitude":22.7144,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Sepp\u00e4l\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199209 (Paimio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12363458: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12363458"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017660,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sepp\u00e4l\u00e4",
     "wof:parent_id":907199209,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"27.49047,63.76743,27.49047,63.76743",
     "geom:latitude":63.76743,
     "geom:longitude":27.49047,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"111",
+    "gn:asciiname":"Toivakkokoski",
+    "gn:country_code":"FI",
+    "gn:dem":124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13244808,
+    "gn:latitude":63.76743,
+    "gn:longitude":27.49047,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Toivakkokoski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199331 (Sonkajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13244808: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13244808"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026531,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Toivakkokoski",
     "wof:parent_id":907199331,
     "wof:placetype":"locality",

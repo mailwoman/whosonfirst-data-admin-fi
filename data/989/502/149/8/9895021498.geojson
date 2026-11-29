@@ -9,6 +9,19 @@
     "geom:bbox":"23.70094,61.0213,23.70094,61.0213",
     "geom:latitude":61.0213,
     "geom:longitude":23.70094,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"063",
+    "gn:asciiname":"Ikaala",
+    "gn:country_code":"FI",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12822240,
+    "gn:latitude":61.0213,
+    "gn:longitude":23.70094,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Ikaala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198841 (Urjala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12822240: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12822240"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021498,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ikaala",
     "wof:parent_id":907198841,
     "wof:placetype":"locality",

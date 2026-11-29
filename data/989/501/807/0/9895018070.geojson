@@ -9,6 +9,18 @@
     "geom:bbox":"23.40062,60.54781,23.40062,60.54781",
     "geom:latitude":60.54781,
     "geom:longitude":23.40062,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Juvankoskenkulma",
+    "gn:country_code":"FI",
+    "gn:dem":67,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12571564,
+    "gn:latitude":60.54781,
+    "gn:longitude":23.40062,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Juvankoskenkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198943 (Salo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12571564: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12571564"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018070,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Juvankoskenkulma",
     "wof:parent_id":907198943,
     "wof:placetype":"locality",

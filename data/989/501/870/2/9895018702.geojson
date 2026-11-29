@@ -9,6 +9,18 @@
     "geom:bbox":"23.78426,60.80722,23.78426,60.80722",
     "geom:latitude":60.80722,
     "geom:longitude":23.78426,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Hevoniemi",
+    "gn:country_code":"FI",
+    "gn:dem":104,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12601755,
+    "gn:latitude":60.80722,
+    "gn:longitude":23.78426,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Hevoniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198581 (Tammela), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12601755: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12601755"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018702,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hevoniemi",
     "wof:parent_id":907198581,
     "wof:placetype":"locality",

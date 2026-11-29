@@ -9,6 +9,18 @@
     "geom:bbox":"21.70508,60.4386,21.70508,60.4386",
     "geom:latitude":60.4386,
     "geom:longitude":21.70508,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Haukka",
+    "gn:country_code":"FI",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12360726,
+    "gn:latitude":60.4386,
+    "gn:longitude":21.70508,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Haukka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198913 (Naantali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12360726: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12360726"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017582,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Haukka",
     "wof:parent_id":907198913,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.16764,59.89628,23.16764,59.89628",
     "geom:latitude":59.89628,
     "geom:longitude":23.16764,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"014",
+    "gn:asciiname":"Anckars",
+    "gn:country_code":"FI",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12675632,
+    "gn:latitude":59.89628,
+    "gn:longitude":23.16764,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Anckars",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198505 (Hanko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12675632: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12675632"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019485,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Anckars",
     "wof:parent_id":907198505,
     "wof:placetype":"locality",

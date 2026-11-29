@@ -9,6 +9,19 @@
     "geom:bbox":"22.37917,61.7667,22.37917,61.7667",
     "geom:latitude":61.7667,
     "geom:longitude":22.37917,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Karhoismaja",
+    "gn:country_code":"FI",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12852731,
+    "gn:latitude":61.7667,
+    "gn:longitude":22.37917,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Karhoismaja",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199299 (Kankaanpaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12852731: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12852731"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022084,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Karhoismaja",
     "wof:parent_id":907199299,
     "wof:placetype":"locality",

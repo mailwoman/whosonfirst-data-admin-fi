@@ -9,6 +9,19 @@
     "geom:bbox":"28.42455,62.46483,28.42455,62.46483",
     "geom:latitude":62.46483,
     "geom:longitude":28.42455,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Saarimaki",
+    "gn:country_code":"FI",
+    "gn:dem":148,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12912251,
+    "gn:latitude":62.46483,
+    "gn:longitude":28.42455,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Saarim\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199027 (Heinavesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12912251: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12912251"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022998,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Saarim\u00e4ki",
     "wof:parent_id":907199027,
     "wof:placetype":"locality",

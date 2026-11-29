@@ -9,6 +9,19 @@
     "geom:bbox":"24.78103,60.58326,24.78103,60.58326",
     "geom:latitude":60.58326,
     "geom:longitude":24.78103,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Rauhala",
+    "gn:country_code":"FI",
+    "gn:dem":117,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12667135,
+    "gn:latitude":60.58326,
+    "gn:longitude":24.78103,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Rauhala",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198603 (Hyvinkaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12667135: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12667135"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019312,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Rauhala",
     "wof:parent_id":907198603,
     "wof:placetype":"locality",

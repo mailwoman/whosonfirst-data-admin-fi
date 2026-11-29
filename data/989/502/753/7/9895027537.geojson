@@ -9,6 +9,19 @@
     "geom:bbox":"23.69539,66.36458,23.69539,66.36458",
     "geom:latitude":66.36458,
     "geom:longitude":23.69539,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"193",
+    "gn:asciiname":"Purasenvaara",
+    "gn:country_code":"FI",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13467636,
+    "gn:latitude":66.36458,
+    "gn:longitude":23.69539,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Purasenvaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199549 (Ylitornio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13467636: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13467636"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027537,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Purasenvaara",
     "wof:parent_id":907199549,
     "wof:placetype":"locality",

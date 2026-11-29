@@ -9,6 +9,19 @@
     "geom:bbox":"29.19546,62.64388,29.19546,62.64388",
     "geom:latitude":62.64388,
     "geom:longitude":29.19546,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"122",
+    "gn:asciiname":"Kangasranta",
+    "gn:country_code":"FI",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13214613,
+    "gn:latitude":62.64388,
+    "gn:longitude":29.19546,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Kangasranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198863 (Liperi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13214613: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13214613"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025911,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kangasranta",
     "wof:parent_id":907198863,
     "wof:placetype":"locality",

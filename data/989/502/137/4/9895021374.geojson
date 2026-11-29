@@ -9,6 +9,19 @@
     "geom:bbox":"23.62899,61.38247,23.62899,61.38247",
     "geom:latitude":61.38247,
     "geom:longitude":23.62899,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Peralankulma",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12819828,
+    "gn:latitude":61.38247,
+    "gn:longitude":23.62899,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Per\u00e4l\u00e4nkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199279 (Lempaala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12819828: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12819828"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021374,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Per\u00e4l\u00e4nkulma",
     "wof:parent_id":907199279,
     "wof:placetype":"locality",

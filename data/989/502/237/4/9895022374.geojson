@@ -9,6 +9,19 @@
     "geom:bbox":"23.52998,62.06075,23.52998,62.06075",
     "geom:latitude":62.06075,
     "geom:longitude":23.52998,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"064",
+    "gn:asciiname":"Perakunta",
+    "gn:country_code":"FI",
+    "gn:dem":208,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12865869,
+    "gn:latitude":62.06075,
+    "gn:longitude":23.52998,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Per\u00e4kunta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199275 (Ylojarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12865869: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12865869"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022374,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Per\u00e4kunta",
     "wof:parent_id":907199275,
     "wof:placetype":"locality",

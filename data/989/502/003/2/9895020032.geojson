@@ -9,6 +9,19 @@
     "geom:bbox":"29.72526,61.69924,29.72526,61.69924",
     "geom:latitude":61.69924,
     "geom:longitude":29.72526,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"093",
+    "gn:asciiname":"Selanne",
+    "gn:country_code":"FI",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12712245,
+    "gn:latitude":61.69924,
+    "gn:longitude":29.72526,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Sel\u00e4nne",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198853 (Parikkala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12712245: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12712245"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020032,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sel\u00e4nne",
     "wof:parent_id":907198853,
     "wof:placetype":"locality",

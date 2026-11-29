@@ -9,6 +9,19 @@
     "geom:bbox":"28.98601,62.22981,28.98601,62.22981",
     "geom:latitude":62.22981,
     "geom:longitude":28.98601,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"103",
+    "gn:asciiname":"Leipaemaeki",
+    "gn:country_code":"FI",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":648420,
+    "gn:latitude":62.22981,
+    "gn:longitude":28.98601,
+    "gn:modification_date":"2021-04-12",
+    "gn:name":"Leip\u00e4m\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198867 (Savonlinna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 648420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/648420"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016973,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Leip\u00e4m\u00e4ki",
     "wof:parent_id":907198867,
     "wof:placetype":"locality",

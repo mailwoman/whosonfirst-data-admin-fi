@@ -9,6 +9,19 @@
     "geom:bbox":"28.63588,62.82006,28.63588,62.82006",
     "geom:latitude":62.82006,
     "geom:longitude":28.63588,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"113",
+    "gn:asciiname":"Susijarvi",
+    "gn:country_code":"FI",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13209967,
+    "gn:latitude":62.82006,
+    "gn:longitude":28.63588,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Susij\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199053 (Tuusniemi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13209967: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13209967"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025827,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Susij\u00e4rvi",
     "wof:parent_id":907199053,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"23.50844,60.12374,23.50844,60.12374",
     "geom:latitude":60.12374,
     "geom:longitude":23.50844,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Lovdal",
+    "gn:country_code":"FI",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12331353,
+    "gn:latitude":60.12374,
+    "gn:longitude":23.50844,
+    "gn:modification_date":"2022-01-20",
+    "gn:name":"L\u00f6vdal",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199747 (Raasepori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12331353: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12331353"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895017571,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"L\u00f6vdal",
     "wof:parent_id":907199747,
     "wof:placetype":"locality",

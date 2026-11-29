@@ -9,6 +9,18 @@
     "geom:bbox":"24.62254,60.52805,24.62254,60.52805",
     "geom:latitude":60.52805,
     "geom:longitude":24.62254,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Loytlahti",
+    "gn:country_code":"FI",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12579226,
+    "gn:latitude":60.52805,
+    "gn:longitude":24.62254,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"L\u00f6ytlahti",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198595 (Vihti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12579226: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12579226"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018113,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"L\u00f6ytlahti",
     "wof:parent_id":907198595,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.09893,62.6333,24.09893,62.6333",
     "geom:latitude":62.6333,
     "geom:longitude":24.09893,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"144",
+    "gn:asciiname":"Majapera",
+    "gn:country_code":"FI",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12951987,
+    "gn:latitude":62.6333,
+    "gn:longitude":24.09893,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Majaper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199089 (Ahtari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12951987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12951987"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895024068,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Majaper\u00e4",
     "wof:parent_id":907199089,
     "wof:placetype":"locality",

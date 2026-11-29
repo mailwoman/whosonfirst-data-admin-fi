@@ -9,6 +9,19 @@
     "geom:bbox":"24.77776,63.98104,24.77776,63.98104",
     "geom:latitude":63.98104,
     "geom:longitude":24.77776,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Jaakolanranta",
+    "gn:country_code":"FI",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13228355,
+    "gn:latitude":63.98104,
+    "gn:longitude":24.77776,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Jaakolanranta",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199629 (Nivala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13228355: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13228355"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026224,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Jaakolanranta",
     "wof:parent_id":907199629,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"25.74774,64.66826,25.74774,64.66826",
     "geom:latitude":64.66826,
     "geom:longitude":25.74774,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"171",
+    "gn:asciiname":"Hakokyla",
+    "gn:country_code":"FI",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13219302,
+    "gn:latitude":64.66826,
+    "gn:longitude":25.74774,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Hakokyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199615 (Tyrnava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13219302: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13219302"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025996,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Hakokyl\u00e4",
     "wof:parent_id":907199615,
     "wof:placetype":"locality",

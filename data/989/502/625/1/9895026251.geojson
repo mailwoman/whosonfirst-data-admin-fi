@@ -9,6 +9,19 @@
     "geom:bbox":"25.0924,63.86579,25.0924,63.86579",
     "geom:latitude":63.86579,
     "geom:longitude":25.0924,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Veelanninpuhto",
+    "gn:country_code":"FI",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13229056,
+    "gn:latitude":63.86579,
+    "gn:longitude":25.0924,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Veelanninpuhto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199629 (Nivala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13229056: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13229056"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026251,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Veelanninpuhto",
     "wof:parent_id":907199629,
     "wof:placetype":"locality",

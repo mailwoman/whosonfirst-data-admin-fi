@@ -9,6 +9,19 @@
     "geom:bbox":"26.95595,62.26447,26.95595,62.26447",
     "geom:latitude":62.26447,
     "geom:longitude":26.95595,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Kainulaisenkyla",
+    "gn:country_code":"FI",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12913027,
+    "gn:latitude":62.26447,
+    "gn:longitude":26.95595,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Kainulaisenkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199013 (Pieksamaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12913027: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12913027"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023020,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kainulaisenkyl\u00e4",
     "wof:parent_id":907199013,
     "wof:placetype":"locality",

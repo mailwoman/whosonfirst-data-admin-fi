@@ -9,6 +9,19 @@
     "geom:bbox":"23.94385,66.13244,23.94385,66.13244",
     "geom:latitude":66.13244,
     "geom:longitude":23.94385,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Saukkolanpaa",
+    "gn:country_code":"FI",
+    "gn:dem":58,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13474713,
+    "gn:latitude":66.13244,
+    "gn:longitude":23.94385,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Saukkolanp\u00e4\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199557 (Tornio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13474713: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13474713"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027666,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Saukkolanp\u00e4\u00e4",
     "wof:parent_id":907199557,
     "wof:placetype":"locality",

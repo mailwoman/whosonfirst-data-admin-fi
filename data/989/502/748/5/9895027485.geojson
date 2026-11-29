@@ -9,6 +9,19 @@
     "geom:bbox":"24.94351,67.47061,24.94351,67.47061",
     "geom:latitude":67.47061,
     "geom:longitude":24.94351,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"196",
+    "gn:asciiname":"Kumpu",
+    "gn:country_code":"FI",
+    "gn:dem":180,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13462115,
+    "gn:latitude":67.47061,
+    "gn:longitude":24.94351,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Kumpu",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199565 (Kittila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13462115: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13462115"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027485,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kumpu",
     "wof:parent_id":907199565,
     "wof:placetype":"locality",

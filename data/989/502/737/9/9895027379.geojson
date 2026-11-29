@@ -9,6 +9,19 @@
     "geom:bbox":"26.80616,65.86461,26.80616,65.86461",
     "geom:latitude":65.86461,
     "geom:longitude":26.80616,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"191",
+    "gn:asciiname":"Kuusijarvi",
+    "gn:country_code":"FI",
+    "gn:dem":167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13387452,
+    "gn:latitude":65.86461,
+    "gn:longitude":26.80616,
+    "gn:modification_date":"2025-06-14",
+    "gn:name":"Kuusij\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199493 (Ranua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13387452: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13387452"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027379,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kuusij\u00e4rvi",
     "wof:parent_id":907199493,
     "wof:placetype":"locality",

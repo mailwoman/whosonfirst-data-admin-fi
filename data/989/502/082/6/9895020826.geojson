@@ -9,6 +9,19 @@
     "geom:bbox":"29.61814,63.4392,29.61814,63.4392",
     "geom:latitude":63.4392,
     "geom:longitude":29.61814,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Sertinvaara",
+    "gn:country_code":"FI",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12754078,
+    "gn:latitude":63.4392,
+    "gn:longitude":29.61814,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Sertinvaara",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199605 (Lieksa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12754078: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12754078"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020826,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Sertinvaara",
     "wof:parent_id":907199605,
     "wof:placetype":"locality",

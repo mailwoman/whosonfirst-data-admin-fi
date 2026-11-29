@@ -9,6 +9,18 @@
     "geom:bbox":"25.04079,60.53958,25.04079,60.53958",
     "geom:latitude":60.53958,
     "geom:longitude":25.04079,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Linjamaki",
+    "gn:country_code":"FI",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12580737,
+    "gn:latitude":60.53958,
+    "gn:longitude":25.04079,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Linjam\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198631 (Tuusula), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12580737: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12580737"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018159,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Linjam\u00e4ki",
     "wof:parent_id":907198631,
     "wof:placetype":"locality",

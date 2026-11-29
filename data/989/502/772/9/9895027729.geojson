@@ -9,6 +9,19 @@
     "geom:bbox":"22.10405,68.96741,22.10405,68.96741",
     "geom:latitude":68.96741,
     "geom:longitude":22.10405,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"196",
+    "gn:asciiname":"Munnikurkkio",
+    "gn:country_code":"FI",
+    "gn:dem":459,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13508187,
+    "gn:latitude":68.96741,
+    "gn:longitude":22.10405,
+    "gn:modification_date":"2025-08-15",
+    "gn:name":"Munnikurkkio",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199599 (Enontekio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13508187: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13508187"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027729,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Munnikurkkio",
     "wof:parent_id":907199599,
     "wof:placetype":"locality",

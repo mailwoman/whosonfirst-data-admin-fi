@@ -9,6 +9,19 @@
     "geom:bbox":"21.85666,61.05295,21.85666,61.05295",
     "geom:latitude":61.05295,
     "geom:longitude":21.85666,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"041",
+    "gn:asciiname":"Anninkulma",
+    "gn:country_code":"FI",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12631601,
+    "gn:latitude":61.05295,
+    "gn:longitude":21.85666,
+    "gn:modification_date":"2023-11-10",
+    "gn:name":"Anninkulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198665 (Rauma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12631601: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12631601"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895018896,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Anninkulma",
     "wof:parent_id":907198665,
     "wof:placetype":"locality",

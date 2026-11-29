@@ -9,6 +9,19 @@
     "geom:bbox":"27.35888,62.20232,27.35888,62.20232",
     "geom:latitude":62.20232,
     "geom:longitude":27.35888,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Pohoskyla",
+    "gn:country_code":"FI",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12917319,
+    "gn:latitude":62.20232,
+    "gn:longitude":27.35888,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Pohoskyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199013 (Pieksamaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12917319: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12917319"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023170,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pohoskyl\u00e4",
     "wof:parent_id":907199013,
     "wof:placetype":"locality",

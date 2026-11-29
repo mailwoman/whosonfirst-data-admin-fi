@@ -9,6 +9,19 @@
     "geom:bbox":"27.73311,70.06134,27.73311,70.06134",
     "geom:latitude":70.06134,
     "geom:longitude":27.73311,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Boratbokca",
+    "gn:country_code":"FI",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12402306,
+    "gn:latitude":70.06134,
+    "gn:longitude":27.73311,
+    "gn:modification_date":"2022-01-06",
+    "gn:name":"Boratbokc\u00e1",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199575 (Utsjoki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12402306: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12402306"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895017766,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Boratbokc\u00e1",
     "wof:parent_id":907199575,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.8067,63.89403,23.8067,63.89403",
     "geom:latitude":63.89403,
     "geom:longitude":23.8067,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"162",
+    "gn:asciiname":"Ohenneva",
+    "gn:country_code":"FI",
+    "gn:dem":67,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13187136,
+    "gn:latitude":63.89403,
+    "gn:longitude":23.8067,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Ohenneva",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198997 (Kannus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13187136: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13187136"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025494,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ohenneva",
     "wof:parent_id":907198997,
     "wof:placetype":"locality",

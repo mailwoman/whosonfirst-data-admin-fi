@@ -9,6 +9,19 @@
     "geom:bbox":"28.02519,62.84556,28.02519,62.84556",
     "geom:latitude":62.84556,
     "geom:longitude":28.02519,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"112",
+    "gn:asciiname":"Mokonpelto",
+    "gn:country_code":"FI",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13174089,
+    "gn:latitude":62.84556,
+    "gn:longitude":28.02519,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"M\u00f6k\u00f6npelto",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199673 (Kuopio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13174089: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13174089"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895025239,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"M\u00f6k\u00f6npelto",
     "wof:parent_id":907199673,
     "wof:placetype":"locality",

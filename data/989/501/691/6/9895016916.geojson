@@ -9,6 +9,19 @@
     "geom:bbox":"23.64535,63.44989,23.64535,63.44989",
     "geom:latitude":63.44989,
     "geom:longitude":23.64535,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Manderbacka",
+    "gn:country_code":"FI",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":646812,
+    "gn:latitude":63.44989,
+    "gn:longitude":23.64535,
+    "gn:modification_date":"2024-07-10",
+    "gn:name":"Manderbacka",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199669 (Kruunupyy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 646812: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/646812"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895016916,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Manderbacka",
     "wof:parent_id":907199669,
     "wof:placetype":"locality",

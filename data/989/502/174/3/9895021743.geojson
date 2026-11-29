@@ -9,6 +9,19 @@
     "geom:bbox":"26.70892,61.42764,26.70892,61.42764",
     "geom:latitude":61.42764,
     "geom:longitude":26.70892,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Pyhakoski",
+    "gn:country_code":"FI",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12833453,
+    "gn:latitude":61.42764,
+    "gn:longitude":26.70892,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Pyh\u00e4koski",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198721 (Mantyharju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12833453: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12833453"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021743,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pyh\u00e4koski",
     "wof:parent_id":907198721,
     "wof:placetype":"locality",

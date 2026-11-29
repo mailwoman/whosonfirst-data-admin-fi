@@ -9,6 +9,19 @@
     "geom:bbox":"28.88137,69.58742,28.88137,69.58742",
     "geom:latitude":69.58742,
     "geom:longitude":28.88137,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"197",
+    "gn:asciiname":"Kirakkajarvi",
+    "gn:country_code":"FI",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12806619,
+    "gn:latitude":69.58742,
+    "gn:longitude":28.88137,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Kirakkaj\u00e4rvi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199567 (Inari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12806619: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12806619"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021234,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Kirakkaj\u00e4rvi",
     "wof:parent_id":907199567,
     "wof:placetype":"locality",

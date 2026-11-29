@@ -9,6 +9,19 @@
     "geom:bbox":"25.10585,60.82951,25.10585,60.82951",
     "geom:latitude":60.82951,
     "geom:longitude":25.10585,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Lapinnummi",
+    "gn:country_code":"FI",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12665602,
+    "gn:latitude":60.82951,
+    "gn:longitude":25.10585,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Lapinnummi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198567 (Karkola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12665602: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12665602"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019260,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Lapinnummi",
     "wof:parent_id":907198567,
     "wof:placetype":"locality",

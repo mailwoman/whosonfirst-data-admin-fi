@@ -9,6 +9,19 @@
     "geom:bbox":"25.30601,63.74591,25.30601,63.74591",
     "geom:latitude":63.74591,
     "geom:longitude":25.30601,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"176",
+    "gn:asciiname":"Veitsiniemi",
+    "gn:country_code":"FI",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13231847,
+    "gn:latitude":63.74591,
+    "gn:longitude":25.30601,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Veitsiniemi",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199639 (Haapajarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13231847: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13231847"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895026339,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Veitsiniemi",
     "wof:parent_id":907199639,
     "wof:placetype":"locality",

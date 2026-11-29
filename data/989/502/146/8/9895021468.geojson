@@ -9,6 +9,19 @@
     "geom:bbox":"23.27108,61.20421,23.27108,61.20421",
     "geom:latitude":61.20421,
     "geom:longitude":23.27108,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"063",
+    "gn:asciiname":"Pajukannankulma",
+    "gn:country_code":"FI",
+    "gn:dem":109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12821809,
+    "gn:latitude":61.20421,
+    "gn:longitude":23.27108,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Pajukannankulma",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198841 (Urjala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12821809: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12821809"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895021468,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pajukannankulma",
     "wof:parent_id":907198841,
     "wof:placetype":"locality",

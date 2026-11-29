@@ -9,6 +9,19 @@
     "geom:bbox":"29.43514,63.67531,29.43514,63.67531",
     "geom:latitude":63.67531,
     "geom:longitude":29.43514,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"125",
+    "gn:asciiname":"Pusulanpera",
+    "gn:country_code":"FI",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12751623,
+    "gn:latitude":63.67531,
+    "gn:longitude":29.43514,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Pusulanper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199409 (Nurmes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12751623: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12751623"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895020792,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Pusulanper\u00e4",
     "wof:parent_id":907199409,
     "wof:placetype":"locality",

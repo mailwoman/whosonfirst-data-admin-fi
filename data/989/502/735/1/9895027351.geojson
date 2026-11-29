@@ -9,6 +9,19 @@
     "geom:bbox":"28.02518,66.56128,28.02518,66.56128",
     "geom:latitude":66.56128,
     "geom:longitude":28.02518,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"194",
+    "gn:asciiname":"Suomu",
+    "gn:country_code":"FI",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13380283,
+    "gn:latitude":66.56128,
+    "gn:longitude":28.02518,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Suomu",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199539 (Kemijarvi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13380283: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13380283"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895027351,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Suomu",
     "wof:parent_id":907199539,
     "wof:placetype":"locality",

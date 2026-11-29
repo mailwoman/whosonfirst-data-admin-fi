@@ -9,6 +9,19 @@
     "geom:bbox":"22.53783,62.15117,22.53783,62.15117",
     "geom:latitude":62.15117,
     "geom:longitude":22.53783,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"044",
+    "gn:asciiname":"Nummenpera",
+    "gn:country_code":"FI",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12848976,
+    "gn:latitude":62.15117,
+    "gn:longitude":22.53783,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Nummenper\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199119 (Karvia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12848976: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12848976"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895022013,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Nummenper\u00e4",
     "wof:parent_id":907199119,
     "wof:placetype":"locality",

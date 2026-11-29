@@ -9,6 +9,19 @@
     "geom:bbox":"26.06907,60.82026,26.06907,60.82026",
     "geom:latitude":60.82026,
     "geom:longitude":26.06907,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"071",
+    "gn:asciiname":"Laavionkyla",
+    "gn:country_code":"FI",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12666612,
+    "gn:latitude":60.82026,
+    "gn:longitude":26.06907,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Laavionkyl\u00e4",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907198577 (Orimattila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12666612: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12666612"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895019293,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Laavionkyl\u00e4",
     "wof:parent_id":907198577,
     "wof:placetype":"locality",

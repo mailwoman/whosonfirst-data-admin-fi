@@ -9,6 +9,18 @@
     "geom:bbox":"23.62341,60.82994,23.62341,60.82994",
     "geom:latitude":60.82994,
     "geom:longitude":23.62341,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Ojalanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12569967,
+    "gn:latitude":60.82994,
+    "gn:longitude":23.62341,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Ojalanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199441 (Forssa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12569967: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12569967"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018015,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Ojalanm\u00e4ki",
     "wof:parent_id":907199441,
     "wof:placetype":"locality",

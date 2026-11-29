@@ -9,6 +9,19 @@
     "geom:bbox":"23.16434,62.95648,23.16434,62.95648",
     "geom:latitude":62.95648,
     "geom:longitude":23.16434,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"142",
+    "gn:asciiname":"Oravanmaki",
+    "gn:country_code":"FI",
+    "gn:dem":61,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12945913,
+    "gn:latitude":62.95648,
+    "gn:longitude":23.16434,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Oravanm\u00e4ki",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199241 (Lapua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12945913: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12945913"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895023878,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Oravanm\u00e4ki",
     "wof:parent_id":907199241,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"21.55623,60.16201,21.55623,60.16201",
     "geom:latitude":60.16201,
     "geom:longitude":21.55623,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Nyhem",
+    "gn:country_code":"FI",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12593845,
+    "gn:latitude":60.16201,
+    "gn:longitude":21.55623,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Nyhem",
+    "gn:timezone":"Europe/Helsinki",
     "iso:country":"FI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 907199741 (Parainen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12593845: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12593845"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895018533,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932483,
     "wof:name":"Nyhem",
     "wof:parent_id":907199741,
     "wof:placetype":"locality",
