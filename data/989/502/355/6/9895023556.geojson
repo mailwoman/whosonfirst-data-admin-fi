@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12933795: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12933795"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8188080436936: \"79aa34a9-2827-4c8f-b73a-8fb94d6188d9\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12933795
+        "gn:id":12933795,
+        "ovtr:id":"79aa34a9-2827-4c8f-b73a-8fb94d6188d9"
     },
     "wof:country":"FI",
     "wof:geomhash":"977415847e90541e4dc5e9775726e0e8",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895023556,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"V\u00e4sterbyn",
     "wof:parent_id":907199167,
     "wof:placetype":"locality",

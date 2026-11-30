@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12937961: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12937961"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8253022952813: \"401c326b-e70d-4cb8-979c-41ea4ede8372\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12937961
+        "gn:id":12937961,
+        "ovtr:id":"401c326b-e70d-4cb8-979c-41ea4ede8372"
     },
     "wof:country":"FI",
     "wof:geomhash":"1c49af13d835103d2571abef1629d774",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895023639,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"L\u00e5nggr\u00e4vsbacka",
     "wof:parent_id":907199161,
     "wof:placetype":"locality",

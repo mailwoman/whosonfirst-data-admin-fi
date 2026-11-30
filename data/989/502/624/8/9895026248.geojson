@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13229016: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13229016"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8713404559348: \"94f871b6-7a8e-4a6e-9096-4e7f2b98384d\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13229016
+        "gn:id":13229016,
+        "ovtr:id":"94f871b6-7a8e-4a6e-9096-4e7f2b98384d"
     },
     "wof:country":"FI",
     "wof:geomhash":"976a41663271386a63a0f93c71a6946b",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895026248,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Autionranta",
     "wof:parent_id":907199639,
     "wof:placetype":"locality",

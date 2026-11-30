@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12363817: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12363817"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8824520196731: \"93c21588-8b5d-41ad-8093-c334d6abf9c2\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12363817
+        "gn:id":12363817,
+        "ovtr:id":"93c21588-8b5d-41ad-8093-c334d6abf9c2"
     },
     "wof:country":"FI",
     "wof:geomhash":"7180731aee79a674c9aba72a16d4acd4",
@@ -78,7 +83,7 @@
         }
     ],
     "wof:id":9895017709,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sampaa",
     "wof:parent_id":907198943,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13313297: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13313297"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8148748884146: \"254aad6d-59a3-4cb5-ad9b-3a30ff015d5e\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13313297
+        "gn:id":13313297,
+        "ovtr:id":"254aad6d-59a3-4cb5-ad9b-3a30ff015d5e"
     },
     "wof:country":"FI",
     "wof:geomhash":"040613cf4f088ddc19d8dd0fdbb8559f",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895026768,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tuhansuo",
     "wof:parent_id":907199499,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"22.73,60.58,22.77,60.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877473334643: \"2087f290-dc43-46da-8093-34776905dc41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":657356
+        "gn:id":657356,
+        "ovtr:id":"2087f290-dc43-46da-8093-34776905dc41"
     },
     "wof:country":"FI",
     "wof:geomhash":"27d9b8035e56816ad8e82813b092f259",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225952931,
-    "wof:lastmodified":1566595799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Horrinen",
     "wof:parent_id":907199011,
     "wof:placetype":"locality",

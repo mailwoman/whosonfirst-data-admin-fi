@@ -28,6 +28,12 @@
     "lbl:bbox":"22.93,62.36333,22.97,62.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859483496070: \"cd0de6ca-6c82-46ba-b289-d2b7b0cd1c5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":630772
+        "gn:id":630772,
+        "ovtr:id":"cd0de6ca-6c82-46ba-b289-d2b7b0cd1c5f"
     },
     "wof:country":"FI",
     "wof:geomhash":"4343e75931e8b9bc5e7b6f2ebf52e787",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259353937,
-    "wof:lastmodified":1566595768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ylivalli",
     "wof:parent_id":907199007,
     "wof:placetype":"locality",

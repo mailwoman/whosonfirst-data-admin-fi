@@ -16,6 +16,12 @@
     "lbl:longitude":24.852591,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051987819656: \"f0e036de-75e2-482e-89e1-934b9ee95f6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":25944986,
+        "ovtr:id":"f0e036de-75e2-482e-89e1-934b9ee95f6e",
         "qs_pg:id":505309
     },
     "wof:country":"FI",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1126019309,
-    "wof:lastmodified":1566595428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kruunupuisto",
     "wof:parent_id":907198603,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12728707: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12728707"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8019982210156: \"af97e5f1-45c2-4494-bf87-5db75c20edc4\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12728707
+        "gn:id":12728707,
+        "ovtr:id":"af97e5f1-45c2-4494-bf87-5db75c20edc4"
     },
     "wof:country":"FI",
     "wof:geomhash":"7608b12fcfa84cf4574133727b7fb0d2",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895020264,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Joutenniemi",
     "wof:parent_id":907198863,
     "wof:placetype":"locality",

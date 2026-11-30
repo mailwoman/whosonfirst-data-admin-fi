@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12861029: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12861029"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8412419395904: \"7e4ab724-d8c9-493a-96d1-a3b3bcce7963\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12861029
+        "gn:id":12861029,
+        "ovtr:id":"7e4ab724-d8c9-493a-96d1-a3b3bcce7963"
     },
     "wof:country":"FI",
     "wof:geomhash":"c41c706a1a52ce5ba87a02e6c22b8647",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895022339,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kukkeenkyl\u00e4",
     "wof:parent_id":907199089,
     "wof:placetype":"locality",

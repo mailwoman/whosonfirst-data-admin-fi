@@ -18,6 +18,12 @@
     "lbl:longitude":26.5,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077951328126: \"5b8859e3-6da4-43b1-872e-e378065e011b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -83,6 +89,7 @@
     "wof:concordances":{
         "gn:id":661843,
         "gp:id":564001,
+        "ovtr:id":"5b8859e3-6da4-43b1-872e-e378065e011b",
         "qs_pg:id":982955,
         "wd:id":"Q1811020"
     },
@@ -102,7 +109,7 @@
         }
     ],
     "wof:id":1125916399,
-    "wof:lastmodified":1566595418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahvenkoski",
     "wof:parent_id":907198651,
     "wof:placetype":"locality",

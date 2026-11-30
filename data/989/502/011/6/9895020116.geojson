@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12717208: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12717208"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8490015309227: \"e28344d8-e699-402b-82ad-6af993fd8053\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12717208
+        "gn:id":12717208,
+        "ovtr:id":"e28344d8-e699-402b-82ad-6af993fd8053"
     },
     "wof:country":"FI",
     "wof:geomhash":"e07371e0366c1d8522f67e98870b6a73",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895020116,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asemanseutu",
     "wof:parent_id":907198805,
     "wof:placetype":"locality",

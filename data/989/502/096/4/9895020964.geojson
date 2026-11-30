@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12764888: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12764888"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8467618856030: \"1179c43b-32e6-418a-a72f-3b4203fd6515\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12764888
+        "gn:id":12764888,
+        "ovtr:id":"1179c43b-32e6-418a-a72f-3b4203fd6515"
     },
     "wof:country":"FI",
     "wof:geomhash":"637e40a59cedc09796fa9d04425bfa28",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895020964,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huosiolampi",
     "wof:parent_id":907199399,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12656304: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12656304"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8128523983985: \"c69e1950-dea4-40cb-a3b1-9ebc9618fef9\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12656304
+        "gn:id":12656304,
+        "ovtr:id":"c69e1950-dea4-40cb-a3b1-9ebc9618fef9"
     },
     "wof:country":"FI",
     "wof:geomhash":"0a88ff5d1764d1382954a56369433d1d",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895019125,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orko-Vakkinen",
     "wof:parent_id":907198907,
     "wof:placetype":"locality",

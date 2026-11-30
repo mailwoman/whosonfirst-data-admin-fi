@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12596302: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12596302"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8184617101870: \"8ab7dbf7-0de8-40f7-b811-96160b2eb5fd\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12596302
+        "gn:id":12596302,
+        "ovtr:id":"8ab7dbf7-0de8-40f7-b811-96160b2eb5fd"
     },
     "wof:country":"FI",
     "wof:geomhash":"f17473c6c40d7e24d3975ae1d22d5ff0",
@@ -78,7 +83,7 @@
         }
     ],
     "wof:id":9895018574,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rautsuo",
     "wof:parent_id":907199011,
     "wof:placetype":"locality",

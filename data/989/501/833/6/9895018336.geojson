@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12585129: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12585129"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8158901082768: \"89221315-e97b-4989-b980-7c0db8671c3b\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12585129
+        "gn:id":12585129,
+        "ovtr:id":"89221315-e97b-4989-b980-7c0db8671c3b"
     },
     "wof:country":"FI",
     "wof:geomhash":"db9b046d289ca7ee81e200c68e32175a",
@@ -78,7 +83,7 @@
         }
     ],
     "wof:id":9895018336,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korsuddarna",
     "wof:parent_id":907199747,
     "wof:placetype":"locality",

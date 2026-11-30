@@ -28,6 +28,12 @@
     "lbl:bbox":"21.79019,61.44972,21.83019,61.48972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029686550715: \"6c9446d1-d769-4f0d-8b22-8eb0af8a97e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7647281
+        "gn:id":7647281,
+        "ovtr:id":"6c9446d1-d769-4f0d-8b22-8eb0af8a97e3"
     },
     "wof:country":"FI",
     "wof:geomhash":"e007c36b1314feceb6b0326f162aea43",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1344057853,
-    "wof:lastmodified":1566594378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uusi-Koivisto",
     "wof:parent_id":907199653,
     "wof:placetype":"locality",

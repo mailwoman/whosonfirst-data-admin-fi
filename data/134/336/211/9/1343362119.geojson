@@ -28,6 +28,12 @@
     "lbl:bbox":"21.28133,60.18636,21.32133,60.22636",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335337870978: \"03915c36-64a7-42ef-8fb5-fe36da71e056\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":655909
+        "gn:id":655909,
+        "ovtr:id":"03915c36-64a7-42ef-8fb5-fe36da71e056"
     },
     "wof:country":"FI",
     "wof:geomhash":"8e0b026064f59a44dd6f9ccf998b7613",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343362119,
-    "wof:lastmodified":1566594282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaervis",
     "wof:parent_id":907199741,
     "wof:placetype":"locality",

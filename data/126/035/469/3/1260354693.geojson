@@ -28,6 +28,12 @@
     "lbl:bbox":"27.41451,66.88022,27.45451,66.92022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015846250913: \"70cfe8bb-0b34-4b7b-bbb8-f82e1adcc57d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":634904
+        "gn:id":634904,
+        "ovtr:id":"70cfe8bb-0b34-4b7b-bbb8-f82e1adcc57d"
     },
     "wof:country":"FI",
     "wof:geomhash":"76dbc3d648b82a3fa701e69ef56f92ac",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260354693,
-    "wof:lastmodified":1566594909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tapionniemi",
     "wof:parent_id":907199539,
     "wof:placetype":"locality",

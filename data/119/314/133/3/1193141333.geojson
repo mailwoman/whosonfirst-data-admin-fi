@@ -29,6 +29,12 @@
     "lbl:bbox":"26.28,60.71333,26.32,60.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485157397770: \"8452d04e-29cc-479a-be8f-69ccec6cff22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":646104
+        "gn:id":646104,
+        "ovtr:id":"8452d04e-29cc-479a-be8f-69ccec6cff22"
     },
     "wof:country":"FI",
     "wof:geomhash":"57e81af408898a3f7639a2e38b01f911",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1193141333,
-    "wof:lastmodified":1566594852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Metsaeuoti",
     "wof:parent_id":907198969,
     "wof:placetype":"locality",

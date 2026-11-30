@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13378098: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13378098"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8026677007243: \"68bb8509-13b6-43fb-a31a-b0f576f54dc0\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13378098
+        "gn:id":13378098,
+        "ovtr:id":"68bb8509-13b6-43fb-a31a-b0f576f54dc0"
     },
     "wof:country":"FI",
     "wof:geomhash":"feb08f86f7d11ea2f7829a6fd735a57c",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895027335,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vittikko",
     "wof:parent_id":907199555,
     "wof:placetype":"locality",

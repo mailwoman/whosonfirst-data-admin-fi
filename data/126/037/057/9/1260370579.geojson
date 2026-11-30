@@ -29,6 +29,12 @@
     "lbl:bbox":"30.07508,62.37609,30.11508,62.41609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8735075417384: \"ef204ffd-ba4b-41a9-969a-968962e4e042\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":635518
+        "gn:id":635518,
+        "ovtr:id":"ef204ffd-ba4b-41a9-969a-968962e4e042"
     },
     "wof:country":"FI",
     "wof:geomhash":"49330be505c52dc5ecf19970b5ef15d9",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1260370579,
-    "wof:lastmodified":1566594889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suurkangas",
     "wof:parent_id":907199609,
     "wof:placetype":"locality",

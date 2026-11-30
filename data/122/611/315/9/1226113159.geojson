@@ -28,6 +28,12 @@
     "lbl:bbox":"22.23924,62.10063,22.27924,62.14063",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862040956850: \"f4da81ab-2f1b-461d-8ae6-616886c27368\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10101667
+        "gn:id":10101667,
+        "ovtr:id":"f4da81ab-2f1b-461d-8ae6-616886c27368"
     },
     "wof:country":"FI",
     "wof:geomhash":"efaa242597826dec4eabf9a41cda8768",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226113159,
-    "wof:lastmodified":1566595825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vakkurinkylae",
     "wof:parent_id":907199121,
     "wof:placetype":"locality",

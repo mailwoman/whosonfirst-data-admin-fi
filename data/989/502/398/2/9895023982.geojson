@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12950042: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12950042"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8844569971738: \"aa6036ff-c60a-47e6-889e-6fd4a175b1b1\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12950042
+        "gn:id":12950042,
+        "ovtr:id":"aa6036ff-c60a-47e6-889e-6fd4a175b1b1"
     },
     "wof:country":"FI",
     "wof:geomhash":"4e8029c51f6707e0510927433f1daf4b",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895023982,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mantilanm\u00e4ki",
     "wof:parent_id":907199285,
     "wof:placetype":"locality",

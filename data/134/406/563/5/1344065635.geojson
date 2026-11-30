@@ -28,6 +28,12 @@
     "lbl:bbox":"21.86049,60.62905,21.90049,60.66905",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700395694059: \"052e4bd9-84bc-4db4-b773-2a3cadcfa615\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":854841
+        "gn:id":854841,
+        "ovtr:id":"052e4bd9-84bc-4db4-b773-2a3cadcfa615"
     },
     "wof:country":"FI",
     "wof:geomhash":"b5de3cc464b79632bcae2bcd036d5353",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344065635,
-    "wof:lastmodified":1566594323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaukkurla",
     "wof:parent_id":907198907,
     "wof:placetype":"locality",

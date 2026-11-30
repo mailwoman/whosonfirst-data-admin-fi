@@ -16,6 +16,13 @@
     "lbl:longitude":24.744719,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 646421: \"Matinkyl\u00e4\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/646421"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -99,6 +106,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":646421,
         "gp:id":569629,
         "qs_pg:id":1079092,
         "wd:id":"Q3107346"
@@ -119,7 +127,7 @@
         }
     ],
     "wof:id":1126052779,
-    "wof:lastmodified":1690879873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matinkyl\u00e4",
     "wof:parent_id":907198517,
     "wof:placetype":"locality",

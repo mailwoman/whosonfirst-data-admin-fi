@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12764628: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12764628"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8448380369552: \"40d6e273-203c-4424-b414-5fc07026b0d6\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12764628
+        "gn:id":12764628,
+        "ovtr:id":"40d6e273-203c-4424-b414-5fc07026b0d6"
     },
     "wof:country":"FI",
     "wof:geomhash":"58c00fb5136b496c560edfb6ef60ede0",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895020944,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Raassilanniemi",
     "wof:parent_id":907199399,
     "wof:placetype":"locality",

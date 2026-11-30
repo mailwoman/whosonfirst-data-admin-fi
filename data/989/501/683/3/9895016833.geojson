@@ -47,6 +47,10 @@
             "citation":"GeoNames row 643895: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/643895"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8244665820107: \"69617c3c-8f5d-491c-95bc-2725d87090ad\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":643895
+        "gn:id":643895,
+        "ovtr:id":"69617c3c-8f5d-491c-95bc-2725d87090ad"
     },
     "wof:country":"FI",
     "wof:geomhash":"96d3b92c54813290ab94db1e6a759342",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895016833,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ojassuo",
     "wof:parent_id":907198619,
     "wof:placetype":"locality",

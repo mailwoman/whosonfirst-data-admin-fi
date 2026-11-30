@@ -28,6 +28,12 @@
     "lbl:bbox":"28.83798,61.96669,28.87798,62.00669",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641173473729: \"82a478a9-267d-4cc4-995f-87a484763716\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":635409
+        "gn:id":635409,
+        "ovtr:id":"82a478a9-267d-4cc4-995f-87a484763716"
     },
     "wof:country":"FI",
     "wof:geomhash":"da85a654f29a96f220fcbbea4728bb56",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327317465,
-    "wof:lastmodified":1566593872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sydaenmaa",
     "wof:parent_id":907198867,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12896966: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12896966"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8153083581873: \"9f46b3b3-7bd6-4de7-b769-17cac22bf2b0\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12896966
+        "gn:id":12896966,
+        "ovtr:id":"9f46b3b3-7bd6-4de7-b769-17cac22bf2b0"
     },
     "wof:country":"FI",
     "wof:geomhash":"8eef259c5377dada9b8632fd9ec5bf03",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895022902,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"L\u00e4hteenm\u00e4enkyl\u00e4",
     "wof:parent_id":907199751,
     "wof:placetype":"locality",

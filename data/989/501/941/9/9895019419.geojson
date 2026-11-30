@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12673406: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12673406"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8530613270259: \"3e3e1f12-71e7-4d28-ab66-87c4adc03e84\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12673406
+        "gn:id":12673406,
+        "ovtr:id":"3e3e1f12-71e7-4d28-ab66-87c4adc03e84"
     },
     "wof:country":"FI",
     "wof:geomhash":"77c2ae5bcdcd97cd60dad0949c3a4b30",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895019419,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hierannummi",
     "wof:parent_id":907198655,
     "wof:placetype":"locality",

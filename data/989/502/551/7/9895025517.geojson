@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13189517: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13189517"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8770355012160: \"8156b62e-319d-4e06-82c6-62c852e2fe2e\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13189517
+        "gn:id":13189517,
+        "ovtr:id":"8156b62e-319d-4e06-82c6-62c852e2fe2e"
     },
     "wof:country":"FI",
     "wof:geomhash":"4ac2268dcbd8df08a425050668878e42",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895025517,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Josskitt",
     "wof:parent_id":907199161,
     "wof:placetype":"locality",

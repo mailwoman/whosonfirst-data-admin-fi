@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12948737: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12948737"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8884805211171: \"80cf53a3-25bf-4384-85b0-781fbc428032\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12948737
+        "gn:id":12948737,
+        "ovtr:id":"80cf53a3-25bf-4384-85b0-781fbc428032"
     },
     "wof:country":"FI",
     "wof:geomhash":"2185ae3097d951cd17b06c3d22fa2e8b",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895023942,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"V\u00e4h\u00e4-Soini",
     "wof:parent_id":907199079,
     "wof:placetype":"locality",

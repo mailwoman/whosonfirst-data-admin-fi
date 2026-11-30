@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12225670: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12225670"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8665742703615: \"b5c5ea8f-b2b3-4347-aecb-860002a1d85c\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12225670
+        "gn:id":12225670,
+        "ovtr:id":"b5c5ea8f-b2b3-4347-aecb-860002a1d85c"
     },
     "wof:country":"FI",
     "wof:geomhash":"09d3df553890315d5e276621a0af3584",
@@ -79,7 +84,7 @@
         }
     ],
     "wof:id":9895017433,
-    "wof:lastmodified":1795932483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luikinstonkulma",
     "wof:parent_id":907198963,
     "wof:placetype":"locality",

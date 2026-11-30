@@ -28,6 +28,12 @@
     "lbl:bbox":"23.98166,62.43118,24.02166,62.47118",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317842828176: \"5c1b175d-f739-4406-86c5-029c0a0bb35d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":640570
+        "gn:id":640570,
+        "ovtr:id":"5c1b175d-f739-4406-86c5-029c0a0bb35d"
     },
     "wof:country":"FI",
     "wof:geomhash":"bc7786fe7fb90099f422c3f631c6bd7f",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226521255,
-    "wof:lastmodified":1566595892,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pusaankylae",
     "wof:parent_id":907199089,
     "wof:placetype":"locality",
